@@ -373,11 +373,11 @@ header .sub{display:inline-block;font:700 14px Cinzel,Georgia,serif;letter-spaci
 
 
 </div></main>
-<script>window.APP_VER='2026.12.18-1347';window.MYL_IMG_DIR='img/'</script>
-<script src="data.js?v=2026.12.18-1347"></script>
-<script src="cartas.js?v=2026.12.18-1347"></script>
-<script src="aprendido.js?v=2026.12.18-1347"></script>
-<script src="cartas-mod.js?v=2026.12.18-1347"></script>
+<script>window.APP_VER='2026.12.18-1400';window.MYL_IMG_DIR='img/'</script>
+<script src="data.js?v=2026.12.18-1400"></script>
+<script src="cartas.js?v=2026.12.18-1400"></script>
+<script src="aprendido.js?v=2026.12.18-1400"></script>
+<script src="cartas-mod.js?v=2026.12.18-1400"></script>
 <script>
 {
 const S={DAR:'DAR Julio 2021',FAQ:'FAQ Abril 2024',ORA:'Oráculo',BAN:'Banlist'};const SL=e=>e.lab||S[e.src];
@@ -1361,7 +1361,7 @@ if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceW
 async function appCheck(manual){const b=$('appupd');if(!/^https?:$/.test(location.protocol)){if(manual){b.textContent='Copia local: reemplaza la carpeta para actualizar';setTimeout(()=>b.textContent='⟳ Buscar actualización',5000)}return}
 if(manual)b.textContent='Buscando…';try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});const j=await r.json();
 if(j.v&&j.v!==window.APP_VER){b.textContent='⬇ Instalar actualización';b.title='Versión '+j.v+(j.nota?': '+j.nota:'');b.classList.add('new');b.onclick=appUpdate}
-else if(manual){b.textContent='✓ Tienes la última versión';setTimeout(()=>b.textContent='⟳ Buscar actualización',4000)}}catch(x){if(manual){b.textContent='Sin conexión';setTimeout(()=>b.textContent='⟳ Buscar actualización',4000)}}}
+else if(manual){b.textContent='✓ Última versión ('+window.APP_VER+', servidor '+(j.v||'?')+')';setTimeout(()=>b.textContent='⟳ Buscar actualización',7000)}}catch(x){if(manual){b.textContent='Sin conexión';setTimeout(()=>b.textContent='⟳ Buscar actualización',4000)}}}
 async function appUpdate(){const b=$('appupd');b.textContent='Actualizando…';b.disabled=true;try{if('serviceWorker' in navigator)for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();if(window.caches)for(const k of await caches.keys())await caches.delete(k)}catch(x){}location.replace(location.pathname+'?v='+Date.now())}
 $('appupd').onclick=()=>appCheck(true);setTimeout(()=>appCheck(false),2500);
 }
