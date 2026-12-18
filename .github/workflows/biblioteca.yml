@@ -1,0 +1,24 @@
+name: Actualizar biblioteca myl.cl
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: '0 9 * * 1'
+permissions:
+  contents: write
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - run: python tools/biblioteca.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "biblioteca-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add biblioteca.js vimg version.json
+          git diff --cached --quiet || git commit -m "Biblioteca myl.cl actualizada"
+          git push
