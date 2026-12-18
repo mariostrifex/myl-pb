@@ -29,3 +29,21 @@ JUEZ IA (opcional)
 - Gemini tiene nivel gratuito (clave en Google AI Studio). Claude y OpenAI cobran por uso.
 - La clave queda solo en este dispositivo. Sin clave, la app funciona igual sin el Juez IA.
 - En la Mesa de jugada, el botón "Preguntar al Juez IA" envía la situación, las cartas, las reglas y el análisis automático.
+
+LO APRENDIDO (Juez IA + Consulta local)
+- Cuando el Juez IA responde, marca la respuesta como Correcta (o corrígela) para guardarla.
+  La próxima pregunta parecida se responde sin IA. La pestaña "Consulta local" busca en lo aprendido
+  y en los documentos oficiales.
+- Lo aprendido se guarda en este equipo. Para compartirlo: Consulta local > "Descargar aprendido.js
+  para el repositorio", copia aprendido.js junto a index.html y súbelo (commit + push).
+- Este zip NO trae aprendido.js, así que al actualizar la app con un zip nuevo tu archivo no se pisa.
+- También puedes exportar/importar lo aprendido en .json para pasarlo entre equipos.
+
+ACTUALIZAR LA APP INSTALADA (GitHub Pages)
+- Sube TODOS los archivos del zip, incluido version.json (cambia en cada versión). No borres tu aprendido.js.
+- En el teléfono, el botón "⟳ Buscar actualización" (bajo el título) compara version.json con la versión instalada;
+  si hay una nueva aparece "⬇ Instalar actualización": limpia la caché y recarga. La app también revisa sola al abrirse.
+- La banlist se actualiza desde la pestaña Banlist con "Actualizar desde blog.myl.cl" (funciona en el teléfono).
+
+GEMINI: con "auto" en Modelo y el cambio automático activado, la app usa el mejor modelo disponible y,
+si uno agota su cuota gratuita, pasa al siguiente (Pro → Flash → Flash-Lite). Muestra qué modelo respondió.
