@@ -1,0 +1,31 @@
+ORÁCULO MYL PRIMER BLOQUE - versión independiente (sin IA, sin conexión)
+
+USAR EN EL PC SIN INSTALAR
+1. Descomprime esta carpeta donde quieras.
+2. Haz doble clic en index.html (se abre en Chrome, Edge o Firefox).
+3. Funciona sin internet. Las tipografías especiales solo se ven con conexión; sin ella usa una de respaldo.
+
+INSTALAR EN TELÉFONO (y como app en PC)
+La instalación como app requiere que la carpeta esté publicada en una dirección https.
+Opciones gratuitas: GitHub Pages o Netlify Drop (arrastrar la carpeta en app.netlify.com/drop).
+Luego abre la dirección en el teléfono:
+- Android (Chrome): menú ⋮ > "Instalar app" o "Agregar a pantalla principal".
+- iPhone (Safari): botón Compartir > "Agregar a inicio".
+Tras abrirla una vez, funciona sin conexión.
+
+CONTENIDO
+- index.html: la app.
+- data.js: DAR Julio 2021, FAQ Abril 2024 y Oráculos (380 entradas).
+- cartas.js: base de 1.777 cartas (catálogo mylserena.cl, diciembre 2026).
+- xlsx.full.min.js: lector de Excel para reemplazar la base desde la pestaña Cartas.
+- sw.js, manifest.webmanifest, iconos: instalación y uso sin conexión.
+
+Para actualizar la base de cartas: pestaña Cartas > Cargar o reemplazar la base desde Excel.
+Queda guardada solo en ese dispositivo/navegador.
+
+
+JUEZ IA (opcional)
+- Pestaña Juez IA: elige Gemini, Claude o ChatGPT y pega tu clave de API.
+- Gemini tiene nivel gratuito (clave en Google AI Studio). Claude y OpenAI cobran por uso.
+- La clave queda solo en este dispositivo. Sin clave, la app funciona igual sin el Juez IA.
+- En la Mesa de jugada, el botón "Preguntar al Juez IA" envía la situación, las cartas, las reglas y el análisis automático.
