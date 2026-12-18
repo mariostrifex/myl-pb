@@ -392,11 +392,11 @@ header h1{font-size:clamp(22px,7vw,30px);line-height:1.1}header p{display:none}
 
 
 </div></main>
-<script>window.APP_VER='2026.12.18-1414';window.MYL_IMG_DIR='img/'</script>
-<script src="data.js?v=2026.12.18-1414"></script>
-<script src="cartas.js?v=2026.12.18-1414"></script>
-<script src="aprendido.js?v=2026.12.18-1414"></script>
-<script src="cartas-mod.js?v=2026.12.18-1414"></script>
+<script>window.APP_VER='2026.12.18-1425';window.MYL_IMG_DIR='img/'</script>
+<script src="data.js?v=2026.12.18-1425"></script>
+<script src="cartas.js?v=2026.12.18-1425"></script>
+<script src="aprendido.js?v=2026.12.18-1425"></script>
+<script src="cartas-mod.js?v=2026.12.18-1425"></script>
 <script>
 {
 const S={DAR:'DAR Julio 2021',FAQ:'FAQ Abril 2024',ORA:'Oráculo',BAN:'Banlist'};const SL=e=>e.lab||S[e.src];
@@ -903,7 +903,7 @@ function mapRows(rows){if(!rows.length)return[];const hs=Object.keys(rows[0]);co
 for(const h of hs){const k=norm(String(h)).trim();for(const [f,al] of Object.entries(COLS))if(!m[f]&&al.includes(k))m[f]=h}
 if(!m.n)return null;
 return rows.map(r=>{const c={};for(const f of Object.keys(COLS))c[f]=m[f]!=null&&r[m[f]]!=null?String(r[m[f]]).trim():'';const x={};for(const h of hs)if(!Object.values(m).includes(h)&&r[h]!==''&&r[h]!=null)x[String(h)]=String(r[h]);if(Object.keys(x).length)c.x=x;return c}).filter(c=>c.n)}
-function prep(){if(!C.__m||!window.__CBASE)window.__CBASE=C.map(c=>({...c}));C=applyMods(window.__CBASE.map(c=>({...c})));C.__m=true;C.forEach((c,i)=>{c.i=i;c._n=norm(c.n);c._a=norm([c.n,c.al||'',c.h,c.r,c.f,c.ty,c.ed||'',c.il||''].join(' '))});
+function prep(){if(!C.__m||!window.__CBASE)window.__CBASE=C.map(c=>({...c}));C=applyMods(window.__CBASE.map(c=>({...c})));C.__m=true;C.forEach((c,i)=>{c.i=i;c._n=norm(c.n);c._a=norm([c.n,c.al||'',(c.alt||[]).join(' '),c.h,c.r,c.f,c.ty,c.ed||'',c.il||''].join(' '))});
 const opt=(id,lab,f)=>{const v=[...new Set(C.map(c=>c[f]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));$(id).innerHTML=`<option value="">${lab}: todas</option>`+v.map(x=>`<option>${esc(x)}</option>`).join('')};
 opt('ctipo','Tipo','ty');opt('craza','Raza','r');opt('cfac','Facción','f');opt('ced','Edición','e');renderCards()}
 function banOf(n){const k=bk(n);const L={pro:'Prohibida',l1:'1 copia',l2:'2 copias',l3:'3 copias (liberada)',max6:'máx. 6 copias'};const out=[];for(const e of D.filter(x=>x.src==='BAN'&&x.lst)){const lst=BFMT.some(f=>f[0]===e.fmt)?banGet(e.fmt):e.lst;for(const [t,v] of Object.entries(lst))if(Array.isArray(v)&&v.some(x=>bk(x)===k||(typeof banFind==='function'&&(banFind(x)||{}).n===n)))out.push(`${e.fmt}: ${L[t]}`)}return out}
@@ -922,13 +922,14 @@ async function banFetch(slug){const r=await fetch(`https://blog.myl.cl/wp-json/w
 const doc=new DOMParser().parseFromString(j[0].content.rendered,'text/html');const v={pro:[],l1:[],l2:[],l3:[]};let cur=null;
 const txt=h=>{const t=document.createElement('textarea');t.innerHTML=h.replace(/<[^>]+>/g,'');return t.value.replace(/\s+/g,' ').trim()};
 doc.body.querySelectorAll('h2,h3,h4,table').forEach(el=>{if(el.tagName!=='TABLE'){const t=norm(el.textContent);cur=/prohibid/.test(t)&&!/resumen/.test(t)?'pro':/(1|una) copia/.test(t)?'l1':/(2|dos) copias/.test(t)?'l2':/(3|tres) copias/.test(t)?'l3':null;return}
-if(cur)el.querySelectorAll('td').forEach(td=>td.innerHTML.split(/<br\s*\/?>/i).map(txt).filter(Boolean).forEach(n=>{if(!v[cur].some(x=>same(x,n)))v[cur].push(n)}))});
+if(cur)el.querySelectorAll('td').forEach(td=>td.innerHTML.split(/<br\s*\/?>/i).map(txt).filter(n=>/[a-zñáéíóú]{2}/i.test(n)).forEach(n=>{if(!v[cur].some(x=>same(x,n)))v[cur].push(n)}))});
 let ch=0;doc.body.querySelectorAll('p').forEach(p=>{if(!/se puede utilizar por|se encuentra prohibid/i.test(p.textContent))return;p.innerHTML.split(/<br\s*\/?>/i).forEach(l=>{const m=l.match(/<strong>(.*?)<\/strong>/i);if(!m)return;const n=txt(m[1]),t=norm(txt(l));const k=/prohibid/.test(t)?'pro':(t.match(/utilizar por (\d)/)||[])[1];const cat=k==='pro'?'pro':k==='1'?'l1':k==='2'?'l2':k==='3'?'l3':null;if(cat){banPut(v,n,cat);ch++}})});
 if(!v.pro.length&&!v.l1.length)throw new Error('no se reconoció el formato del artículo');
 v.src='blog';v.upd=`${txt(j[0].title.rendered)} · modificado ${new Date(j[0].modified).toLocaleDateString('es')}`;v.ch=ch;return v}
 const BALIAS={'berserker':'Berserk'};
 const BFC=new Map();function banFind(n){const ck=C.length+'|'+n;if(BFC.has(ck))return BFC.get(ck);const r=banFind0(n);BFC.set(ck,r);return r}
-function banFind0(n){let c=findC(n);if(c)return c;const k=norm(n).trim();if(BALIAS[k]&&(c=findC(BALIAS[k])))return c;
+const bLoose=x=>norm(String(x).replace(/[’'`´]/g,' ').replace(/[–—-]/g,' ')).replace(/\b(el|la|los|las|de|del)\b/g,'').replace(/[^a-z0-9]/g,'');
+function banFind0(n){let c=findC(n);if(c&&c.img)return c;const k=norm(n).trim();const lk=bLoose(n);if(lk){const L=C.filter(x=>bLoose(x.n)===lk||(x.al&&bLoose(x.al)===lk)||(x.alt||[]).some(a=>bLoose(a)===lk));const w=L.find(x=>x.img)||L[0];if(w)return w}if(c)return c;if(BALIAS[k]&&(c=findC(BALIAS[k])))return c;
 const b=k.replace(/^(el|la|los|las) /,'');for(const v of [b,'la '+b,'el '+b,'los '+b,'las '+b,b.replace(/s$/,''),b+'s',b.replace(/ de /g,' del '),b.replace(/ del /g,' de ')])if(v!==k&&(c=C.find(x=>x._n===v)))return c;
 const lim=b.length>=7?2:1;let best=null,bd=9;for(const x of C){const xn=x._n.replace(/^(el|la|los|las) /,'');if(Math.abs(xn.length-b.length)>lim)continue;const d=lev(xn,b);if(d<bd||d===bd&&best&&x.src!=='tienda'&&best.src==='tienda'){bd=d;best=x}}return bd<=lim?best:null}
 let bEdit=false;
@@ -1359,7 +1360,7 @@ return mainH+(q&&!mainH?'<h3>Respuesta</h3><p>No pude identificar qué carta se 
 /* Mesa */
 const M={yo:[],op:[],st:[]};try{Object.assign(M,JSON.parse(localStorage.getItem('myl-mesa')||'{}'))}catch(x){}
 const saveM=()=>{try{localStorage.setItem('myl-mesa',JSON.stringify(M))}catch(x){}};
-const findC=n=>{const k=norm(n);return C.find(c=>c._n===k)||C.find(c=>c.al&&norm(c.al)===k)};
+const findC=n=>{const k=norm(n);return C.find(c=>c._n===k)||C.find(c=>c.al&&norm(c.al)===k)||C.find(c=>c.alt&&c.alt.some(a=>norm(a)===k))};
 const pimg=n=>{const c=findC(n);return c&&c.img?`<img class="pthumb" data-img="${esc(c.img)}" alt="">`:''};
 const pill=(n,z,k)=>`<span class="pill${findC(n)?'':' nf'}" title="${findC(n)?'En la base':'No está en la base'}">${pimg(n)}${esc(n)}<button data-rm="${z}" data-k="${k}" aria-label="Quitar">×</button></span>`;
 function renderM(){$('zyo').innerHTML=M.yo.map((n,k)=>pill(n,'yo',k)).join('')||'<p class="note">Vacío</p>';$('zop').innerHTML=M.op.map((n,k)=>pill(n,'op',k)).join('')||'<p class="note">Vacío</p>';
