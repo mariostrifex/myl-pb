@@ -45,12 +45,8 @@ def main():
     hoy = datetime.datetime.utcnow().strftime('%Y-%m-%d')
     with open(os.path.join(RAIZ, 'biblioteca.js'), 'w', encoding='utf-8') as fh:
         fh.write('window.MYL_BIBLIO_FECHA=' + json.dumps(hoy) + ';window.MYL_BIBLIO=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';')
-    vj = os.path.join(RAIZ, 'version.json')
-    try: v = json.load(open(vj, encoding='utf-8'))
-    except Exception: v = {}
-    if nuevas or '--forzar' in sys.argv:
-        v['v'] = datetime.datetime.utcnow().strftime('%Y.%m.%d-%H%M'); v['nota'] = f'Biblioteca myl.cl actualizada ({len(out)} versiones, {nuevas} imágenes nuevas)'
-        json.dump(v, open(vj, 'w', encoding='utf-8'), ensure_ascii=False)
+    # No se toca version.json: biblioteca.js se sirve siempre desde la red (sw.js), así la app la toma sola
+    # y no hay conflictos al subir un zip nuevo de la app.
     print(f'{len(out)} versiones, {nuevas} imágenes nuevas')
 
 if __name__ == '__main__':

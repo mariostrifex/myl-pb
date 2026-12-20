@@ -61,14 +61,15 @@ CARTAS: AGREGAR, EDITAR Y ELEGIR VERSIÓN (pestaña Cartas)
 BIBLIOTECA AUTOMÁTICA DESDE myl.cl (GitHub Actions)
 - myl.cl no deja que el navegador lea su API ni sus imágenes desde otra página, por eso la descarga la
   hace GitHub: el archivo .github/workflows/biblioteca.yml corre tools/biblioteca.py todos los lunes
-  y guarda en el repositorio biblioteca.js, las imágenes nuevas en vimg/ y version.json.
+  y guarda en el repositorio biblioteca.js y las imágenes nuevas en vimg/ (no toca version.json).
 - Para correrlo cuando quieras: en GitHub > pestaña Actions > "Actualizar biblioteca myl.cl" > Run workflow.
   (La primera vez, si Actions pide habilitarse, acéptalo. En Settings > Actions > General, "Workflow
   permissions" debe estar en "Read and write".)
 - Después, en el teléfono, "⟳ Buscar actualización" trae la biblioteca nueva.
-- Antes de subir un zip nuevo desde GitHub Desktop, haz "Fetch/Pull" para traer lo que guardó la Action.
+- IMPORTANTE: antes de copiar un zip nuevo, en GitHub Desktop haz "Fetch origin" y luego "Pull origin"
+  para traer lo que guardó la Action. Si igual aparece un conflicto, elige SIEMPRE la versión del zip
+  ("Use my changes" / la tuya) y revisa que ningún archivo quede con líneas <<<<<<< o >>>>>>>.
 - También se puede correr en el PC: pip install requests pillow  y  python tools/biblioteca.py
-<<<<<<< HEAD
 
 PRODUCTOS (pestaña Productos)
 - "Lanzamientos": kits raciales, toolkits, lootbox, relatos, mazos, Leyendas y aniversarios de Primer Bloque
@@ -76,5 +77,3 @@ PRODUCTOS (pestaña Productos)
   "Actualizar desde blog.myl.cl" vuelve a leer la categoría Lanzamientos (funciona en el teléfono).
 - "Promos y JO": las cartas de Juego Organizado, coleccionista, secretas y promocionales agrupadas por
   serie, con el arte de cada versión (sale de biblioteca.js).
-=======
->>>>>>> 5ff2e0e3c00a2b32aaa95a6a3e7f3b7ebd9e8cb9
