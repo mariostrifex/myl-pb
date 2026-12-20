@@ -205,6 +205,16 @@ header .wrap h1{font-size:clamp(22px,7vw,30px)!important;line-height:1.1}header 
 @media (max-width:600px){.pgrid{grid-template-columns:repeat(3,1fr);gap:6px}.pcard{font-size:11.5px}.prod>summary{padding:10px}}
 .jost{display:inline-block;font:700 10.5px Inter,sans-serif;letter-spacing:.03em;text-transform:uppercase;padding:2px 7px;border-radius:5px;color:#fff;background:#7a6a55}.jost.now{background:#2e7d32}.jost.next{background:#1565c0}.jost.past{background:#8d7b68}
 .pcard .jost{align-self:center;margin-top:2px}.joh{font:700 17px Cinzel,Georgia,serif;margin:14px 0 6px}.joev{border:2px solid #2e7d32;border-radius:12px;padding:10px 12px;margin:8px 0;background:var(--card)}.joev.next{border-color:#1565c0}
+nav{scroll-behavior:smooth;scroll-padding:0 24px;-webkit-overflow-scrolling:touch}
+@media (max-width:600px){
+nav{gap:4px;margin-top:10px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px;letter-spacing:.02em}
+.pmodes{display:grid!important;grid-template-columns:repeat(3,1fr);width:100%}
+.pmodes button{width:auto!important;padding:0 4px!important;font-size:13px!important;min-height:40px;white-space:nowrap}
+.prow{flex-wrap:wrap}.prow #pq{flex:1 1 100%}.prow #pblogctl{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}.prow #pblogctl.hide{display:none}
+.prow #pblogctl select,.prow #pblogctl button{width:100%;min-width:0;font-size:13px;padding:8px 6px}
+#v-prod>p.note:first-of-type{font-size:13px}
+}
 .iabar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--frame);border-radius:10px;padding:10px 14px;margin:0 0 16px}.iabar .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:#9a8a70}.iabar .dot.on{background:#2e7d4f;box-shadow:0 0 6px #2e7d4f}#v-juez textarea{min-height:150px}.box .k{font-weight:600;color:var(--acc)}#mans{white-space:normal}#mans h3{font:700 18px Cinzel,Georgia,serif;margin:14px 0 6px}#mans li{margin:8px 0}.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:2px 0 10px}.hrow .sub{margin:0}.appupd{background:rgba(255,255,255,.08);border:1px solid rgba(212,167,60,.6);color:#f1d48a;border-radius:999px;padding:6px 14px;min-height:36px;font:600 13px Inter,sans-serif;cursor:pointer}.appupd.new{background:#2e7d4f;border-color:#9be3b5;color:#fff;animation:pulse 1.6s infinite}@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(46,125,79,.25)}}</style>
 </head>
 <body>
@@ -337,8 +347,8 @@ header .wrap h1{font-size:clamp(22px,7vw,30px)!important;line-height:1.1}header 
 <section id="v-prod" class="hide">
 <h2>Productos</h2>
 <p class="note">Lanzamientos de Primer Bloque (kits, toolkits, lootbox, relatos, mazos, Leyendas) y las series de cartas promocionales y de Juego Organizado.</p>
-<div class="row"><span class="bview" role="group" aria-label="Vista" style="margin-left:0"><button type="button" data-pmode="blog" aria-pressed="true" style="width:auto;padding:0 12px">Lanzamientos</button><button type="button" data-pmode="series" aria-pressed="false" style="width:auto;padding:0 12px">Promos y JO</button><button type="button" data-pmode="jo" aria-pressed="false" style="width:auto;padding:0 12px">Calendario JO</button></span></div>
-<div class="row"><input id="pq" type="search" placeholder="Buscar producto o carta" aria-label="Buscar producto o carta"><span id="pblogctl" class="row" style="margin:0"><select id="ptipo" aria-label="Tipo"><option value="">Todos los tipos</option></select><button class="ghost" id="pupd" type="button">Actualizar desde blog.myl.cl</button></span></div>
+<div class="row"><span class="bview pmodes" id="pmodes" role="group" aria-label="Vista" style="margin-left:0"><button type="button" data-pmode="blog" aria-pressed="true" style="width:auto;padding:0 12px">Lanzamientos</button><button type="button" data-pmode="series" aria-pressed="false" style="width:auto;padding:0 12px">Promos y JO</button><button type="button" data-pmode="jo" aria-pressed="false" style="width:auto;padding:0 12px">Calendario JO</button></span></div>
+<div class="row prow"><input id="pq" type="search" placeholder="Buscar producto o carta" aria-label="Buscar producto o carta"><span id="pblogctl" class="row" style="margin:0"><select id="ptipo" aria-label="Tipo"><option value="">Todos los tipos</option></select><button class="ghost" id="pupd" type="button">Actualizar desde blog.myl.cl</button></span></div>
 <p id="pjoctl" class="hide"><button class="ghost" id="pjoupd" type="button">Actualizar calendario JO</button></p>
 <p id="pst" class="note"></p>
 <div id="prodres"></div>
@@ -408,12 +418,12 @@ header .wrap h1{font-size:clamp(22px,7vw,30px)!important;line-height:1.1}header 
 
 
 </div></main>
-<script>window.APP_VER='2026.12.20-0229';window.MYL_IMG_DIR='img/'</script>
-<script src="data.js?v=2026.12.20-0229"></script>
-<script src="cartas.js?v=2026.12.20-0229"></script>
-<script src="aprendido.js?v=2026.12.20-0229"></script>
-<script src="cartas-mod.js?v=2026.12.20-0229"></script>
-<script src="productos.js?v=2026.12.20-0229"></script>
+<script>window.APP_VER='2026.12.20-0241';window.MYL_IMG_DIR='img/'</script>
+<script src="data.js?v=2026.12.20-0241"></script>
+<script src="cartas.js?v=2026.12.20-0241"></script>
+<script src="aprendido.js?v=2026.12.20-0241"></script>
+<script src="cartas-mod.js?v=2026.12.20-0241"></script>
+<script src="productos.js?v=2026.12.20-0241"></script>
 <script>
 {
 const S={DAR:'DAR Julio 2021',FAQ:'FAQ Abril 2024',ORA:'Oráculo',BAN:'Banlist'};const SL=e=>e.lab||S[e.src];
@@ -444,7 +454,7 @@ const GK=['4.5.3','4.6.2','4.6.6','4.6.7','4.6.9','4.7 ','4.8 ','4.9 ','4.10','4
 function renderGuia(){$('phases').innerHTML=PH.map(([n,k])=>`<button data-k="${k}">${n}</button>`).join('');
 $('glist').innerHTML=GK.map(k=>D.find(e=>e.src==='DAR'&&e.t.startsWith(k))).filter(Boolean).map(e=>card(e,null)).join('')}
 const views=['buscar','guia','fav','afectar','cartas','ban','prod','mesa','juez','local'];
-function show(v){if(!views.includes(v))v='buscar';views.forEach(x=>$('v-'+x).classList.toggle('hide',x!==v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));
+function show(v){if(!views.includes(v))v='buscar';views.forEach(x=>$('v-'+x).classList.toggle('hide',x!==v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));setTimeout(()=>{try{tabIntoView(document.querySelector('nav button[aria-selected=true]'))}catch(x){}},30);
 if(v==='fav')renderFav();if(location.hash.slice(1)!==v)history.replaceState(null,'','#'+v)}
 document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
@@ -837,6 +847,11 @@ h+=`<p><b>${tipo==='Premier'?'Torneo Premier':tipo==='Liga'?'Liga (Top 3)':'Avan
 h+='</div></details>'}
 return h+`<p class="note">Fuente: <a href="${esc(D.url||('https://blog.myl.cl/'+JO_SLUG+'/'))}" target="_blank" rel="noopener">Nueva Temporada de Juego Organizado PB 2026</a>${D.fecha?' · leído el '+esc(D.fecha):''}. Las cartas JO de años anteriores aparecen en «Promos y JO» sin fecha, porque MYL no publica cuándo se entregó cada una.</p>`}
 
+/* Pestañas visibles */
+function tabIntoView(b){if(!b)return;const n=b.parentElement;if(!n||n.scrollWidth<=n.clientWidth+2)return;const x=b.offsetLeft-(n.clientWidth-b.offsetWidth)/2;n.scrollTo({left:Math.max(0,x),behavior:'smooth'})}
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTimeout(()=>tabIntoView(b),30)});
+addEventListener('load',()=>setTimeout(()=>tabIntoView(document.querySelector('nav button[aria-selected=true]')),300));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pmode],[data-bview]');if(b)setTimeout(()=>tabIntoView(b),30)});
 /* Aprendido */
 const LK='myl-aprendido';
 function lLocal(){try{return JSON.parse(localStorage.getItem(LK)||'[]')}catch(x){return []}}
