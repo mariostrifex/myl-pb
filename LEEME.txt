@@ -68,6 +68,7 @@ BIBLIOTECA AUTOMÁTICA DESDE myl.cl (GitHub Actions)
 - Después, en el teléfono, "⟳ Buscar actualización" trae la biblioteca nueva.
 - Antes de subir un zip nuevo desde GitHub Desktop, haz "Fetch/Pull" para traer lo que guardó la Action.
 - También se puede correr en el PC: pip install requests pillow  y  python tools/biblioteca.py
+<<<<<<< HEAD
 
 PRODUCTOS (pestaña Productos)
 - "Lanzamientos": kits raciales, toolkits, lootbox, relatos, mazos, Leyendas y aniversarios de Primer Bloque
@@ -75,3 +76,5 @@ PRODUCTOS (pestaña Productos)
   "Actualizar desde blog.myl.cl" vuelve a leer la categoría Lanzamientos (funciona en el teléfono).
 - "Promos y JO": las cartas de Juego Organizado, coleccionista, secretas y promocionales agrupadas por
   serie, con el arte de cada versión (sale de biblioteca.js).
+=======
+>>>>>>> 5ff2e0e3c00a2b32aaa95a6a3e7f3b7ebd9e8cb9
