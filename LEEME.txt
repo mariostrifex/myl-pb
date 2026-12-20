@@ -47,3 +47,31 @@ ACTUALIZAR LA APP INSTALADA (GitHub Pages)
 
 GEMINI: con "auto" en Modelo y el cambio automático activado, la app usa el mejor modelo disponible y,
 si uno agota su cuota gratuita, pasa al siguiente (Pro → Flash → Flash-Lite). Muestra qué modelo respondió.
+
+CARTAS: AGREGAR, EDITAR Y ELEGIR VERSIÓN (pestaña Cartas)
+- "➕ Agregar carta a mano": nombre, tipo, raza, edición, coste, fuerza, habilidad e imagen (se achica sola).
+- En cada carta: "✎ Editar" (cambiar texto o quitarla) y "🎨 Versiones" (ver todas sus impresiones).
+- "📚 Biblioteca myl.cl": las 6.054 impresiones de Primer Bloque (artes alternativos, reworks, promos)
+  con su imagen. Elige "Solo el arte" (mantiene el texto de tu base) o "Arte y texto" (por ejemplo, un
+  rework) y toca "Usar esta". Marca "Solo cartas que no están en mi base" para agregar las nuevas.
+- Los cambios quedan en este equipo. Para tenerlos en todos lados: "💾 Exportar mis cambios" descarga
+  cartas-mod.js; cópialo junto a index.html y súbelo (commit + push). "📥 Importar" hace lo inverso.
+  Este zip NO trae cartas-mod.js, así que no se pisa al actualizar.
+
+BIBLIOTECA AUTOMÁTICA DESDE myl.cl (GitHub Actions)
+- myl.cl no deja que el navegador lea su API ni sus imágenes desde otra página, por eso la descarga la
+  hace GitHub: el archivo .github/workflows/biblioteca.yml corre tools/biblioteca.py todos los lunes
+  y guarda en el repositorio biblioteca.js, las imágenes nuevas en vimg/ y version.json.
+- Para correrlo cuando quieras: en GitHub > pestaña Actions > "Actualizar biblioteca myl.cl" > Run workflow.
+  (La primera vez, si Actions pide habilitarse, acéptalo. En Settings > Actions > General, "Workflow
+  permissions" debe estar en "Read and write".)
+- Después, en el teléfono, "⟳ Buscar actualización" trae la biblioteca nueva.
+- Antes de subir un zip nuevo desde GitHub Desktop, haz "Fetch/Pull" para traer lo que guardó la Action.
+- También se puede correr en el PC: pip install requests pillow  y  python tools/biblioteca.py
+
+PRODUCTOS (pestaña Productos)
+- "Lanzamientos": kits raciales, toolkits, lootbox, relatos, mazos, Leyendas y aniversarios de Primer Bloque
+  según blog.myl.cl, con fecha, precio publicado, contenido, cartas destacadas y enlace al artículo.
+  "Actualizar desde blog.myl.cl" vuelve a leer la categoría Lanzamientos (funciona en el teléfono).
+- "Promos y JO": las cartas de Juego Organizado, coleccionista, secretas y promocionales agrupadas por
+  serie, con el arte de cada versión (sale de biblioteca.js).

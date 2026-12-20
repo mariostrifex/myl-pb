@@ -170,6 +170,41 @@ header .sub{display:inline-block;font:700 14px Cinzel,Georgia,serif;letter-spaci
 .atpop{border:2px solid var(--frame);border-radius:10px;background:var(--card);margin:-4px 0 10px;max-height:300px;overflow:auto;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .atpop button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 12px;min-height:44px;font:15px Inter,sans-serif;color:var(--ink);cursor:pointer}
 .atpop button .note{margin-left:auto;font-size:12.5px}.atpop button[aria-selected=true],.atpop button:hover{background:var(--hl)}.atpop .pthumb{width:28px;margin:0}
+.ficha{border:2px solid var(--frame);border-radius:10px;padding:10px 14px;margin:10px 0;background:var(--soft)}
+.ficha h4{font:700 17px Cinzel,Georgia,serif;margin:0 0 4px;color:var(--acc)}.ficha ul{margin:6px 0;padding-left:20px}.ficha li{margin:4px 0}
+.ficha .k{font-weight:700;color:var(--acc);margin:10px 0 4px}.kw{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin:2px;font-size:12px}
+.fqa{border-top:1px solid var(--line);padding:6px 0}.fqa summary{cursor:pointer;font-weight:600;list-style:none}.fqa summary::-webkit-details-marker{display:none}.fqa p{margin:6px 0 2px}
+.rl{background:none;border:0;color:var(--acc);font-weight:700;cursor:pointer;padding:0 2px;font:inherit}
+.bibc{border-top:1px solid var(--line);padding:10px 0}.bibh{margin-bottom:6px}.bibg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.bibv{border:2px solid var(--line);border-radius:10px;padding:6px;background:var(--card);display:flex;flex-direction:column;gap:4px;font-size:12.5px}.bibv.cur{border-color:#2e7d4f;box-shadow:0 0 0 2px rgba(46,125,79,.25)}
+.bibv img,.bibv .bph{width:100%;aspect-ratio:400/573;object-fit:cover;border-radius:6px;background:#3a2a18}.bibv .bph{display:flex;align-items:center;justify-content:center;color:#f3e8d2;font-size:12px}
+.bibv details p{margin:4px 0;font-size:12.5px}.bibv .ghost{min-height:36px;padding:6px 8px}.difft{background:#ef7d00;color:#fff;border-radius:4px;padding:1px 6px;font-size:11px;align-self:flex-start}
+#gform label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px}#gform input[type=text],#gform select{font:16px Inter,sans-serif;padding:8px 10px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.bl{cursor:pointer;min-height:34px}.bl i{font-style:normal;opacity:.75;font-weight:500}
+.bview{margin-left:auto;display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}.bview button{border:0;background:var(--card);color:var(--ink,inherit);font-size:17px;width:40px;min-height:34px;cursor:pointer}.bview button[aria-pressed=true]{background:var(--wine2);color:#fff}
+.bh{scroll-margin-top:70px}
+.blistm .bgrid{display:flex;flex-direction:column;gap:6px}
+.blistm .btile{flex-direction:row;align-items:center;text-align:left;gap:10px;padding:5px 10px 5px 5px;border-width:0 0 0 6px;border-radius:8px}
+.blistm .btile img,.blistm .btile .bph{width:44px;min-width:44px;aspect-ratio:400/573;border-radius:4px;font-size:0;padding:0}
+.blistm .btile b{flex:1;font-size:15px}.blistm .btile small{font-size:12px;text-align:right}
+.blistm .bbadge{position:static;transform:none;order:3;font-size:10px;padding:2px 6px}
+@media (max-width:600px){
+header .wrap h1{font-size:clamp(22px,7vw,30px)!important;line-height:1.1}header p{display:none}
+.blegend{position:sticky;top:0;z-index:5;background:#f3e6c8;padding:8px 6px;margin:6px -6px;border-bottom:1px solid var(--line);gap:6px;flex-wrap:nowrap;overflow-x:auto;box-shadow:0 4px 8px rgba(0,0,0,.12)}.bl{white-space:nowrap;flex:none}.bview{flex:none}
+@media (prefers-color-scheme:dark){.blegend{background:#2a1d12}}
+.bl{font-size:12px;padding:3px 7px}
+.brow{display:grid;grid-template-columns:1fr 1fr;gap:8px}.brow #bupd{grid-column:1/-1;font-size:13px;padding:10px}.brow .ghost{font-size:13px;padding:8px 6px}
+.bgrid{grid-template-columns:repeat(3,1fr);gap:7px}
+.btile{padding:4px 4px 6px;border-width:2px}.btile b{font-size:12px}.btile small{font-size:10.5px}
+.bbadge{top:6px;font-size:9px;padding:2px 5px;letter-spacing:.03em}
+.bh{font-size:17px}
+}
+.prod{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:8px 0}.prod>summary{padding:12px 14px;cursor:pointer;list-style:none}.prod>summary::-webkit-details-marker{display:none}.prod .pbody{padding:0 14px 12px}
+.ptag{display:inline-block;font:700 11px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:5px;background:#7a5b2e;color:#fff;vertical-align:2px}.ptag.kit{background:#2e7d32}.ptag.tk{background:#1565c0}.ptag.lb{background:#6a1b9a}.ptag.jo{background:#c62828}.ptag.ley{background:#b8860b}.ptag.rel{background:#00695c}.ptag.mazo{background:#5d4037}.ptag.ani{background:#ad1457}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:9px;margin:8px 0}.pcard{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px;text-align:center;display:flex;flex-direction:column;gap:3px;cursor:pointer;font-size:12.5px}.pcard img,.pcard .bph{width:100%;aspect-ratio:400/573;object-fit:cover;border-radius:5px;background:#3a2a18}.pcard .bph{display:flex;align-items:center;justify-content:center;color:#f3e8d2;padding:6px;font-size:12px}.pcard small{color:var(--mut);font-size:11px}
+@media (max-width:600px){.pgrid{grid-template-columns:repeat(3,1fr);gap:6px}.pcard{font-size:11.5px}.prod>summary{padding:10px}}
+.jost{display:inline-block;font:700 10.5px Inter,sans-serif;letter-spacing:.03em;text-transform:uppercase;padding:2px 7px;border-radius:5px;color:#fff;background:#7a6a55}.jost.now{background:#2e7d32}.jost.next{background:#1565c0}.jost.past{background:#8d7b68}
+.pcard .jost{align-self:center;margin-top:2px}.joh{font:700 17px Cinzel,Georgia,serif;margin:14px 0 6px}.joev{border:2px solid #2e7d32;border-radius:12px;padding:10px 12px;margin:8px 0;background:var(--card)}.joev.next{border-color:#1565c0}
 .iabar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--frame);border-radius:10px;padding:10px 14px;margin:0 0 16px}.iabar .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:#9a8a70}.iabar .dot.on{background:#2e7d4f;box-shadow:0 0 6px #2e7d4f}#v-juez textarea{min-height:150px}.box .k{font-weight:600;color:var(--acc)}#mans{white-space:normal}#mans h3{font:700 18px Cinzel,Georgia,serif;margin:14px 0 6px}#mans li{margin:8px 0}.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:2px 0 10px}.hrow .sub{margin:0}.appupd{background:rgba(255,255,255,.08);border:1px solid rgba(212,167,60,.6);color:#f1d48a;border-radius:999px;padding:6px 14px;min-height:36px;font:600 13px Inter,sans-serif;cursor:pointer}.appupd.new{background:#2e7d4f;border-color:#9be3b5;color:#fff;animation:pulse 1.6s infinite}@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(46,125,79,.25)}}</style>
 </head>
 <body>
@@ -185,6 +220,7 @@ header .sub{display:inline-block;font:700 14px Cinzel,Georgia,serif;letter-spaci
 <button role="tab" data-v="afectar" aria-selected="false">Objetivo y afectar</button>
 <button role="tab" data-v="cartas" aria-selected="false">Cartas</button>
 <button role="tab" data-v="ban" aria-selected="false">Banlist</button>
+<button role="tab" data-v="prod" aria-selected="false">Productos</button>
 <button role="tab" data-v="mesa" aria-selected="false">Mesa de jugada</button>
 <button role="tab" data-v="juez" aria-selected="false" id="tabJuez">Juez IA</button>
 <button role="tab" data-v="ia" aria-selected="false" title="Conexión IA">⚙ Conexión IA</button>
@@ -269,6 +305,12 @@ header .sub{display:inline-block;font:700 14px Cinzel,Georgia,serif;letter-spaci
 <input type="search" id="cq" placeholder="Buscar carta por nombre o habilidad" aria-label="Buscar carta">
 <select id="ctipo" aria-label="Tipo"></select><select id="craza" aria-label="Raza"></select><select id="cfac" aria-label="Facción"></select><select id="ced" aria-label="Edición"></select>
 </div>
+<div class="row"><button class="ghost" type="button" id="gadd">➕ Agregar carta a mano</button><button class="ghost" type="button" id="gbopen">📚 Biblioteca myl.cl: versiones y artes</button><button class="ghost" type="button" id="gexp" title="Descarga cartas-mod.js para dejar tus cambios en todos tus dispositivos">💾 Exportar mis cambios</button><label class="ghost" style="display:inline-flex;align-items:center;cursor:pointer" title="Importa un cartas-mod.js o .json exportado">📥 Importar<input id="gimp" type="file" accept=".js,.json" class="hide"></label><span class="note" id="gst"></span></div>
+<div id="gform" class="box hide" style="margin-bottom:14px"></div>
+<div id="gbib" class="box hide" style="margin-bottom:14px"><h3 style="margin-top:0">Biblioteca myl.cl</h3><p class="note" id="gbst"></p>
+<div class="row"><input id="gbq" type="search" placeholder="Nombre o texto de la carta" aria-label="Buscar en la biblioteca"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="gbnew"> Solo las que no están en mi base</label></div>
+<div class="row"><label>Al elegir una versión usar: <select id="gbtxt"><option value="todo">su arte y su texto</option><option value="arte">solo su arte (mantener mi texto)</option></select></label><span class="note" id="gbst2"></span><button class="ghost" type="button" id="gbclose">Cerrar</button></div>
+<div id="gbres"></div></div>
 <div class="count" id="ccount">Sin base de cartas cargada.</div>
 <div id="clist"></div>
 <details class="box" id="cup" style="margin-top:18px"><summary style="cursor:pointer;font-weight:600;min-height:32px">Cargar o reemplazar la base desde Excel</summary>
@@ -282,15 +324,24 @@ header .sub{display:inline-block;font:700 14px Cinzel,Georgia,serif;letter-spaci
 <section id="v-ban" class="hide">
 <h2>Banlist</h2>
 <div class="row"><select id="bfmt" aria-label="Formato"></select><input id="bq" type="search" placeholder="Buscar en la banlist" aria-label="Buscar en la banlist"></div>
-<div class="row"><button class="btn" id="bupd" type="button">Actualizar desde blog.myl.cl</button><button class="ghost" id="bedit" type="button" aria-pressed="false">Editar a mano</button><button class="ghost" id="breset" type="button">Volver a la lista incluida</button></div>
+<div class="row brow"><button class="btn" id="bupd" type="button">Actualizar desde blog.myl.cl</button><button class="ghost" id="bedit" type="button" aria-pressed="false">Editar a mano</button><button class="ghost" id="breset" type="button">Volver a la lista incluida</button></div>
 <p id="bst" class="note"></p>
 <div id="badd" class="box hide" style="margin-bottom:14px"><h3 style="margin-top:0">Agregar o mover una carta</h3>
 <div class="row"><input id="bname" type="text" list="bnames" placeholder="Nombre de la carta" aria-label="Nombre de la carta"><datalist id="bnames"></datalist>
 <select id="bcat" aria-label="Límite"><option value="pro">Prohibida</option><option value="l1">1 copia</option><option value="l2">2 copias</option><option value="l3">3 copias (liberada)</option><option value="del">Quitar de la banlist</option></select>
 <button class="btn" id="baddb" type="button">Aplicar</button></div>
 <p class="note">Los cambios se guardan en este dispositivo. Toca la × de una carta para quitarla.</p></div>
-<div class="blegend"><span class="bl pro">Prohibida</span><span class="bl l1">1 copia</span><span class="bl l2">2 copias</span><span class="bl l3">Liberada (3)</span></div>
+<div class="blegend" id="blegend"><button type="button" class="bl pro" data-bj="pro">Prohibida <i></i></button><button type="button" class="bl l1" data-bj="l1">1 copia <i></i></button><button type="button" class="bl l2" data-bj="l2">2 copias <i></i></button><button type="button" class="bl l3" data-bj="l3">Liberada <i></i></button><span class="bview" role="group" aria-label="Vista"><button type="button" data-bview="grid" aria-pressed="true" title="Ver como cartas">▦</button><button type="button" data-bview="list" aria-pressed="false" title="Ver como lista">☰</button></span></div>
 <div id="blist"></div>
+</section>
+<section id="v-prod" class="hide">
+<h2>Productos</h2>
+<p class="note">Lanzamientos de Primer Bloque (kits, toolkits, lootbox, relatos, mazos, Leyendas) y las series de cartas promocionales y de Juego Organizado.</p>
+<div class="row"><span class="bview" role="group" aria-label="Vista" style="margin-left:0"><button type="button" data-pmode="blog" aria-pressed="true" style="width:auto;padding:0 12px">Lanzamientos</button><button type="button" data-pmode="series" aria-pressed="false" style="width:auto;padding:0 12px">Promos y JO</button><button type="button" data-pmode="jo" aria-pressed="false" style="width:auto;padding:0 12px">Calendario JO</button></span></div>
+<div class="row"><input id="pq" type="search" placeholder="Buscar producto o carta" aria-label="Buscar producto o carta"><span id="pblogctl" class="row" style="margin:0"><select id="ptipo" aria-label="Tipo"><option value="">Todos los tipos</option></select><button class="ghost" id="pupd" type="button">Actualizar desde blog.myl.cl</button></span></div>
+<p id="pjoctl" class="hide"><button class="ghost" id="pjoupd" type="button">Actualizar calendario JO</button></p>
+<p id="pst" class="note"></p>
+<div id="prodres"></div>
 </section>
 <section id="v-local" class="hide">
 <h2>Consulta local</h2>
@@ -357,10 +408,12 @@ header .sub{display:inline-block;font:700 14px Cinzel,Georgia,serif;letter-spaci
 
 
 </div></main>
-<script>window.APP_VER='2026.12.18-0322';window.MYL_IMG_DIR='img/'</script>
-<script src="data.js?v=2026.12.18-0322"></script>
-<script src="cartas.js?v=2026.12.18-0322"></script>
-<script src="aprendido.js?v=2026.12.18-0322"></script>
+<script>window.APP_VER='2026.12.20-0210';window.MYL_IMG_DIR='img/'</script>
+<script src="data.js?v=2026.12.20-0210"></script>
+<script src="cartas.js?v=2026.12.20-0210"></script>
+<script src="aprendido.js?v=2026.12.20-0210"></script>
+<script src="cartas-mod.js?v=2026.12.20-0210"></script>
+<script src="productos.js?v=2026.12.20-0210"></script>
 <script>
 {
 const S={DAR:'DAR Julio 2021',FAQ:'FAQ Abril 2024',ORA:'Oráculo',BAN:'Banlist'};const SL=e=>e.lab||S[e.src];
@@ -390,7 +443,7 @@ const PH=[['Agrupación','5.1 '],['Vigilia','5.2 '],['Batalla Mitológica','5.3 
 const GK=['4.5.3','4.6.2','4.6.6','4.6.7','4.6.9','4.7 ','4.8 ','4.9 ','4.10','4.11 ','4.13','4.14'];
 function renderGuia(){$('phases').innerHTML=PH.map(([n,k])=>`<button data-k="${k}">${n}</button>`).join('');
 $('glist').innerHTML=GK.map(k=>D.find(e=>e.src==='DAR'&&e.t.startsWith(k))).filter(Boolean).map(e=>card(e,null)).join('')}
-const views=['buscar','guia','fav','afectar','cartas','ban','mesa','juez','local','ia'];
+const views=['buscar','guia','fav','afectar','cartas','ban','prod','mesa','juez','local'];
 function show(v){if(!views.includes(v))v='buscar';views.forEach(x=>$('v-'+x).classList.toggle('hide',x!==v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));
 if(v==='fav')renderFav();if(location.hash.slice(1)!==v)history.replaceState(null,'','#'+v)}
 document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)});
@@ -478,7 +531,7 @@ refs.innerHTML=(FF.length?`<h2 style="margin-top:20px">Resoluciones oficiales de
 /* Juez IA */
 function rulesAI(text,n){const ts=toks(text);let ctx=D.map(e=>[score(e,ts),e]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,n).map(x=>x[1]);
 const keys=GK.slice(0,3).concat(/objetiv|afect|habilidad|jugador|inmun|no puede ser|pierde|caja|talisman|destru|baraj|dester/.test(norm(text))?['4.12 ','4.12.1','4.5.4','4.6.8.1','4.6.8.2','4.1.4','4.6.11']:[]);const core=keys.map(k=>D.find(e=>e.src==='DAR'&&e.t.startsWith(k))).filter(e=>e&&!ctx.includes(e));return ctx.concat(core)}
-const cardTxt=c=>`${c.n}${banOf(c.n).length?' · Banlist: '+banOf(c.n).join('; '):''}${c.ty?' — '+c.ty:''}${c.r?' · Raza: '+c.r:''}${c.f?' · Facción: '+c.f:''}${c.c!==''&&c.c!=null?' · Coste '+c.c:''}${c.fz!==''&&c.fz!=null?' · Fuerza '+c.fz:''}${c.e?' · '+c.e:''}\nHabilidad: ${c.h||'(sin texto en la base)'}${c.x?'\n'+Object.entries(c.x).map(([k,v])=>k+': '+v).join('\n'):''}`;
+const cardTxt=c=>`${c.n}${banOf(c.n).length?' · Banlist: '+banOf(c.n).join('; '):''}${c.ty?' — '+c.ty:''}${c.r?' · Raza: '+c.r:''}${c.f?' · Facción: '+c.f:''}${c.c!==''&&c.c!=null?' · Coste '+c.c:''}${c.fz!==''&&c.fz!=null?' · Fuerza '+c.fz:''}${c.e?' · '+c.e:''}\nHabilidad: ${c.h||'(sin texto en la base)'}${c.x?'\n'+Object.entries(c.x).map(([k,v])=>k+': '+v).join('\n'):''}`+(()=>{const f=fichaFor(c.n);return f?'\nGuía de resolución de la app: '+f.hab.map(([t,d])=>t+': '+d).join(' | ')+(f.ojo.length?' | Ojo: '+f.ojo.join(' | '):''):''})();
 const STOPW=new Set(['de','del','la','el','los','las','y','en','a','al','un','una','the','of']);
 const nameToks=n=>norm(n).replace(/\([^)]*\)/g,' ').split(/[^a-z0-9ñ]+/).filter(w=>w&&!STOPW.has(w));
 function cardsIn(text,max){const t=' '+norm(text).replace(/[^a-z0-9ñ]+/g,' ')+' ';const out=[];
@@ -489,18 +542,313 @@ out.sort((a,b)=>b[0]-a[0]);const res=[];for(const [,c] of out){const kk=c._k.joi
 return res.slice(0,max||12)}
 function mdH(t){const e=esc(t).replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>').replace(/(^|[\s(])\*([^*\n]+)\*/g,'$1<i>$2</i>').replace(/`([^`\n]+)`/g,'<code>$1</code>');
 return e.split('\n').map(l=>{let m;if((m=l.match(/^#{1,4}\s+(.*)/)))return'<h3>'+m[1]+'</h3>';if((m=l.match(/^\s*[-*•]\s+(.*)/)))return'<li>'+m[1]+'</li>';if((m=l.match(/^\s*(\d+)[.)]\s+(.*)/)))return'<li value="'+m[1]+'">'+m[2]+'</li>';return l.trim()?'<p>'+l+'</p>':''}).join('').replace(/(<li[^>]*>.*?<\/li>)+/g,x=>'<ul>'+x+'</ul>')}
+/* Fichas de resolución */
+const MECA=[
+{k:['barajar','baraja','barajado','barajen'],t:'Barajar',r:[70,19],b:'Barajar envía la carta al Mazo Castillo de su dueño y luego se revuelve el mazo. Si la carta estaba en juego, sale del juego. Las cartas del Cementerio que se barajan se muestran. Nudo de Isis prohíbe barajar desde el Cementerio, y Amkh previene que una carta tuya sea barajada.'},
+{k:['prohib','no pueden','no puede','no se puede','no podran','restriccion','impide'],t:'Prohibición o restricción (habilidad continua)',r:[41,37],b:'Una habilidad continua que dice que algo «no puede» hacerse rige mientras la carta esté en juego y cumpla su requisito, por ejemplo «si este Oro está en tu Reserva». Si la acción prohibida es el coste de activación de otra habilidad, esa habilidad no se puede activar (FAQ 385). Los requisitos se revisan cada vez que se cede la prioridad.'},
+{k:['prevenir','prevencion','previene','preven'],t:'Prevención',r:[52,411],b:'Prevenir protege al objetivo del efecto (la carta, el jugador o la zona), pero la carta que genera el efecto sigue funcionando. Se usa cuando tu carta va a ser afectada. Solo se puede usar una prevención por cada carta afectada. Ante un efecto masivo (Qadesh, Rayos, Gruagash, Guiza), Ptolomeo II, Hera o Kamose previenen solo a una carta. Si el efecto tiene una segunda parte que depende de la primera («luego», «para»), esa segunda parte no ocurre.'},
+{k:['cancelar','cancela','cancelacion'],t:'Cancelación',r:[50,403],b:'Cancelar actúa sobre la fuente: la habilidad activada o disparada de una carta en juego no cumple ninguno de sus efectos. No se cancela una carta que se está jugando (eso es anular). Si cancelas un ataque con Talismanes como Las Tres Olas o Flechas de Lava, se pasa a la Fase Final. Si lo cancela la habilidad de Ares en Guerra de Talismanes, la batalla continúa (FAQ 403).'},
+{k:['anular','anula','anulacion'],t:'Anulación',r:[49],b:'Anular se aplica a una carta que se está jugando, después de pagar su coste: no entra en juego (si es un Talismán, no se resuelve) y va al Cementerio. Una carta que ya está en juego no se puede anular.'},
+{k:['robar','roba','robas','robo'],t:'Robar',r:[97],b:'Robar es tomar la carta superior del Mazo Castillo y ponerla en la Mano, una por una. Poner en la Mano una carta del mazo de otra forma (por ejemplo con Dendera) no cuenta como robar.'},
+{k:['mover','mueve','muevelo','zona','linea de ataque','linea de defensa','oro pagado','destierro','desterrar','cementerio'],t:'Mover cartas de zona',r:[91,18,80],b:'Mover es trasladar una carta de una zona a otra. Si una carta sale de una línea, la Reserva o el Oro pagado hacia el Mazo, el Destierro o el Cementerio, «sale del juego». Moverla entre la Línea de Ataque y la de Defensa no la saca del juego. Desterrar la envía a la Zona de Destierro, y Cinturón de Lady Ann impide desterrar cartas de los Cementerios.'},
+{k:['buscar','busca','busqueda','buscas'],t:'Búsqueda',r:[73],b:'Buscar no hace objetivo y puedes fallar la búsqueda a propósito. Si la carta no dice la zona, puedes buscar en tu Mazo Castillo, tu Cementerio o tu Destierro. La carta buscada se muestra al oponente si debe cumplir requisitos, y si buscaste en el Mazo, este se baraja siempre, aunque no encuentres nada.'},
+{k:['condicion','requisito','si tienes','si este oro esta','mientras','una vez por turno'],t:'Condiciones y requisitos',r:[41,37,40],b:'«Mientras» y «si este Oro está en tu Reserva» son requisitos de una habilidad continua: si dejan de cumplirse, la habilidad deja de aplicarse. «Si» y «Cuando» marcan habilidades disparadas, que se disparan solas. «Una vez por turno» limita cuántas veces puedes activar una habilidad. Si un efecto dice «luego», su segunda parte solo ocurre cuando la primera se cumplió por completo (Ib-Mut, Mut).'},
+{k:['coste','cuesta','cuestan','oros adicionales','adicional','reducir','reduccion','rebaja'],t:'Aumento o reducción de coste',r:[33,34,35],b:'Un coste adicional («cuestan 2 Oros adicionales») se paga al jugar la carta o activar la habilidad. Si no puedes pagarlo, no puedes jugarla contra ese objetivo. Amón lo aplica a todo lo que lo haga objetivo, Demoledor de Amón a los Talismanes que lo afecten y Las Musas a los Talismanes que hagan objetivo a tus Musas. No afecta a las anulaciones, porque la carta aún no está en juego.'},
+{k:['gratis','sin pagar','sin pagar su coste','juegalo','ponlo en juego'],t:'Jugar sin pagar el coste',r:[33,32,34],b:'«Jugar sin pagar su coste» sigue siendo jugar: la carta se puede anular y dispara lo que reaccione a «jugar». «Poner en juego» no es jugar, solo coloca la carta en una zona de juego. Amón y Levantar a los Muertos dicen «jugarlo», así que el oponente puede responder.'}
+];
+const FICHAS=[
+{n:'Nudo de Isis',kw:['prohibición','barajar','requisito','coste de activación'],r:[272,385],
+hab:[['Continua con requisito','Mientras esté en tu Reserva de Oros, ningún jugador puede barajar cartas de su Cementerio en su Mazo Castillo.'],['Activada por el oponente','Una vez por turno, tu oponente puede pagar 2 Oros o botar 3 cartas para que este Oro y todas sus copias en juego pierdan su habilidad hasta la Fase Final. Puede hacerlo en su Fase de Vigilia o en la Guerra de Talismanes de cualquier turno.']],
+ojo:['Si está pagado (en la Zona de Oro Pagado), la prohibición no rige.','Bloquea las habilidades cuyo coste sea barajar desde el Cementerio (Kilgharrah), pero no las cartas que solo te piden un objetivo válido (Cruzar la Puerta).'],
+qa:[['¿Puedo activar la habilidad de Gea o de Kilgharrah si Nudo de Isis está en la Reserva de Oros?','No','No. Mientras Nudo de Isis esté en la Reserva no se puede barajar desde el Cementerio. Kilgharrah no se puede activar porque su coste es barajar 2 cartas [385].',[385,272]],
+['¿Puedo jugar Cruzar la Puerta con Nudo de Isis en la Reserva de Oros?','Sí','Sí. Para jugar Cruzar la Puerta no necesitas barajar desde el Cementerio, solo un objetivo válido [385].',[385]],
+['¿Cómo apago Nudo de Isis de mi oponente?','Aclaración','Paga 2 Oros o bota 3 cartas, una vez por turno: ese Oro y todas sus copias pierden su habilidad hasta la Fase Final. Puedes hacerlo en tu Fase de Vigilia o en Guerra de Talismanes [272].',[272]],
+['¿Nudo de Isis impide que Ib-Mut baraje cartas del Cementerio?','Sí','Sí. Mientras Nudo de Isis esté en la Reserva, nadie baraja desde el Cementerio, así que Ib-Mut no baraja cartas. Como no barajaron ambos jugadores, tampoco puedes mover Ib-Mut para robar [601][393]. Interpretación según la regla de Nudo de Isis [272].',[272,601,393]]]},
+{n:'Cinturón de Lady Ann',kw:['prohibición','desterrar','requisito','coste de activación'],r:[260,381],
+hab:[['Continua con requisito','Mientras esté en tu Reserva de Oros, las cartas de los Cementerios no pueden ser desterradas, en los de ambos jugadores.']],
+ojo:['No se pueden activar las habilidades que destierran desde el Cementerio, ni siquiera como coste (Escila, Nephre-Ka).','Tampoco se pueden jugar los Talismanes que se juegan desde el Cementerio desterrándose (Jinetes de Fuego, Furia Irracional) [260].'],
+qa:[['¿Puedo activar Mut y robar 1 carta si Cinturón de Lady Ann está en la Reserva?','Sí','Sí. El robo de Mut no depende de desterrar, así que robas 1 carta aunque nadie destierre. La segunda parte de Mut no ocurre, porque la primera no se cumplió completa [381].',[381,256]],
+['¿Puedo jugar Jinetes de Fuego o Furia Irracional desde el Cementerio si está Cinturón de Lady Ann?','No','No. Para jugarlas desde el Cementerio tienen que desterrarse, y Cinturón de Lady Ann prohíbe desterrar cartas de los Cementerios [260].',[260]],
+['¿Puedo activar Escila o Nephre-Ka con Cinturón de Lady Ann en la Reserva?','No','No. Su coste es desterrar cartas del Cementerio, y eso está prohibido [260].',[260]]]},
+{n:'Amon',kw:['coste adicional','búsqueda','jugar gratis','objetivo'],r:[202,203],
+hab:[['Continua (impuesto)','Las habilidades y cartas oponentes que hagan objetivo a Amón cuestan 2 Oros adicionales. Esto incluye Talismanes como Bola de Fuego, Desleal o Alas de Horus, y habilidades disparadas como la de Sir Persival.'],['Activada','En tu Fase de Vigilia, una vez por turno, paga 4 Oros: busca en tu Cementerio, Mazo Castillo o Destierro un Aliado Eterno de coste 5 o menos y juégalo sin pagar su coste.']],
+ojo:['Si el oponente no puede pagar los 2 Oros extra, no puede hacer objetivo a Amón.','Los efectos universales que no hacen objetivo (por ejemplo «destruye todos los Aliados») no pagan el extra. Interpretación según el texto clásico; la versión Aniversario dice «afecten», que es más amplio.','Como lo juegas (no solo lo pones en juego), el oponente puede anularlo.'],
+qa:[['¿Mi oponente debe pagar 2 Oros extra para jugarle Bola de Fuego a Amón?','Sí','Sí. Bola de Fuego hace objetivo a Amón, así que cuesta 2 Oros adicionales. Lo mismo pasa con Desleal, Alas de Horus y cualquier carta que lo haga objetivo [203].',[203]],
+['Si Sir Persival entra en juego, ¿puede barajar a Amón?','Depende','Sí, pero solo si su controlador paga 2 Oros adicionales para resolver la habilidad contra Amón [202].',[202]],
+['¿Qué Aliado puedo traer con Amón y de dónde?','Aclaración','Un Aliado Eterno de coste 5 o menos, desde tu Cementerio, Mazo Castillo o Destierro, pagando 4 Oros una vez por turno en tu Fase de Vigilia. Si buscas en el Mazo, lo barajas después [73].',[73]]]},
+{n:'Ptolomeo II',kw:['prevención','coste'],r:[315,411],
+hab:[['Disparada opcional de prevención','Una vez por turno, paga 1 Oro o bota 3 cartas para prevenir que una carta que controles, incluido él mismo, sea afectada por una habilidad oponente.']],
+ojo:['Ante un efecto masivo (Qadesh, Rayos, Gruagash, Guiza) protege solo a una carta [411].','Contra Guardia Gozosa y Anubis previene todo el efecto [411].','La habilidad continua de Apophis no se puede prevenir el turno en que Apophis entra en juego [411].','Las prevenciones no se ven afectadas por Micenas [415].'],
+qa:[['Si mi oponente juega Qadesh o Rayos, ¿Ptolomeo II salva a todos mis Aliados?','No','No. Previene solo a una carta que controles; el resto se destruye [411].',[411]],
+['¿Ptolomeo II se puede prevenir a sí mismo?','Sí','Sí. Puede proteger cualquier carta que controles, incluido él mismo, pagando 1 Oro o botando 3 cartas [315].',[315]],
+['¿Puedo usar Ptolomeo II dos veces en el mismo turno?','No','No. Es una vez por turno. Con otra copia, o con Hera o Kamose, puedes prevenir otra carta, pero solo una prevención por cada carta afectada [52].',[315,52]]]},
+{n:'Hera',kw:['prevención','raza','descartar/desterrar de la mano'],r:[411,415],
+hab:[['Disparada opcional de prevención (versión vigente)','Una vez por turno, si un Aliado Olímpico es afectado por una habilidad oponente, puedes desterrar una carta de tu Mano para prevenirlo.'],['Versión Helénica clásica','Si Hera es afectada por una habilidad oponente, puedes redirigir esa habilidad a una carta oponente en juego. Revisa qué versión está permitida en tu formato.']],
+ojo:['Solo protege a Aliados de raza Olímpico.','Ante efectos masivos (Qadesh, Rayos, Gruagash) previene solo a uno [411].','Para usarla necesitas una carta en la Mano que desterrar.'],
+qa:[['Si juegan Gruagash, ¿Hera salva a todos mis Olímpicos?','No','No. Previene solo a un Aliado; los demás pierden su habilidad y son barajados [411].',[411]],
+['¿Hera protege a un Aliado Héroe?','No','No. Su prevención es solo para Aliados de raza Olímpico.',[]]]},
+{n:'Apophis',kw:['pérdida de habilidad','daño directo','continua'],r:[383,411,413,218],
+hab:[['Continua','Mientras esté en juego, todos los demás Aliados en juego, tuyos y del oponente, pierden su habilidad.'],['Disparada (daño directo)','Cada vez que tu oponente juega una carta que no es Oro, bota 3 cartas de su Mazo Castillo.']],
+ojo:['El turno en que Apophis entra en juego, su habilidad continua no se puede prevenir [411].','Columna de Trajano no devuelve la habilidad a los Aliados que ya estaban en juego [218].','Con Beni Hassam en juego, el oponente no bota cartas por Apophis [383].','Un Aliado sin habilidad por Apophis no es objetivo válido para «quitar la habilidad» (Carnwennan, redirecciones) [413].'],
+qa:[['Si controlo Apophis y Beni Hassam, ¿mi oponente bota 3 cartas al jugar una carta que no sea Oro?','No','No. Prevalece la habilidad continua de Beni Hassam, que impide hacer botar cartas [383].',[383]],
+['¿Columna de Trajano devuelve la habilidad a los Aliados que ya están en juego con Apophis?','No','No. Solo protege a los Aliados que se juegan después de tenerla en juego con su requisito [218].',[218]],
+['¿Puedo prevenir con Ptolomeo II o Hera que Apophis le quite la habilidad a mi Aliado?','Depende','El turno en que Apophis entra en juego, no. Después, según el FAQ, solo se nombra esa excepción para el turno de entrada [411]. Interpretación: un turno posterior podrías prevenir una carta si la habilidad la afecta de nuevo; consúltalo con el juez.',[411]],
+['¿Apophis hace botar 3 cartas cuando mi oponente juega un Oro?','No','No. Solo cuando juega una carta que no es Oro.',[]]]},
+{n:'Amkh',kw:['prevención','barajar','poner en el mazo'],r:[569],
+hab:[['Prevención (activada por destrucción)','Puedes destruir este Oro para prevenir que una carta que controles sea barajada o puesta en el Mazo Castillo de su dueño, arriba o abajo.']],
+ojo:['Se usa en el momento en que tu carta va a ser barajada o puesta en el mazo, por ejemplo por Sir Persival o Gruagash [569].','Su coste es destruir el Oro, así que solo sirve una vez.','La versión original de Dominios de Ra es un Oro sin habilidad; revisa cuál juegas.'],
+qa:[['Mi oponente juega Sir Persival para barajar mi Aliado, ¿puedo salvarlo con Amkh?','Sí','Sí. Destruye Amkh para prevenir que ese Aliado sea barajado en el Mazo [569].',[569,40]],
+['¿Amkh evita que barajen cartas de mi Cementerio?','Interpretación','Amkh protege «una carta que controles», y las cartas del Cementerio no están en juego ni bajo control. Interpretación: no sirve para el Cementerio; consúltalo con el juez.',[569,29]]]},
+{n:'Mut',kw:['robar','desterrar','condición','mover a fondo del mazo'],r:[256,381],
+hab:[['Activada (Fase de Vigilia, una vez por turno)','Cada jugador destierra 1 carta de su Cementerio y tú robas 1 carta. Estas dos acciones son simultáneas y no dependen una de otra.'],['Condición posterior («luego»)','Si la primera parte se cumplió completa y tienes más cartas en el Destierro que tu oponente, eliges barajar 1 carta de tu Cementerio en tu Mazo o robar 1 carta.'],['Activada desde el Cementerio','Si Mut está en tu Cementerio, puedes ponerla en el fondo de tu Mazo Castillo (en tu turno o en Guerra de Talismanes).']],
+ojo:['Robas 1 carta aunque alguien no pueda desterrar, por ejemplo con el Cementerio vacío o Cinturón de Lady Ann [381].','La segunda parte exige que ambos hayan desterrado [381].'],
+qa:[['Si mi oponente no tiene cartas en el Cementerio, ¿Mut igual me deja robar?','Sí','Sí, robas 1 carta. Pero la segunda parte no ocurre, porque no desterraron ambos jugadores [256][381].',[256,381]],
+['¿Cuándo puedo usar la segunda parte de Mut?','Aclaración','Cuando ambos jugadores desterraron, robaste 1 carta y tienes más cartas en el Destierro que tu oponente. Entonces eliges barajar 1 carta del Cementerio o robar 1 más [256].',[256]]]},
+{n:'Ib-Mut',kw:['barajar','condición','robar','mover de zona'],r:[393,601],
+hab:[['Disparada obligatoria (entrada)','Cuando entra en juego, cada jugador baraja 1 carta de su Cementerio en su Mazo Castillo.'],['Segunda parte («luego»)','Solo si ambos jugadores barajaron una carta: puedes mover este Oro a tu Zona de Oro Pagado para robar 1 carta.']],
+ojo:['Si alguno no tenía cartas en el Cementerio, no puedes robar [393].','Con Nudo de Isis en juego nadie baraja desde el Cementerio, así que tampoco robas.'],
+qa:[['Si solo yo tengo cartas en el Cementerio, ¿puedo robar con Ib-Mut?','No','No. Solo robas si ambos jugadores barajaron una carta (situación 3) [393][601].',[393,601]],
+['¿Es obligatorio barajar con Ib-Mut?','Sí','Sí. La habilidad de entrada es obligatoria para cada jugador que tenga al menos 1 carta en el Cementerio [393].',[393]]]},
+{n:'Levantar a los Muertos',kw:['en respuesta','jugar gratis','búsqueda en cementerio','bloqueo forzado'],r:[179,415],
+hab:[['Talismán en respuesta','Solo puedes jugarlo en respuesta a un ataque oponente. Buscas un Aliado en tu Cementerio y lo juegas en tu Línea de Defensa sin pagar su coste. Ese Aliado debe ser declarado bloqueador este turno.']],
+ojo:['Se juega al comienzo de la declaración de ataque, antes de los bloqueos [179].','El Aliado se juega, así que puede ser anulado.','Micenas sí afecta a Levantar a los Muertos, porque es una carta que se juega en respuesta [415].'],
+qa:[['Si traigo Devorador de Almas con Levantar a los Muertos, ¿se activa su habilidad?','No','No. Levantar a los Muertos se juega en la declaración de ataque y Devorador de Almas no estaba en juego en ese momento [179].',[179]],
+['¿El Aliado que traigo con Levantar a los Muertos puede no bloquear?','No','No. Debe ser declarado bloqueador ese turno, si puede hacerlo.',[]],
+['¿Puedo usar Levantar a los Muertos en mi propio ataque?','No','No. Solo en respuesta a un ataque oponente.',[]]]},
+{n:'Demoledor de Amon',kw:['coste adicional','bloqueo forzado','pérdida de habilidad','puede atacar'],r:[305],
+hab:[['Continua','Puede atacar el turno en que entra en juego.'],['Continua (impuesto)','Los Talismanes oponentes que lo afecten, solo a él o junto con otros Aliados, cuestan 2 Oros adicionales. No afecta a las anulaciones, porque mientras lo juegas aún no está en juego [305].'],['Disparada (al declararse atacante)','Puedes elegir un Aliado oponente para que lo bloquee. Ese Aliado pierde su habilidad y 1 de fuerza hasta la Fase Final. Solo puedes elegir uno que pueda bloquear.']],
+ojo:['Vale la versión Rework (Aniversario) en Primer Bloque Extendido [305].','Un Talismán masivo que lo incluya también paga los 2 Oros extra [305].'],
+qa:[['Si mi oponente juega Rayos con Demoledor de Amón en juego, ¿paga 2 Oros extra?','Sí','Sí. El impuesto se aplica a cualquier Talismán que lo afecte, aunque afecte a otros Aliados también [305].',[305]],
+['¿Puedo anular Demoledor de Amón sin pagar los 2 Oros extra?','Sí','Sí. Las anulaciones no pagan el extra, porque la carta aún no está en juego [305].',[305,49]],
+['¿Puedo obligar a bloquear a un Aliado que no puede bloquear?','No','No. Solo puedes elegir un Aliado que pueda bloquearlo [305].',[305]]]},
+{n:'Ares',kw:['cancelación','guerra de talismanes','puede atacar'],r:[156,403],
+hab:[['Continua','Puede atacar el turno en que entra en juego.'],['Activada (Guerra de Talismanes, una vez por turno)','Paga 2 Oros para cancelar el ataque o el bloqueo oponente.']],
+ojo:['A diferencia de Flechas de Lava o Las Tres Olas, con Ares la batalla continúa a las fases siguientes [403].','Con otra copia de Ares puedes intentarlo de nuevo si cancelan la primera, respetando los turnos de la Guerra de Talismanes [156].'],
+qa:[['Si cancelan la habilidad de mi Ares, ¿puedo usar un segundo Ares?','Sí','Sí, en tu siguiente turno de acción dentro de la Guerra de Talismanes [156].',[156]],
+['Si Ares cancela el ataque, ¿se salta a la Fase Final?','No','No. Con Ares la fase y las siguientes continúan; con Flechas de Lava o Las Tres Olas sí se pasa a la Fase Final [403].',[403]]]},
+{n:'Enialio',kw:['mover de zona','activada','puede atacar'],r:[294],
+hab:[['Continua','Puede atacar el turno en que entra en juego.'],['Activada (una vez por turno)','Paga 1 Oro para mover un Aliado oponente de la Línea de Ataque a la Línea de Defensa. Puedes hacerlo en tu turno o en la Guerra de Talismanes del oponente.']],
+ojo:['Mover no destruye ni saca del juego: el Aliado vuelve a la Línea de Defensa y deja de atacar. Interpretación según DAR [91].','Es una habilidad, así que se puede cancelar o prevenir.'],
+qa:[['¿Puedo usar Enialio en la Guerra de Talismanes del turno de mi oponente para sacar un atacante?','Sí','Sí. Pagas 1 Oro y mueves ese Aliado de la Línea de Ataque a la Línea de Defensa [294].',[294]]]},
+{n:'Helios',kw:['protección contra talismanes','bonificador de fuerza','afectar al jugador'],r:[130,150],
+hab:[['Continua','Tus Aliados Olímpicos ganan 2 de fuerza y no pueden ser afectados por Talismanes oponentes.']],
+ojo:['Helios es Olímpico, así que también se protege a sí mismo.','Los Talismanes que afectan al jugador sí pueden destruir Olímpicos: con Veneno Sagrado es el propio jugador quien destruye [150].','Según el FAQ, Capa de Invisibilidad no se puede jugar a Helios [130].','No protege contra habilidades de Aliados, Tótems u Oros, solo contra Talismanes.'],
+qa:[['¿Veneno Sagrado puede destruir a mis Olímpicos con Helios en juego?','Sí','Sí. Veneno Sagrado afecta al jugador, y es el propio jugador quien destruye sus Aliados [150].',[150]],
+['¿Puedo jugar Capa de Invisibilidad a Helios?','No','No, según el FAQ: Helios ya está en juego y lo protege su texto [130].',[130]],
+['¿Bola de Fuego puede destruir un Olímpico con Helios en juego?','No','No. Bola de Fuego es un Talismán oponente que afecta a un Aliado, y los Olímpicos de quien controla Helios no pueden ser afectados por Talismanes oponentes.',[]]]},
+{n:'Hestia',kw:['daño directo','respuesta al daño'],r:[147],
+hab:[['Continua con disparo','Mientras Hestia esté en juego, en respuesta a pasar el daño en tu Mazo Castillo, tu oponente bota 3 cartas.']],
+ojo:['El daño se consolida: aunque ataquen 3 Aliados, Hestia hace botar solo 3 cartas por asignación de daño [147].'],
+qa:[['Si me atacan con 3 Aliados, ¿cuántas cartas bota mi oponente por Hestia?','Aclaración','Solo 3. El daño de todos los Aliados se suma en una sola asignación [147].',[147]]]},
+{n:'Las Musas',kw:['búsqueda','coste adicional','objetivo'],r:[296],
+hab:[['Disparada opcional (entrada)','Cuando entra en juego, puedes buscar una carta «Musa» en tu Mazo Castillo o en tu Cementerio y ponerla en tu Mano. Eliges una sola zona: no puedes buscar en la otra si fallas [296].'],['Continua (impuesto)','Los Talismanes oponentes que hagan objetivo a tus Aliados Musa cuestan 1 Oro adicional.'],['Versión Aniversario','Durante el turno en que Las Musas entra en juego, no se pueden jugar Talismanes. Revisa qué versión es la vigente.']],
+ojo:['Buscar no hace objetivo y puedes fallar la búsqueda a propósito [73].','Si buscas en el Mazo, lo barajas después [73].'],
+qa:[['¿Con Las Musas puedo buscar en el Cementerio si no encontré nada en el Mazo?','No','No. Eliges una zona al disparar la habilidad, y no puedes buscar en otra después [296].',[296]],
+['¿Un Talismán que destruye todos los Aliados paga el Oro extra por Las Musas?','Interpretación','El impuesto es para los Talismanes que hagan objetivo a tus Musas, y un efecto «todos» no hace objetivo. Interpretación: no paga el extra [296][45].',[296,45]]]}
+];
+function fichaFor(n){return FICHAS.find(f=>same(f.n,n))}
+const fk=n=>' '+norm(n).replace(/[^a-z0-9ñ]+/g,' ').trim()+' ';
+function fichasIn(text){const t=fk(text);const c=FICHAS.filter(f=>t.includes(fk(f.n)));return c.filter(f=>!c.some(g=>g!==f&&fk(g.n).includes(fk(f.n))))}
+function fichaAny(n){const f=fichaFor(n);if(f)return f;const c=findC(n);return c?autoFicha(c):null}
+function fichaHTML(f){return `<div class="ficha${f.auto?' auto':''}"><h4>Cómo se resuelve ${esc(f.n)}</h4>${f.auto?'<p class="note">Ficha automática, generada desde el texto de la carta con las reglas del DAR. Revisa los casos especiales con el FAQ.</p>':''}<p class="note">${f.kw.map(k=>`<span class="kw">${esc(k)}</span>`).join(' ')}</p><ul>${f.hab.map(([t,d])=>`<li><b>${esc(t)}:</b> ${esc(d)}</li>`).join('')}</ul>${f.ojo.length?`<p class="k">Ojo</p><ul>${f.ojo.map(o=>`<li>${refLinks(esc(o))}</li>`).join('')}</ul>`:''}${f.qa.length?`<p class="k">Preguntas frecuentes</p>${f.qa.map(([q,v,a])=>`<details class="fqa"><summary><span class="tag" style="background:${VB[v]||'#6b5b60'}">${esc(v)}</span> ${esc(q)}</summary><p>${refLinks(esc(a))}</p></details>`).join('')}`:''}</div>`}
+function refLinks(h){return h.replace(/\[(\d+)\]/g,(m,i)=>D[i]?`<button class="rl" data-ref="${i}">[${i}]</button>`:m)}
+function guideEntries(){const out=[];FICHAS.forEach((f,i)=>f.qa.forEach(([q,v,a,ids],j)=>out.push({id:`g${i}-${j}`,q,k:f.n+' '+f.kw.join(' '),cards:[f.n],a:norm(a).startsWith(norm(v))?a.replace(/^(Sí|No)\b/,'**$1**'):`**${v}.** ${a}`,ids,src:'Guía de resolución de la app',d:'',t:0,v:'ok',guide:true})));return out}
+function mecaFor(q){const t=' '+norm(q)+' ';return MECA.filter(m=>m.k.some(k=>t.includes(' '+k)||t.includes(k+' ')||(k.length>5&&t.includes(k))))}
+/* Fichas automáticas */
+function splitHab(h){return (h||'').replace(/\s+/g,' ').split(/(?<=\.)\s+(?=[A-ZÁÉÍÓÚÑ¿])/).map(x=>x.trim()).filter(x=>x.length>3)}
+function habInfo(s,c){const t=norm(s),self=norm(c.n);const I={s,tags:[]};const T=x=>{if(!I.tags.includes(x))I.tags.push(x)};
+const isTal=c.ty==='TALISMAN';
+if(/^unica|^carta unica|^unica\./.test(t)){I.tipo='Regla de copia única';I.d='Solo puedes tener una copia en juego (DAR 4.13).';I.r=[57];return I}
+if(/puede atacar cuando entra en juego/.test(t)&&t.length<45){I.tipo='Continua';I.d='Puede declararse atacante el mismo turno en que entra en juego.';I.r=[41];return I}
+if(/en respuesta/.test(t)){I.tipo=isTal?'Talismán en respuesta':'En respuesta';T('en respuesta')}
+else if(/^(cuando|cada vez|si )|, cuando |cuando (entra|sale|es|sea|un|una|tu)/.test(t)&&!/puedes pagar|una vez por turno, puedes/.test(t))I.tipo='Disparada';
+else if(isTal&&!/mientras|durante/.test(t))I.tipo='Efecto del Talismán';
+else if(/mientras|no pueden|no puede|ganan|pierden su|cuestan|cuesta|tus aliados|todos los demas/.test(t)&&!/puedes/.test(t))I.tipo='Continua';
+else if(/puedes|paga |pagar |una vez por turno|destierra este|destruye este|descarta/.test(t))I.tipo='Activada';
+else I.tipo=isTal?'Efecto del Talismán':'Habilidad';
+if(/preven/.test(t))T('prevención');if(/cancel/.test(t))T('cancelación');if(/anul/.test(t))T('anulación');if(/redirig|dirigir esa/.test(t))T('redirección');
+if(/pierde(n)? su habilidad|pierde(n)? sus habilidades|sin habilidad/.test(t))T('caja de texto');
+if(/no puede(n)? ser afectad|indestructible|indesterrable|imbloqueable|no puede(n)? ser (anulad|destruid|desterrad|barajad|objetivo)/.test(t))T('protección');
+if(/todos|todas|cada jugador|los jugadores|ambos jugadores/.test(t))T('universal');
+if(/(tu oponente|cada jugador|el jugador|los jugadores|ambos jugadores) (bota|bote|descarta|descarte|destruye|destruya|destierra|destierre|baraja|baraje|roba|robe|debe|no puede|pierde|mira|muestra|sube|suba)/.test(t)||/tu oponente no puede|los jugadores no pueden|tu oponente debe|para que tu oponente|tu oponente (a su eleccion )?(bota|descarta|destruye|destruya|destierra|destierre)/.test(t))T('afecta al jugador');
+if(/(un|una|dos|2|3|hasta \w+) (aliado|carta|arma|totem|talisman|oro)s?( oponente)?|elige|objetivo|ese aliado|esa carta/.test(t)&&!I.tags.includes('universal'))T('dirigido');
+if(t.includes(self)||/este aliado|esta carta|este oro|este totem|esta arma|este talisman/.test(t))T('auto-referencia');
+if(/oros? adicional|cuesta(n)? \d+ oros? (menos|adicional)|reduce|sin pagar su coste/.test(t))T(/sin pagar/.test(t)?'jugar gratis':'coste');
+if(/baraja/.test(t))T('barajar');if(/roba/.test(t))T('robar');if(/busca/.test(t))T('búsqueda');if(/desti(e)?rr/.test(t))T('desterrar');if(/(mueve|mover|pon|ponla|ponlo|sube|subir)/.test(t))T('mover de zona');
+if(/una vez por turno|solo una vez/.test(t))T('una vez por turno');
+const m=[];if(/fase de vigilia/.test(t))m.push('Fase de Vigilia');if(/guerra de talismanes/.test(t))m.push('Guerra de Talismanes');if(/fase final/.test(t))m.push('Fase Final');if(/declarad[oa] atacante|declara ataque|ataque oponente/.test(t))m.push('declaración de ataque');if(/bloque/.test(t))m.push('bloqueo');I.mom=m;
+const cost=(t.match(/(pagar|paga|pagando) (\d+|un|una) oros?|bota(r)? \d+ cartas?|descarta(r)? (una|\d+) cartas?|desterrar una carta de tu mano|destruir este oro|destierra(r)? este \w+/g)||[]);I.cost=cost;
+const D0={'Continua':'Rige mientras la carta esté en juego y cumpla su requisito. No se activa ni se cancela, porque la cancelación solo funciona contra habilidades activadas o disparadas (DAR 4.6.5, 4.8).','Disparada':'Se dispara sola cuando ocurre su condición. Si dice «puedes», su controlador decide si la usa. Se puede cancelar (DAR 4.6.4, 4.8).','Activada':'Su controlador la usa pagando su coste, en su Fase de Vigilia o en la Guerra de Talismanes de cualquier turno, salvo que el texto diga otro momento. Es opcional y se puede cancelar (DAR 4.6.3, 4.8).','En respuesta':'Solo se usa justo cuando ocurre el evento que sigue a «en respuesta», y es opcional. Las respuestas siguen el orden de prioridades (DAR 4.11, 4.6.6).','Talismán en respuesta':'Solo se juega cuando ocurre el evento indicado. Como se juega, puede ser anulado (DAR 4.11, 4.7).','Efecto del Talismán':'Se resuelve al jugar el Talismán, si no lo anulan. Si hace objetivo, necesita un objetivo válido para jugarse (DAR 4.5.4, 4.7).','Habilidad':''};
+I.d=D0[I.tipo]||'';I.r=({'Continua':[41,50],'Disparada':[40,50],'Activada':[39,50],'En respuesta':[53,42],'Talismán en respuesta':[53,49],'Efecto del Talismán':[35,49]})[I.tipo]||[];return I}
+const TAGX={'prevención':['Prevención: protege al objetivo del efecto, no detiene a la carta que lo genera. Solo cabe una prevención por carta afectada, y si el efecto tiene una segunda parte dependiente («luego», «para»), esa parte no ocurre.',52],
+'cancelación':['Cancelación: detiene la habilidad activada o disparada de una carta en juego. No sirve contra cartas que se están jugando (eso es anular) ni contra habilidades continuas.',50],
+'anulación':['Anulación: solo contra una carta que se está jugando, después de pagar su coste. No puede anular cartas que ya están en juego.',49],
+'redirección':['Redirección: cambia el objetivo de un efecto dirigido justo antes de que se resuelva. El nuevo objetivo debe cumplir el 100 % del efecto. No sirve contra efectos universales.',51],
+'caja de texto':['Caja de texto: quitar la habilidad deja la carta en blanco. Un Aliado sin habilidad no es objetivo válido para otro efecto de «quitar habilidad».',7],
+'protección':['Protección: «no puede ser afectada» bloquea los efectos que la alteren, pero no los que afectan al jugador (el propio jugador destruye, bota o descarta).',55],
+'universal':['Efecto universal: no hace objetivo, así que no se puede redirigir y no paga los impuestos por «hacer objetivo». Si se anula o cancela, se anula o cancela completo.',45],
+'afecta al jugador':['Afecta al jugador: el efecto lo cumple el propio jugador, así que las protecciones de las cartas («no puede ser afectado por…») no lo detienen.',56],
+'dirigido':['Efecto dirigido: necesita un objetivo válido para jugarse o usarse. Puede resolverse en 0 % si el objetivo tiene protección, y una redirección puede cambiar su objetivo.',35],
+'auto-referencia':['Auto-referencia: la carta no puede ser objetivo de su propia habilidad, salvo que el texto lo diga.',48],
+'en respuesta':['En respuesta: es opcional y se declara al ocurrir el evento. Si varios jugadores responden, rige la prioridad: el jugador activo primero, salvo en Guerra de Talismanes, donde parte el defensor.',53]};
+function autoFicha(c){if(!c||!c.h)return null;const hs=splitHab(c.h).map(s=>habInfo(s,c));const tags=[...new Set(hs.flatMap(h=>h.tags))];
+const imp=['prevención','cancelación','anulación','redirección','caja de texto','protección','universal','afecta al jugador','en respuesta','dirigido'];if(!tags.some(t=>imp.includes(t))&&!hs.some(h=>/Activada|Disparada|Continua|respuesta/.test(h.tipo)))return null;
+const hab=hs.map(h=>[h.tipo+(h.mom&&h.mom.length?' · '+h.mom.join(', '):'')+(h.cost&&h.cost.length?' · coste: '+h.cost.join(', '):''),`«${h.s}» ${h.d}`]);
+const ojo=tags.filter(t=>TAGX[t]).map(t=>TAGX[t][0]+` [${TAGX[t][1]}]`);const qa=[];const N=c.n;
+const played=c.ty!=='ORO'||true;
+qa.push([`¿Se puede anular ${N}?`,/no puede ser anulad/.test(norm(c.h))?'No':'Sí',/no puede ser anulad/.test(norm(c.h))?`No: su texto lo impide.`:`Sí, mientras se está jugando y después de pagar su coste. Una vez en juego ya no se puede anular${c.ty==='TALISMAN'?'; si lo anulas, no se resuelve':''} [49].`,[49]]);
+const cancel=hs.filter(h=>/Activada|Disparada|En respuesta/.test(h.tipo)&&c.ty!=='TALISMAN');
+if(cancel.length)qa.push([`¿Se puede cancelar la habilidad de ${N}?`,'Sí',`Sí: «${cancel[0].s.slice(0,90)}${cancel[0].s.length>90?'…':''}» es ${cancel[0].tipo.toLowerCase()}, y la cancelación funciona contra habilidades activadas o disparadas de cartas en juego [50].${hs.some(h=>h.tipo==='Continua')?' Sus habilidades continuas no se pueden cancelar.':''}`,[50]]);
+else if(hs.some(h=>h.tipo==='Continua'))qa.push([`¿Se puede cancelar la habilidad de ${N}?`,'No',`No. Es una habilidad continua, y la cancelación solo funciona contra habilidades activadas o disparadas [50]. Para frenarla debes quitarle la habilidad o sacar la carta del juego.`,[50,41]]);
+if(tags.includes('dirigido'))qa.push([`¿${N} hace objetivo?`,'Sí',`Sí, su efecto es dirigido: necesita un objetivo válido y se puede redirigir. Las cartas con impuestos por «hacer objetivo» (Amón, Las Musas) le suben el coste [35][51].`,[35,51]]);
+if(tags.includes('universal'))qa.push([`¿${N} hace objetivo o es universal?`,'Aclaración',`Su efecto sobre «todos» o «cada jugador» es universal: no hace objetivo, no se puede redirigir y no paga impuestos por objetivo [45].`,[45]]);
+if(tags.includes('afecta al jugador'))qa.push([`¿Las protecciones de los Aliados detienen a ${N}?`,'No',`No necesariamente. Su efecto afecta al jugador, que es quien lo cumple, así que «no puede ser afectado por…» no lo detiene (como Veneno Sagrado frente a Helios) [56][150].`,[56,150]]);
+if(tags.includes('prevención'))qa.push([`¿${N} puede prevenir un efecto que afecta a todos mis Aliados?`,'Depende',`Previene solo a una carta por cada uso, y solo cabe una prevención por carta afectada [52][411].`,[52,411]]);
+const act=hs.find(h=>h.tipo==='Activada');if(act)qa.push([`¿Cuándo puedo usar la habilidad de ${N}?`,'Aclaración',act.mom&&act.mom.length?`En ${act.mom.join(' o ')}, según su texto${act.cost.length?', pagando '+act.cost.join(' y '):''}.`:`En tu Fase de Vigilia o en la Guerra de Talismanes de cualquier turno${act.cost.length?', pagando '+act.cost.join(' y '):''} [39].`,[39]]);
+return {n:N,kw:tags,hab,ojo,qa,auto:true,r:[]}}
+/* Gestor de cartas */
+const MODK='myl-cartas-mod';const RAZAS=['CABALLERO','DRAGON','FAERIE','HEROE','OLIMPICO','TITAN','SOMBRA','DESAFIANTE','DEFENSOR','FARAON','ETERNO','SACERDOTE'];
+const FAMS=[['ESPADA','Espada Sagrada'],['HELENICA','Helénica'],['DANNA','Hijos de Daana'],['RA','Dominios de Ra'],['DRACULA','Drácula']];
+function modsGet(){let l={};try{l=JSON.parse(localStorage.getItem(MODK)||'{}')}catch(x){}const b=window.MYL_CARTAS_MOD||{};return {set:{...(b.set||{}),...(l.set||{})},del:[...new Set([...(b.del||[]),...(l.del||[])])].filter(k=>!(l.set||{})[k])}}
+function modsLocal(){try{return JSON.parse(localStorage.getItem(MODK)||'{}')}catch(x){return {}}}
+function modsSave(m){try{localStorage.setItem(MODK,JSON.stringify(m))}catch(x){alertM('No hay espacio para guardar: usa imágenes más livianas.')}}
+function applyMods(arr){const m=modsGet();if(!Object.keys(m.set).length&&!m.del.length)return arr;const out=[];const seen=new Set();
+for(const c of arr){const k=norm(c.n);if(m.del.includes(k))continue;if(m.set[k]){out.push({...c,...m.set[k],_mod:true});seen.add(k)}else out.push(c)}
+for(const [k,v] of Object.entries(m.set))if(!seen.has(k)&&!m.del.includes(k))out.push({...v,_mod:true,_nuevo:true});return out.sort((a,b)=>norm(a.n).localeCompare(norm(b.n)))}
+function alertM(t){const e=$('gst');if(e)e.textContent=t}
+function cardMod(name,data){const m=modsLocal();m.set=m.set||{};m.del=(m.del||[]).filter(k=>k!==norm(name));const k=norm(data.n||name);if(k!==norm(name)){m.del.push(norm(name))}m.set[k]={...(m.set[k]||{}),...data};modsSave(m);gReload()}
+function cardUnmod(name){const m=modsLocal();const k=norm(name);if(m.set)delete m.set[k];m.del=(m.del||[]).filter(x=>x!==k);modsSave(m);gReload()}
+function cardDel(name){const m=modsLocal();const k0=norm(name);if(!(window.__CBASE||[]).some(c=>norm(c.n)===k0)){if(m.set)delete m.set[k0];modsSave(m);gReload();return}m.del=[...new Set([...(m.del||[]),k0])];if(m.set)delete m.set[norm(name)];modsSave(m);gReload()}
+function gReload(){const base=(window.__CBASE||C).map(c=>({...c}));C=base;prep();renderCards();if(typeof renderM==='function')renderM()}
+function gForm(c){c=c||{n:'',ty:'ALIADO',r:'',c:'',fz:'',h:'',e:'',img:''};const tys=['ALIADO','TALISMAN','TOTEM','ARMA','ORO'];
+$('gform').innerHTML=`<h3 style="margin-top:0">${c.n?'Editar '+esc(c.n):'Agregar carta'}</h3><div class="grid2">
+<label>Nombre<input id="gn" type="text" value="${esc(c.n)}"></label><label>Tipo<select id="gty">${tys.map(t=>`<option${c.ty===t?' selected':''}>${t}</option>`).join('')}</select></label>
+<label>Raza<select id="gr"><option value="">(sin raza)</option>${RAZAS.map(t=>`<option${c.r===t?' selected':''}>${t}</option>`).join('')}</select></label><label>Edición<select id="ge"><option value="">—</option>${FAMS.map(([k,v])=>`<option value="${k}"${c.e===k?' selected':''}>${v}</option>`).join('')}</select></label>
+<label>Coste<input id="gc" type="text" inputmode="numeric" value="${esc(c.c||'')}"></label><label>Fuerza<input id="gfz" type="text" inputmode="numeric" value="${esc(c.fz||'')}"></label></div>
+<label>Habilidad<textarea id="gh">${esc(c.h||'')}</textarea></label>
+<div class="row"><label class="ghost" style="display:inline-flex;align-items:center;cursor:pointer">Subir imagen<input id="gimg" type="file" accept="image/*" class="hide"></label><span class="note" id="gimgst">${c.img?'Con imagen':'Sin imagen'}</span></div>
+<p><button class="btn" id="gsave" type="button">Guardar carta</button> ${c.n?`<button class="ghost" id="gundo" type="button">Volver al original</button> <button class="ghost" id="gdel" type="button">Quitar de la base</button>`:''} <button class="ghost" id="gclose" type="button">Cerrar</button></p>`;
+$('gform').classList.remove('hide');$('gform').scrollIntoView({block:'start',behavior:'smooth'});let img=null;
+$('gimg').onchange=async e=>{const f=e.target.files[0];if(!f)return;const bm=await createImageBitmap(f);const cv=document.createElement('canvas');const sc=Math.min(1,240/bm.width);cv.width=Math.round(bm.width*sc);cv.height=Math.round(bm.height*sc);cv.getContext('2d').drawImage(bm,0,0,cv.width,cv.height);img=cv.toDataURL('image/webp',0.6);$('gimgst').textContent='Imagen lista ('+Math.round(img.length/1024)+' KB)'};
+$('gsave').onclick=()=>{const n=$('gn').value.trim();if(!n){$('gn').focus();return}const d={n,ty:$('gty').value,r:$('gr').value,e:$('ge').value,c:$('gc').value.trim(),fz:$('gfz').value.trim(),h:$('gh').value.trim(),f:c.f||''};if(img)d.img=img;cardMod(c.n||n,d);$('gform').classList.add('hide');alertM(`Guardada «${n}» en este dispositivo.`);$('cq').value=n;renderCards();const dd=document.querySelector('#clist details');if(dd)dd.open=true};
+if($('gundo'))$('gundo').onclick=()=>{cardUnmod(c.n);$('gform').classList.add('hide');alertM('Se restauró la versión original.')};
+if($('gdel'))$('gdel').onclick=()=>{cardDel(c.n);$('gform').classList.add('hide');alertM(`«${c.n}» se quitó de la base (con «📚 Biblioteca» o «Volver al original» la recuperas).`)};
+$('gclose').onclick=()=>$('gform').classList.add('hide')}
+let BIB=null;
+async function bibLoad(){if(BIB)return BIB;if(!window.MYL_BIBLIO){try{await loadScript('biblioteca.js?v='+(window.APP_VER||Date.now()))}catch(x){}}
+if(!window.MYL_BIBLIO)return null;const g=new Map();for(const v of MYL_BIBLIO){const k=norm(v.n);if(!g.has(k))g.set(k,[]);g.get(k).push(v)}BIB=g;return g}
+const VDIR='vimg/';
+async function bibOpen(q){$('gbib').classList.remove('hide');if(q!=null)$('gbq').value=q;const g=await bibLoad();if(!g){$('gbres').innerHTML='<p class="note">La biblioteca de versiones viene en la versión para PC y teléfono (archivo biblioteca.js). Aquí puedes agregar o editar cartas a mano.</p>';return}
+$('gbst').textContent=`${MYL_BIBLIO.length} versiones de ${g.size} cartas · biblioteca del ${window.MYL_BIBLIO_FECHA||'—'}`;bibRender()}
+function bibRender(){if(!BIB)return;const ts=toks($('gbq').value),solo=$('gbnew').checked;let L=[...BIB.entries()];
+L=L.filter(([k,vs])=>(!ts.length||ts.every(w=>k.includes(w)||vs.some(v=>norm(v.h).includes(w))))&&(!solo||!findC(vs[0].n)));const qn=norm($('gbq').value).trim();if(qn){const sc=k=>k===qn?0:k.startsWith(qn)?1:ts.every(w=>k.includes(w))?2:3;L.sort((a,b)=>sc(a[0])-sc(b[0]))}
+$('gbst2').textContent=`${L.length} cartas${L.length>20?' · mostrando 20':''}`;
+$('gbres').innerHTML=L.slice(0,20).map(([k,vs])=>{const cur=findC(vs[0].n);return `<div class="bibc"><div class="bibh"><b>${esc(vs[0].n)}</b> <span class="note">${esc(vs[0].ty)} · ${vs.length} versión(es) · ${cur?'en tu base'+(cur.ed?': '+esc(cur.ed):''):'<span class="new">no está en tu base</span>'}</span></div><div class="bibg">${vs.map(v=>{const same=cur&&norm(cur.h).replace(/\W/g,'')===norm(v.h).replace(/\W/g,'');const isCur=cur&&cur.cod===v.cod;return `<div class="bibv${isCur?' cur':''}">${v.img?`<img loading="lazy" src="${VDIR+esc(v.img)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'bph',textContent:'Sin imagen'}))">`:'<div class="bph">Sin imagen</div>'}<small><b>${esc(v.ed)}</b><br>${esc(v.ra)} · ${esc(v.cod)}${v.il?'<br>'+esc(v.il):''}</small>${!same&&cur?'<span class="difft">Texto distinto</span>':''}<details><summary>Texto</summary><p>${esc(v.h||'(sin habilidad)')}</p></details>${isCur?'<span class="ok">En uso</span>':`<button class="ghost" data-bv="${esc(v.p)}">${cur?'Usar esta':'Agregar'}</button>`}</div>`}).join('')}</div></div>`}).join('')||'<p class="note">Sin resultados.</p>'}
+function bibUse(p){const v=MYL_BIBLIO.find(x=>String(x.p)===String(p));if(!v)return;const cur=findC(v.n);const U=s=>norm(s).toUpperCase();
+const keep=$('gbtxt').value;const d={n:cur?cur.n:v.n,img:VDIR+v.img,ed:v.ed,cod:v.cod,ra:v.ra,il:v.il,ep:v.ep};
+if(!cur||keep==='todo'){Object.assign(d,{ty:U(v.ty),r:RAZAS.includes(U(v.r))?U(v.r):(cur?cur.r:''),c:v.c,fz:v.fz,h:v.h,e:cur?cur.e:({'Helénica':'HELENICA','Espada Sagrada':'ESPADA','Hijos de Daana':'DANNA','Dominios de Ra':'RA'}[v.ed.replace(/^Aniversario /,'')]||'')})}
+cardMod(d.n,d);alertM(`«${d.n}» ahora usa la versión ${v.ed} (${v.cod})${keep==='todo'||!cur?' con su texto':' solo con su arte'}.`);bibRender()}
+/* Productos */
+const PROD_TIPOS=[['kit','Kit Racial',/kit racial|raciales|kits? raciales/i],['tk','Toolkit',/toolkit/i],['lb','Lootbox',/lootbox/i],['mazo','Mazo estructurado',/mazos? estructurad|preconstruid/i],['rel','Relatos',/relatos|otras vidas|caminos del destino/i],['ley','Leyendas PB',/leyendas primer bloque|leyendas pb/i],['ani','Aniversario',/aniversario/i],['pe','Producto especial',/colmillos|productos? especial|inferno|nuevos productos/i],['jo','Juego Organizado',/juego organizado|\bJO\b/i],['nov','Novedades',/novedades|lanzamientos|spoiler/i]];
+const PROD_EXC=/^(helenica|espada sagrada|hijos de daana|dominios de ra|imperio|tierras altas|primer bloque|cruzadas|encrucijada|extension tierras altas|titan|dragon|caballero|faerie|heroe|olimpico|sombra|desafiante|defensor|faraon|eterno|sacerdote)$/;
+const PROD_EXTRA=['analizando-el-juego-organizado-de-primer-bloque-2026','cartas-especiales-aniversario-myl'];
+function prodIsPB(t,c,slug){if(PROD_EXTRA.includes(slug))return true;if(/or[aá]culo|torneo|regional|juego de mesa|hablemos|como-jugar/i.test(t+' '+slug))return false;
+const pb=(c.match(/Primer Bloque|\bPB\b|Espada Sagrada|Hel[ée]nica|Hijos de Daana|Dominios de Ra/g)||[]).length,pe=(c.match(/Primera Era|\bPE\b|Imperio|Furia|Shogun|Sengoku|Napole|Drácula Rey|Ragnarok|Nahual/g)||[]).length;
+return pb>=3&&pb>pe||pb>=1&&pe===0&&/kit|toolkit|lootbox|relatos|leyendas|aniversario|mazo|producto|raciales|novedades|colmillos|otras vidas|caminos del destino/i.test(t)}
+function prodParse(p){const doc=new DOMParser().parseFromString(p.content.rendered,'text/html');const T=x=>{const e=document.createElement('textarea');e.innerHTML=x;return e.value.replace(/\s+/g,' ').trim()};
+const t=T(p.title.rendered);const tipo=(PROD_TIPOS.find(([,,r])=>r.test(t))||['otro'])[0];
+const li=[...doc.querySelectorAll('li')].map(l=>l.textContent.replace(/\s+/g,' ').trim()).filter(x=>x.length>3&&x.length<=160).slice(0,12);
+const precio=[...new Set((doc.body.textContent.match(/\$\s?\d{1,3}(?:\.\d{3})+/g)||[]))].slice(0,4);
+const imgs=[...doc.querySelectorAll('img')].map(i=>({src:i.getAttribute('src')||'',alt:i.getAttribute('alt')||''})).filter(i=>/wp-content\/uploads/.test(i.src));
+const fraw=s=>decodeURIComponent(s.split('/').pop()).replace(/\.\w+$/,'').replace(/-\d+x\d+$/,'');const fkey=s=>fraw(s).replace(/^\d+[-_ ]+/,'').replace(/[-_ ](edicion[-_ ]limitada|baja|alta|aa|rework|foil|promo)$/i,'').replace(/-\d$/,'').replace(/[-_]+/g,' ');
+const seen=new Set(),cartas=[];const add=(n,img)=>{const c=banFind0Strict(n);if(c&&PROD_EXC.test(norm(c.n)))return;const k=c?c.n:null;if(c&&!seen.has(k)){seen.add(k);cartas.push({n:c.n})}else if(!c&&img&&n.length>=3&&n.length<=40){const lk=bLoose(n);if(!seen.has('~'+lk)){seen.add('~'+lk);cartas.push({n,img,nueva:1})}}};
+const imgBy=new Map(imgs.map(i=>[bLoose(fkey(i.src)),i.src]));
+doc.querySelectorAll('h2,h3,h4,figcaption').forEach(h=>{const n=h.textContent.replace(/\s+/g,' ').trim();if(n.length<3||n.length>40)return;add(n,imgBy.get(bLoose(n)))});
+const byCode=window.MYL_BIBLIO?new Map(MYL_BIBLIO.map(v=>{const k=serieKey(v).replace(/[^A-Z0-9]/g,'');const m=(v.cod||'').replace(/#\d+/,'').match(/(\d+)(?:[-_ /]\d+)?\s*$/);const m2=(v.cod||'').toUpperCase().replace(serieKey(v),'').match(/\d+/);return [k+'|'+(m2?+m2[0]:''),v]})):null;
+imgs.forEach(i=>{const r=fraw(i.src).replace(/-\d$/,'');const cm=r.match(/^([A-Za-z][A-Za-z-]*?\d*)[-_ ]0*(\d{1,3})$/);if(cm&&byCode){const v=byCode.get(cm[1].toUpperCase().replace(/[^A-Z0-9]/g,'')+'|'+(+cm[2]));if(v){const c=findC(v.n);if(c&&!seen.has(c.n)&&!PROD_EXC.test(norm(c.n))){seen.add(c.n);cartas.push({n:c.n,v:v.img?VDIR+v.img:''})}return}}});
+if(!/^(kit|nov)$/.test(tipo)){doc.querySelectorAll('strong,td').forEach(e=>e.textContent.split(/,| y |\n/).map(x=>x.replace(/\s+/g,' ').trim()).filter(x=>x.length>=3&&x.length<=40).forEach(n=>{const c=banFind0Strict(n);if(c)add(c.n)}))}
+imgs.forEach(i=>{const n=fkey(i.src);if(!/[a-z]{3}/i.test(n)||/^(image|img|banner|portada|captura|screenshot|whatsapp|cropped)/i.test(n))return;const c=banFind0Strict(n);if(c)add(c.n)});
+return {id:p.id,slug:p.slug,t,d:(p.date||'').slice(0,10),url:p.link||('https://blog.myl.cl/'+p.slug+'/'),tipo,li,precio,cartas,img:imgs[0]?imgs[0].src:''}}
+function banFind0Strict(n){const lk=bLoose(n);if(!lk||lk.length<3)return null;const L=C.filter(x=>bLoose(x.n)===lk||(x.al&&bLoose(x.al)===lk)||(x.alt||[]).some(a=>bLoose(a)===lk));return L.find(x=>x.img)||L[0]||null}
+const PRODK='myl-productos';
+function prodData(){try{const l=JSON.parse(localStorage.getItem(PRODK)||'null');if(l&&l.posts&&(!window.MYL_PRODUCTOS||l.fecha>=window.MYL_PRODUCTOS.fecha))return l}catch(x){}return window.MYL_PRODUCTOS||{fecha:'',posts:[]}}
+async function prodFetch(st){try{await bibLoad()}catch(x){}const out=[];for(let pg=1;pg<=4;pg++){st&&st(`Leyendo lanzamientos (página ${pg})…`);const r=await fetch(`https://blog.myl.cl/wp-json/wp/v2/posts?categories=860&per_page=100&page=${pg}&_fields=id,slug,title,date,link,content`);if(!r.ok)break;const j=await r.json();out.push(...j);if(j.length<100)break}
+for(const s of PROD_EXTRA)if(!out.some(p=>p.slug===s)){try{const r=await fetch(`https://blog.myl.cl/wp-json/wp/v2/posts?slug=${s}&_fields=id,slug,title,date,link,content`);const j=await r.json();out.push(...j)}catch(x){}}
+const posts=out.filter(p=>prodIsPB(p.title.rendered,p.content.rendered,p.slug)).map(prodParse).sort((a,b)=>b.d.localeCompare(a.d));return {fecha:new Date().toISOString().slice(0,10),posts}}
+/* Series de la biblioteca (promos, JO, coleccionista) */
+const SERIE_LBL=[[/^CRPB(\d\d)$/,m=>'Kit Racial PB 20'+m[1]],[/^CRPB(\d?)$/,m=>'Colección Racial PB'+(m[1]?' '+m[1]:'')],[/^TKPB(\d\d)$/,m=>'Toolkit PB 20'+m[1]],[/^TKP?(\d)$/,m=>'Toolkit PB (serie '+m[1]+')'],[/^LBPB(\d\d)$/,m=>'Lootbox PB 20'+m[1]],[/LBPB|^COLECCIONISTA LB$|^LB LIMITADA FOIL$/,()=>'Lootbox PB: cartas limitadas y coleccionista'],[/^FESTIVIDADES(\d\d)$/,m=>'Festividades 20'+m[1]],[/^NAVIDAD$/,()=>'Navidad'],[/^NACIONAL PB$/,()=>'Nacional PB'],[/^LIMITADA 20 AÑOS$/,()=>'20 Años'],[/ANIVERSARIO/,()=>'Aniversario'],[/^DORADA$/,()=>'Doradas'],[/^ZOMBIE/,()=>'Zombie'],[/^SECRETA/,()=>'Secretas'],[/^COLECCIONISTA VICTORIOSA$/,()=>'Coleccionista Victoriosas'],[/^COLECCIONISTA/,()=>'Coleccionista'],[/^PROMO/,()=>'Promocionales']];
+function serieKey(v){const c=(v.cod||'').toUpperCase();if(/\bJO\b|JUEGO ORGANIZADO|PROMO-JO/.test(c)||/JO/.test(v.ra||''))return 'JO';if(/LIMITADA-20-AÑOS/.test(c))return 'LIMITADA 20 AÑOS';if(/VICTORIOSA/.test(c))return 'COLECCIONISTA VICTORIOSA';if(/^VPB/.test(c))return 'VPB';if(/^ULTRASECRETA/.test(c))return 'ULTRASECRETA PB';if(/^25/.test(c))return 'ANIVERSARIO 25';let k=c.replace(/#\d+/g,'').trim();const m=k.match(/^(.*?)(?:[-_ ]+\d+[A-Z]?(?:[-_ /].*)?)$/);if(m&&m[1])k=m[1];k=k.replace(/[-_ ]+$/,'').replace(/[-_]+/g,' ').replace(/\s+/g,' ').trim();k=k.replace(/^(\S*\d)\s+[A-ZÑ]+$/,'$1');if(/^ZOMBIE/.test(k))k='ZOMBIE';if(/PREMIER HD$/.test(k))k='PREMIER HD';return k||'(sin código)'}
+function serieName(k){if(k==='JO')return 'Cartas de Juego Organizado (JO)';for(const [r,f] of SERIE_LBL){const m=k.match(r);if(m)return f(m)+(/^(Colección|Kit Racial|Toolkit|Lootbox PB 20|Festividades|Coleccionista Victoriosas)/.test(f(m))?'':' · '+k)}return 'Serie '+k}
+let SERIES=null;
+async function seriesLoad(){if(SERIES)return SERIES;const g=await bibLoad();if(!g)return null;const m=new Map();for(const v of MYL_BIBLIO){if(!/Productos Especiales|Promocional/i.test(v.ed+' '+v.ra)&&!/\bJO\b/.test(v.cod||''))continue;const k=serieKey(v);if(!m.has(k))m.set(k,[]);m.get(k).push(v)}
+SERIES=[...m.entries()].map(([k,vs])=>({k,n:serieName(k),vs})).sort((a,b)=>(a.k==='JO'?-1:b.k==='JO'?1:0)||b.vs.length-a.vs.length);return SERIES}
+let prodMode='blog';
+function prodCardHTML(x){const c=x.nueva?null:findC(x.n);const im=x.v?`<img loading="lazy" src="${esc(x.v)}" alt="">`:c&&c.img?`<img data-img="${esc(c.img)}" alt="">`:x.img?`<img src="${esc(x.img)}" loading="lazy" alt="" referrerpolicy="no-referrer">`:`<div class="bph">${esc(x.n)}</div>`;return `<div class="pcard" role="button" tabindex="0" ${c?`data-bopen="${esc(c.n)}"`:''}>${im}<b>${esc(x.n)}</b>${x.nueva?'<small class="new">Nueva · no está en tu base</small>':c?`<small>${esc(c.ty||'')}</small>`:''}</div>`}
+async function renderProd(){const box=$('prodres');const ts=toks($('pq').value),ft=$('ptipo').value;
+document.querySelectorAll('[data-pmode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pmode===prodMode));$('pblogctl').classList.toggle('hide',prodMode!=='blog');$('pjoctl').classList.toggle('hide',prodMode!=='jo');$('pq').classList.toggle('hide',prodMode==='jo');if(prodMode==='jo'){try{await bibLoad()}catch(x){}const D=joData();$('pst').textContent=D.temporadas.length?`${D.temporadas.length} temporadas · ${D.temporadas.reduce((a,t)=>a+t.cartas.length,0)} cartas JO con fecha`:'';box.innerHTML=joHTML();hydrate(box);return}
+if(prodMode==='blog'){const D0=prodData();$('pst').textContent=D0.posts.length?`${D0.posts.length} lanzamientos de Primer Bloque · datos del ${D0.fecha||'—'}`:'Aún no hay lanzamientos cargados: toca «Actualizar desde blog.myl.cl».';
+const L=D0.posts.filter(p=>(!ft||p.tipo===ft)&&(!ts.length||ts.every(w=>norm(p.t+' '+p.li.join(' ')+' '+p.cartas.map(c=>c.n).join(' ')).includes(w))));
+box.innerHTML=L.map(p=>`<details class="prod"><summary><span class="ptag ${p.tipo}">${esc((PROD_TIPOS.find(x=>x[0]===p.tipo)||[0,'Otro'])[1])}</span> <b>${esc(p.t)}</b> <span class="note">${esc(p.d)}${p.cartas.length?' · '+p.cartas.length+' cartas':''}</span></summary><div class="pbody">
+${p.precio.length?`<p><b>Precio publicado:</b> ${esc(p.precio.join(' · '))}</p>`:''}${p.li.length?`<p><b>Contenido y detalles:</b></p><ul>${p.li.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+${p.cartas.length?`<p><b>Cartas destacadas en el artículo:</b></p><div class="pgrid">${p.cartas.map(prodCardHTML).join('')}</div>`:'<p class="note">El artículo no destaca cartas por nombre (puede que vengan solo en imágenes).</p>'}
+<p><a href="${esc(p.url)}" target="_blank" rel="noopener">Leer el artículo completo en blog.myl.cl ↗</a></p></div></details>`).join('')||'<p class="empty">Sin resultados.</p>';hydrate(box);return}
+const S=await seriesLoad();if(!S){$('pst').textContent='';box.innerHTML='<p class="note">Las series de cartas promocionales y JO vienen en la versión para PC y teléfono (archivo biblioteca.js).</p>';return}
+$('pst').textContent=`${S.length} series · ${S.reduce((a,s)=>a+s.vs.length,0)} cartas promocionales, de coleccionista y JO (biblioteca myl.cl)`;
+const L=S.filter(s=>!ts.length||ts.every(w=>norm(s.n+' '+s.k+' '+s.vs.map(v=>v.n).join(' ')).includes(w)));
+box.innerHTML=L.map(s=>`<details class="prod"${s.k==='JO'?' open':''}><summary><span class="ptag ${s.k==='JO'?'jo':'pe'}">${s.k==='JO'?'JO':'Serie'}</span> <b>${esc(s.n)}</b> <span class="note">${s.vs.length} cartas</span></summary><div class="pbody"><div class="pgrid">${s.vs.map(v=>{const c=findC(v.n);return `<div class="pcard" role="button" tabindex="0" ${c?`data-bopen="${esc(c.n)}"`:''}>${v.img?`<img loading="lazy" src="${VDIR+esc(v.img)}" alt="">`:`<div class="bph">${esc(v.n)}</div>`}<b>${esc(v.n)}</b><small>${esc((v.cod||'').replace(/^EDICION LIMITADA\s*/i,'').replace(/\s*#\d+/,''))}${v.ra&&!/JO/.test(v.ra)?' · '+esc(v.ra):''}</small></div>`}).join('')}</div></div></details>`).join('')||'<p class="empty">Sin resultados.</p>'}
+function prodOf(n){const D0=prodData();const k=norm(n);return D0.posts.filter(p=>p.cartas.some(c=>norm(c.n)===k)).map(p=>p.t)}
+
+/* Calendario JO */
+const JO_SLUG='nueva-temporada-de-juego-organizado-pb-2026';
+const MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const JO_EXTRA=[{t:'Torneo Premier especial y Open PB de fin de año',f:'2026-12-19',f2:'2026-12-20',tipo:'Premier',cartas:['Gyalino Mati','Oro Feérico','Árbol Sagrado'],nota:'Las 3 cartas JO temáticas vienen en la entrada del Premier. Es la última oportunidad para las cartas Victoriosas de la primera temporada.',url:'https://blog.myl.cl/torneo-premier-especial-y-open-pb-fin-de-ano/'},
+{t:'Premier especiales en regiones (Antofagasta, La Serena, Viña del Mar, Concepción, Valdivia)',f:'2027-01-01',f2:'2027-02-28',tipo:'Premier',cartas:['Gyalino Mati','Oro Feérico','Árbol Sagrado'],nota:'Anunciados para enero y febrero de 2027 con las mismas cartas JO temáticas como cartas de ingreso; fechas exactas por confirmar.',url:'https://blog.myl.cl/analizando-el-juego-organizado-de-primer-bloque-2026/'}];
+function joParse(html,url){const doc=new DOMParser().parseFromString(html,'text/html');const out={url,temporadas:[]};let cur=null,mode=null;
+const mi=s=>MESES.indexOf(norm(s).trim());
+doc.querySelectorAll('li').forEach(li=>{const m=li.textContent.match(/(\d+)\s*\S*\s*Temporada:\s*([^()]+)\(([^)]+)\)/i);if(!m)return;const ms=[...m[3].matchAll(/([A-Za-zé]+)\s*(?:(\d{4}))?/g)].filter(x=>mi(x[1])>=0);let y=+(m[3].match(/\d{4}/)||[2026])[0];const meses=[];let last=null;
+const yrs=[...m[3].matchAll(/([A-Za-zé]+)\s+(\d{4})/g)].map(x=>[mi(x[1]),+x[2]]);
+ms.forEach(x=>{const i=mi(x[1]);const yy=yrs.find(z=>z[0]===i);if(yy)y=yy[1];else if(last!=null&&i<last)y++;meses.push(`${y}-${String(i+1).padStart(2,'0')}`);last=i});
+if(meses.length===2&&!yrs.find(z=>z[0]===mi(ms[0][1]))){const y2=+meses[1].slice(0,4);const i0=mi(ms[0][1]),i1=mi(ms[1][1]);meses[0]=`${i0>i1?y2-1:y2}-${String(i0+1).padStart(2,'0')}`}
+out.temporadas.push({n:+m[1],ed:m[2].trim(),meses,cartas:[]})});
+const fileName=s=>decodeURIComponent(s.split('/').pop()).replace(/\.\w+$/,'').replace(/-\d+x\d+$/,'').replace(/^\d+[-_ ]+/,'').replace(/[-_ ]JO$/i,'').replace(/[-_]+/g,' ');
+const walk=n=>{for(const e of n.children){const tx=e.textContent.replace(/\s+/g,' ').trim();
+const tm=tx.match(/^(PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA)\s+TEMPORADA:\s*(.+)$/i);if(tm&&tx.length<80){const k={PRIMERA:1,SEGUNDA:2,TERCERA:3,CUARTA:4,QUINTA:5,SEXTA:6}[tm[1].toUpperCase()];cur=out.temporadas.find(t=>t.n===k)||null;mode=null}
+if(/^Carta de Torneo Premier/i.test(tx))mode='Premier';else if(/^Cartas de Liga/i.test(tx))mode='Liga';else if(/^Cartas de Avanzados/i.test(tx))mode='Avanzado';
+if(cur&&mode==='Premier')e.querySelectorAll('img').forEach(im=>{const n=fileName(im.getAttribute('src')||'');if(/[a-z]{3}/i.test(n)&&!cur.cartas.some(c=>c.tipo==='Premier'))cur.cartas.push({n,tipo:'Premier',meses:cur.meses.slice(),img:im.getAttribute('src')})});
+if(cur&&(mode==='Liga'||mode==='Avanzado')){const imgs=[...e.querySelectorAll('img')].map(im=>im.getAttribute('src'));if(imgs.length)(cur._img=cur._img||{})[mode]=(cur._img[mode]||[]).concat(imgs);
+const sm=tx.match(/mes de (\w+) será (.+?) y para el mes de (\w+),? (.+?)\.(\s|$)/i);if(sm){[[sm[1],sm[2]],[sm[3],sm[4]]].forEach(([mes,nom],j)=>{const i=mi(mes);const ym=cur.meses.find(x=>+x.slice(5)===i+1)||cur.meses[j];const im=((cur._img||{})[mode]||[]).find(u=>bLoose(fileName(u))===bLoose(nom))||'';cur.cartas.push({n:nom.trim(),tipo:mode,meses:[ym],img:im})})}}
+if(!e.querySelector('img')||e.children.length)walk(e)}};walk(doc.body);out.temporadas.forEach(t=>delete t._img);return out}
+function joData(){try{const l=JSON.parse(localStorage.getItem('myl-jo')||'null');if(l&&l.temporadas&&l.temporadas.length)return l}catch(x){}return window.MYL_JO||{temporadas:[]}}
+async function joFetch(){const r=await fetch(`https://blog.myl.cl/wp-json/wp/v2/posts?slug=${JO_SLUG}&_fields=content,link,modified`);const j=await r.json();if(!j.length)throw new Error('no se encontró el artículo');const d=joParse(j[0].content.rendered,j[0].link);d.fecha=new Date().toISOString().slice(0,10);d.mod=j[0].modified;return d}
+function joEstado(meses,hoy){const ym=hoy.slice(0,7);if(meses.includes(ym))return ['now','Se está entregando'];if(meses.every(m=>m<ym))return ['past','Entregada'];return ['next','Próxima']}
+function joCard(n,img,extra){const c=banFind0Strict(n);const v=window.MYL_BIBLIO?MYL_BIBLIO.find(x=>bLoose(x.n)===bLoose(n)&&/JO/i.test((x.cod||'')+' '+(x.ra||''))):null;
+const im=v&&v.img?`<img loading="lazy" src="${VDIR+esc(v.img)}" alt="">`:img?`<img loading="lazy" src="${esc(img)}" alt="" referrerpolicy="no-referrer">`:c&&c.img?`<img data-img="${esc(c.img)}" alt="">`:`<div class="bph">${esc(n)}</div>`;
+return `<div class="pcard" role="button" tabindex="0" ${c?`data-bopen="${esc(c.n)}"`:''}>${im}<b>${esc(c?c.n:n)}</b>${extra||''}</div>`}
+function joHTML(){const D=joData(),hoy=new Date().toISOString().slice(0,10);const fm=ym=>{const [y,m]=ym.split('-');return MESES[+m-1].replace(/^./,x=>x.toUpperCase())+' '+y};
+let h=`<p class="note">Temporadas temáticas de Juego Organizado de Primer Bloque según blog.myl.cl. <b>Premier</b>: torneos masivos oficiales · <b>Liga</b>: Top 3 de cada fecha en tiendas · <b>Avanzado</b>: Top 8 en tiendas. Las cartas JO son legales en torneos masivos desde el mes siguiente a su entrega; en ligas, avanzados y casuales, desde el mismo mes.</p>`;
+const ev=JO_EXTRA.map(e=>{const st=hoy<e.f?['next','Próximo']:hoy>e.f2?['past','Realizado']:['now','En curso'];return {...e,st}});
+const act=ev.filter(e=>e.st[0]!=='past');if(act.length)h+=`<h3 class="joh">Eventos especiales</h3>`+act.map(e=>`<div class="joev ${e.st[0]}"><span class="jost ${e.st[0]}">${e.st[1]}</span> <b>${esc(e.t)}</b> <span class="note">${esc(e.f===e.f2?e.f:e.f+' al '+e.f2)}</span><p class="note">${esc(e.nota)} <a href="${esc(e.url)}" target="_blank" rel="noopener">Ver artículo ↗</a></p><div class="pgrid">${e.cartas.map(n=>joCard(n,'')).join('')}</div></div>`).join('');
+if(!D.temporadas.length)return h+'<p class="empty">Sin calendario cargado: toca «Actualizar calendario JO».</p>';
+for(const t of D.temporadas.slice().sort((a,b)=>(b.meses[0]||'').localeCompare(a.meses[0]||''))){const st=joEstado(t.meses,hoy);
+h+=`<details class="prod"${st[0]==='now'?' open':''}><summary><span class="jost ${st[0]}">${st[0]==='now'?'En curso':st[0]==='past'?'Terminada':'Próxima'}</span> <b>${t.n}ª temporada: ${esc(t.ed)}</b> <span class="note">${esc(t.meses.map(fm).join(' y '))}</span></summary><div class="pbody">`;
+if(!t.cartas.length){h+=`<p class="note">MYL aún no publica las cartas de esta temporada en el artículo. Toca «Actualizar calendario JO» cuando las anuncien.</p></div></details>`;continue}
+for(const tipo of ['Premier','Liga','Avanzado']){const L=t.cartas.filter(c=>c.tipo===tipo);if(!L.length)continue;
+h+=`<p><b>${tipo==='Premier'?'Torneo Premier':tipo==='Liga'?'Liga (Top 3)':'Avanzado (Top 8)'}</b></p><div class="pgrid">${L.map(c=>{const s=joEstado(c.meses,hoy);return joCard(c.n,c.img,`<small>${esc(c.meses.map(fm).join(' y '))}</small><span class="jost ${s[0]}">${s[1]}</span>`)}).join('')}</div>`}
+h+='</div></details>'}
+return h+`<p class="note">Fuente: <a href="${esc(D.url||('https://blog.myl.cl/'+JO_SLUG+'/'))}" target="_blank" rel="noopener">Nueva Temporada de Juego Organizado PB 2026</a>${D.fecha?' · leído el '+esc(D.fecha):''}. Las cartas JO de años anteriores aparecen en «Promos y JO» sin fecha, porque MYL no publica cuándo se entregó cada una.</p>`}
+
 /* Aprendido */
 const LK='myl-aprendido';
 function lLocal(){try{return JSON.parse(localStorage.getItem(LK)||'[]')}catch(x){return []}}
 function lSave(a){try{localStorage.setItem(LK,JSON.stringify(a))}catch(x){}}
-function lAll(){const m=new Map();for(const e of (window.MYL_APRENDIDO||[]))m.set(e.id,{...e,repo:true});for(const e of lLocal())m.set(e.id,e);return [...m.values()].filter(e=>!e.del)}
+function lAll(){const m=new Map();for(const e of guideEntries())m.set(e.id,e);for(const e of (window.MYL_APRENDIDO||[]))m.set(e.id,{...e,repo:true});for(const e of lLocal())m.set(e.id,e);return [...m.values()].filter(e=>!e.del)}
 const lt=t=>[...new Set(toks(t).filter(w=>w.length>2&&!STOPW.has(w)&&!['puedo','puede','que','como','cuando','esta','este','con','por','para','mi','su','sus','mis','se','si','lo','le','es','hay'].includes(w)))];
 function lScore(q,cards,e){const a=lt(q),b=lt(e.q+' '+(e.k||''));if(!a.length||!b.length)return 0;const inter=a.filter(w=>b.includes(w)).length;const ts=inter/Math.max(a.length,Math.min(b.length,a.length+3));
 const ca=cards.map(bk),cb=(e.cards||[]).map(bk);let cs=1;if(ca.length||cb.length){const ci=ca.filter(x=>cb.includes(x)).length;cs=ci/Math.max(ca.length,cb.length,1)}return +(0.55*ts+0.45*cs).toFixed(3)}
 function lFind(q,cards,min){return lAll().filter(e=>e.v==='ok').map(e=>({e,s:lScore(q,cards,e)})).filter(x=>x.s>=min).sort((a,b)=>b.s-a.s)}
 function lPut(e){const a=lLocal().filter(x=>x.id!==e.id);a.push(e);lSave(a);lRender()}
 function lDel(id){const a=lLocal().filter(x=>x.id!==id);const r=(window.MYL_APRENDIDO||[]).some(x=>x.id===id);if(r)a.push({id,del:true});lSave(a);lRender()}
-function lItem(e,score){return `<div class="item litem" data-lid="${esc(e.id)}"><div style="padding:12px 16px"><div class="t">${esc(e.q)}</div><div class="meta">${score!=null?`Coincidencia ${Math.round(score*100)} % · `:''}${esc(e.src||'')} · ${esc(e.d||'')}${e.repo?' · del repositorio':''}${e.cards&&e.cards.length?' · '+esc(e.cards.join(', ')):''}</div><div class="ans" style="white-space:normal;margin-top:8px">${mdH(e.a)}</div>${e.ids&&e.ids.length?`<div class="refs">${e.ids.filter(i=>D[i]).map(i=>`<button data-ref="${i}">[${i}] ${esc(D[i].t.slice(0,50))}</button>`).join('')}</div>`:''}<p><button class="ghost" data-ledit="${esc(e.id)}">Corregir</button> <button class="ghost" data-ldel="${esc(e.id)}">Borrar</button></p></div></div>`}
+function lItem(e,score){return `<div class="item litem" data-lid="${esc(e.id)}"><div style="padding:12px 16px"><div class="t">${esc(e.q)}</div><div class="meta">${score!=null?`Coincidencia ${Math.round(score*100)} % · `:''}${esc(e.src||'')} · ${esc(e.d||'')}${e.repo?' · del repositorio':''}${e.guide?' · guía':''}${e.cards&&e.cards.length?' · '+esc(e.cards.join(', ')):''}</div><div class="ans" style="white-space:normal;margin-top:8px">${mdH(e.a)}</div>${e.ids&&e.ids.length?`<div class="refs">${e.ids.filter(i=>D[i]).map(i=>`<button data-ref="${i}">[${i}] ${esc(D[i].t.slice(0,50))}</button>`).join('')}</div>`:''}<p><button class="ghost" data-ledit="${esc(e.id)}">Corregir</button> <button class="ghost" data-ldel="${esc(e.id)}">Borrar</button></p></div></div>`}
 function lRender(){if(!$('llist'))return;const ts=toks($('lf').value);const all=lAll().filter(e=>e.v==='ok').sort((a,b)=>(b.t||0)-(a.t||0));const L=all.filter(e=>ts.every(w=>norm(e.q+' '+e.a+' '+(e.cards||[]).join(' ')).includes(w)));
 $('lcount').textContent=`(${all.length})`;$('llist').innerHTML=L.slice(0,40).map(e=>lItem(e)).join('')||'<p class="note">Todavía no hay respuestas guardadas. Usa el Juez IA y marca como correctas las respuestas buenas.</p>'}
 function lFeedback(box,rec){const f=document.createElement('div');f.className='lfb';f.innerHTML=`<span>¿La respuesta es correcta?</span><button class="btn" type="button" data-lf="ok">✓ Correcta, guardar</button><button class="ghost" type="button" data-lf="fix">✎ Corregir y guardar</button><button class="ghost" type="button" data-lf="bad">✗ Incorrecta</button>`;
@@ -529,18 +877,26 @@ lFeedback(ans,{id:meta.rid||'a'+Date.now().toString(36)+Math.random().toString(3
 refs.innerHTML=ids.length?'<h2 style="margin-top:20px">Fuentes citadas</h2>'+ids.map(i=>`<div data-ref="${i}" class="item" style="padding:12px 16px;cursor:pointer"><span class="tag ${D[i].src}">${SL(D[i])}</span>[${i}] ${esc(D[i].t)}</div>`).join(''):'';st.textContent=r.model?'Respondió: '+r.model:''}
 catch(x){st.textContent=x.code==='rate_limited'&&/Todos los modelos/.test(x.message||'')?x.message:x.code==='rate_limited'?'Límite alcanzado, intenta en unos minutos.':'No se pudo consultar: '+(x.message||x.code||'error')}
 go.disabled=false}
-$('jgo').addEventListener('click',()=>{const q0=$('jq').value.trim();if(!q0)return;const cs=cardsIn(q0);const of=officialFor([...cs.map(c=>c.n),...namesInText(q0)]);const q=q0+(of.length?'\n\nResoluciones oficiales del FAQ que aplican (tienen prioridad):\n'+of.map(x=>`[${x.id}] ${x.v}: ${x.r}`).join('\n'):'');judge(q,cs,q+' '+cs.map(c=>c.h||'').join(' '),['jgo','jst','jans','jrefs'],{q:q0,cards:[...new Set([...cs.map(c=>c.n),...namesInText(q0)])]})});
+$('jgo').addEventListener('click',()=>{const q0=$('jq').value.trim();if(!q0)return;const cs=cardsIn(q0);const of=officialFor([...cs.map(c=>c.n),...namesInText(q0)]);const q=q0+(of.length?'\n\nResoluciones oficiales del FAQ que aplican (tienen prioridad):\n'+of.map(x=>`[${x.id}] ${x.v}: ${x.r}`).join('\n'):'');judge(q,cs,q+' '+cs.map(c=>c.h||'').join(' '),['jgo','jst','jans','jrefs'],{q:q0,cards:[...new Set([...fichasIn(q0).map(f=>f.n),...cs.map(c=>c.n),...namesInText(q0)])]})});
 
 
+$('gexp').addEventListener('click',()=>{const m=modsLocal();const n=Object.keys(m.set||{}).length+(m.del||[]).length;if(!n){alertM('No tienes cambios propios que exportar.');return}const b=new Blob(['window.MYL_CARTAS_MOD='+JSON.stringify(m)+';'],{type:'text/javascript'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='cartas-mod.js';document.body.appendChild(a);a.click();a.remove();alertM(`Exportados ${n} cambios. Copia cartas-mod.js junto a index.html (y súbelo a GitHub) para tenerlos en todos tus dispositivos.`)});
+$('gimp').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{let t=await f.text();t=t.replace(/^\s*window\.MYL_CARTAS_MOD\s*=\s*/,'').replace(/;\s*$/,'');const j=JSON.parse(t);const m=modsLocal();m.set={...(m.set||{}),...(j.set||{})};m.del=[...new Set([...(m.del||[]),...(j.del||[])])];modsSave(m);gReload();alertM(`Importados ${Object.keys(j.set||{}).length} cartas editadas y ${(j.del||[]).length} quitadas.`)}catch(x){alertM('El archivo no es un cartas-mod válido.')}e.target.value=''});
+$('gadd').addEventListener('click',()=>gForm());$('gbopen').addEventListener('click',()=>bibOpen(''));$('gbclose').addEventListener('click',()=>$('gbib').classList.add('hide'));
+$('gbq').addEventListener('input',()=>{clearTimeout(window.__gbt);window.__gbt=setTimeout(bibRender,200)});$('gbnew').addEventListener('change',bibRender);
+$('gbres').addEventListener('click',e=>{const b=e.target.closest('[data-bv]');if(b)bibUse(b.dataset.bv)});
+$('clist').addEventListener('click',e=>{const ed=e.target.closest('[data-gedit]');if(ed){gForm(C[+ed.dataset.gedit]);return}const gv=e.target.closest('[data-gver]');if(gv)bibOpen(gv.dataset.gver)});
 /* Consulta local */
-function lQuery(){const q=$('lq').value.trim();if(!q)return;const cs=cardsIn(q);const names=[...new Set([...cs.map(c=>c.n),...namesInText(q)])];
-const hits=lFind(q,names,0.35).slice(0,5);const of=officialFor(names);const docs=rulesFor(q,6);
+function lQuery(){const q=$('lq').value.trim();if(!q)return;const fin=fichasIn(q);const cs=cardsIn(q);for(const w of q.match(/[A-ZÁÉÍÓÚÑ][\wáéíóúñ'-]{2,}/g)||[]){const c=C.find(x=>x._n===norm(w));if(c&&!cs.includes(c)&&!['Oro','Aliado','Arma','Talisman','Talismán','Totem','Tótem'].includes(w))cs.push(c)}fin.forEach(f=>{const c=findC(f.n);if(c&&!cs.includes(c))cs.unshift(c)});const names=[...new Set([...fin.map(f=>f.n),...cs.map(c=>c.n),...namesInText(q)])];
+const autoQ=cs.filter(c=>!fichaFor(c.n)).slice(0,4).flatMap(c=>{const f=autoFicha(c);return f?f.qa.map(([qq,v,a,ids],j)=>({id:'au-'+bk(c.n)+j,q:qq,k:c.n,cards:[c.n],a:norm(a).startsWith(norm(v))?a.replace(/^(Sí|No)\b/,'**$1**'):`**${v}.** ${a}`,ids,src:'Ficha automática',d:'',v:'ok',guide:true,auto:true})):[]});
+const hits=[...lFind(q,names,0.35),...autoQ.map(e=>({e,s:lScore(q,names,e)})).filter(x=>x.s>=0.35)].sort((a,b)=>b.s-a.s).slice(0,5);const of=officialFor(names);const docs=rulesFor(q,6);
 $('lst').textContent=hits.length?`${hits.length} respuesta(s) aprendida(s) parecida(s).`:'No hay respuestas aprendidas parecidas.';
-$('lres').innerHTML=(hits.length?'<h3>Respuestas aprendidas</h3>'+hits.map(h=>lItem(h.e,h.s)).join(''):'')
+const fs=[...fin,...cs.filter(c=>!fin.some(f=>same(f.n,c.n))).slice(0,4).map(c=>autoFicha(c)).filter(Boolean)],ms=mecaFor(q);
+$('lres').innerHTML=(hits.length&&hits[0].s>=0.6?'<h3>Respuesta directa</h3>'+lItem(hits[0].e,hits[0].s):'')+(fs.length?'<h3>Fichas de resolución</h3>'+fs.map(fichaHTML).join(''):'')+(ms.length?'<h3>Conceptos que aplican</h3>'+ms.map(m=>`<div class="box" style="margin-bottom:8px"><b>${esc(m.t)}.</b> ${refLinks(esc(m.b))} <span class="refs" style="display:inline-flex">${m.r.filter(i=>D[i]).map(i=>`<button data-ref="${i}">${esc(D[i].t.slice(0,40))}</button>`).join('')}</span></div>`).join(''):'')+((hits.length&&hits[0].s>=0.6?hits.slice(1):hits).length?'<h3>Respuestas aprendidas y de la guía</h3>'+(hits[0]&&hits[0].s>=0.6?hits.slice(1):hits).map(h=>lItem(h.e,h.s)).join(''):'')
 +(of.length?'<h3>Resoluciones oficiales del FAQ</h3>'+of.map(offItem).join(''):'')
 +(cs.length?'<h3>Cartas mencionadas</h3>'+cs.slice(0,6).map(ccard).join(''):'')
 +(docs.length?'<h3>En los documentos oficiales</h3><div class="refs">'+docs.map(e=>`<button data-ref="${e.id}"><span class="tag ${e.src}">${esc(SL(e))}</span> ${esc(e.t.slice(0,70))}</button>`).join('')+'</div>':'')
-+(!hits.length?'<p class="note">Si quieres que la app aprenda este caso, pregúntalo en la pestaña Juez IA y marca la respuesta como correcta.</p>':'');hydrate($('lres'))}
++(!hits.length&&!fs.length?'<p class="note">Si quieres que la app aprenda este caso, pregúntalo en la pestaña Juez IA y marca la respuesta como correcta.</p>':'');$('lres').querySelectorAll('.item .ficha').forEach(x=>x.remove());hydrate($('lres'))}
 $('lgo').addEventListener('click',lQuery);$('lf').addEventListener('input',lRender);
 document.querySelector('nav button[data-v=local]').addEventListener('click',()=>setTimeout(lRender));
 function dl(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
@@ -653,10 +1009,10 @@ function mapRows(rows){if(!rows.length)return[];const hs=Object.keys(rows[0]);co
 for(const h of hs){const k=norm(String(h)).trim();for(const [f,al] of Object.entries(COLS))if(!m[f]&&al.includes(k))m[f]=h}
 if(!m.n)return null;
 return rows.map(r=>{const c={};for(const f of Object.keys(COLS))c[f]=m[f]!=null&&r[m[f]]!=null?String(r[m[f]]).trim():'';const x={};for(const h of hs)if(!Object.values(m).includes(h)&&r[h]!==''&&r[h]!=null)x[String(h)]=String(r[h]);if(Object.keys(x).length)c.x=x;return c}).filter(c=>c.n)}
-function prep(){C.forEach((c,i)=>{c.i=i;c._n=norm(c.n);c._a=norm([c.n,c.al||'',c.h,c.r,c.f,c.ty,c.ed||'',c.il||''].join(' '))});
+function prep(){if(!C.__m||!window.__CBASE)window.__CBASE=C.map(c=>({...c}));C=applyMods(window.__CBASE.map(c=>({...c})));C.__m=true;C.forEach((c,i)=>{c.i=i;c._n=norm(c.n);c._a=norm([c.n,c.al||'',(c.alt||[]).join(' '),c.h,c.r,c.f,c.ty,c.ed||'',c.il||''].join(' '))});
 const opt=(id,lab,f)=>{const v=[...new Set(C.map(c=>c[f]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));$(id).innerHTML=`<option value="">${lab}: todas</option>`+v.map(x=>`<option>${esc(x)}</option>`).join('')};
 opt('ctipo','Tipo','ty');opt('craza','Raza','r');opt('cfac','Facción','f');opt('ced','Edición','e');renderCards()}
-function banOf(n){const k=bk(n);const L={pro:'Prohibida',l1:'1 copia',l2:'2 copias',l3:'3 copias (liberada)',max6:'máx. 6 copias'};const out=[];for(const e of D.filter(x=>x.src==='BAN'&&x.lst)){const lst=BFMT.some(f=>f[0]===e.fmt)?banGet(e.fmt):e.lst;for(const [t,v] of Object.entries(lst))if(Array.isArray(v)&&v.some(x=>bk(x)===k))out.push(`${e.fmt}: ${L[t]}`)}return out}
+function banOf(n){const k=bk(n);const L={pro:'Prohibida',l1:'1 copia',l2:'2 copias',l3:'3 copias (liberada)',max6:'máx. 6 copias'};const out=[];for(const e of D.filter(x=>x.src==='BAN'&&x.lst)){const lst=BFMT.some(f=>f[0]===e.fmt)?banGet(e.fmt):e.lst;for(const [t,v] of Object.entries(lst))if(Array.isArray(v)&&v.some(x=>bk(x)===k||(typeof banFind==='function'&&(banFind(x)||{}).n===n)))out.push(`${e.fmt}: ${L[t]}`)}return out}
 /* Banlist */
 const BANK='myl-ban',BFMT=[['Racial Edición','banlist-racial-edicion-primer-bloque'],['Racial Libre','banlist-racial-libre-primer-bloque'],['Libre','banlist-formato-libre-primer-bloque']];
 const BCAT=[['pro','Prohibidas','No puedes incluir copias en tu Mazo Castillo.'],['l1','Limitadas a 1 copia',''],['l2','Limitadas a 2 copias',''],['l3','Liberadas a 3 copias','Cartas que vuelven a su máximo normal.']];
@@ -672,19 +1028,35 @@ async function banFetch(slug){const r=await fetch(`https://blog.myl.cl/wp-json/w
 const doc=new DOMParser().parseFromString(j[0].content.rendered,'text/html');const v={pro:[],l1:[],l2:[],l3:[]};let cur=null;
 const txt=h=>{const t=document.createElement('textarea');t.innerHTML=h.replace(/<[^>]+>/g,'');return t.value.replace(/\s+/g,' ').trim()};
 doc.body.querySelectorAll('h2,h3,h4,table').forEach(el=>{if(el.tagName!=='TABLE'){const t=norm(el.textContent);cur=/prohibid/.test(t)&&!/resumen/.test(t)?'pro':/(1|una) copia/.test(t)?'l1':/(2|dos) copias/.test(t)?'l2':/(3|tres) copias/.test(t)?'l3':null;return}
-if(cur)el.querySelectorAll('td').forEach(td=>td.innerHTML.split(/<br\s*\/?>/i).map(txt).filter(Boolean).forEach(n=>{if(!v[cur].some(x=>same(x,n)))v[cur].push(n)}))});
+if(cur)el.querySelectorAll('td').forEach(td=>td.innerHTML.split(/<br\s*\/?>/i).map(txt).filter(n=>/[a-zñáéíóú]{2}/i.test(n)).forEach(n=>{if(!v[cur].some(x=>same(x,n)))v[cur].push(n)}))});
 let ch=0;doc.body.querySelectorAll('p').forEach(p=>{if(!/se puede utilizar por|se encuentra prohibid/i.test(p.textContent))return;p.innerHTML.split(/<br\s*\/?>/i).forEach(l=>{const m=l.match(/<strong>(.*?)<\/strong>/i);if(!m)return;const n=txt(m[1]),t=norm(txt(l));const k=/prohibid/.test(t)?'pro':(t.match(/utilizar por (\d)/)||[])[1];const cat=k==='pro'?'pro':k==='1'?'l1':k==='2'?'l2':k==='3'?'l3':null;if(cat){banPut(v,n,cat);ch++}})});
 if(!v.pro.length&&!v.l1.length)throw new Error('no se reconoció el formato del artículo');
 v.src='blog';v.upd=`${txt(j[0].title.rendered)} · modificado ${new Date(j[0].modified).toLocaleDateString('es')}`;v.ch=ch;return v}
+const BALIAS={'berserker':'Berserk'};
+const BFC=new Map();function banFind(n){const ck=C.length+'|'+n;if(BFC.has(ck))return BFC.get(ck);const r=banFind0(n);BFC.set(ck,r);return r}
+const bLoose=x=>norm(String(x).replace(/[’'`´]/g,' ').replace(/[–—-]/g,' ')).replace(/\b(el|la|los|las|de|del)\b/g,'').replace(/[^a-z0-9]/g,'');
+function banFind0(n){let c=findC(n);if(c&&c.img)return c;const k=norm(n).trim();const lk=bLoose(n);if(lk){const L=C.filter(x=>bLoose(x.n)===lk||(x.al&&bLoose(x.al)===lk)||(x.alt||[]).some(a=>bLoose(a)===lk));const w=L.find(x=>x.img)||L[0];if(w)return w}if(c)return c;if(BALIAS[k]&&(c=findC(BALIAS[k])))return c;
+const b=k.replace(/^(el|la|los|las) /,'');for(const v of [b,'la '+b,'el '+b,'los '+b,'las '+b,b.replace(/s$/,''),b+'s',b.replace(/ de /g,' del '),b.replace(/ del /g,' de ')])if(v!==k&&(c=C.find(x=>x._n===v)))return c;
+const lim=b.length>=7?2:1;let best=null,bd=9;for(const x of C){const xn=x._n.replace(/^(el|la|los|las) /,'');if(Math.abs(xn.length-b.length)>lim)continue;const d=lev(xn,b);if(d<bd||d===bd&&best&&x.src!=='tienda'&&best.src==='tienda'){bd=d;best=x}}return bd<=lim?best:null}
 let bEdit=false;
 function renderBan(){if(!$('bfmt').options.length)$('bfmt').innerHTML=BFMT.map(f=>`<option>${esc(f[0])}</option>`).join('');
 const f=$('bfmt').value,v=banGet(f),ts=toks($('bq').value);
 $('bst').textContent=v.src==='incluida'?`Lista incluida en la app: ${v.upd}.`:v.src==='blog'?`Actualizada desde blog.myl.cl: ${v.upd}.`:`Editada a mano el ${v.upd}.`;
 const fam={ESPADA:'Espada Sagrada',HELENICA:'Helénica',DANNA:'Hijos de Daana',RA:'Dominios de Ra',DRACULA:'Drácula'};
-$('blist').innerHTML=BCAT.map(([k,t,d])=>{const L=(v[k]||[]).filter(n=>ts.every(x=>norm(n).includes(x))).map(n=>({n,c:findC(n)})).sort((a,b)=>((a.c&&a.c.e)||'').localeCompare((b.c&&b.c.e)||'')||a.n.localeCompare(b.n));if(!L.length)return '';
-return `<h3 class="bh ${k}">${esc(t)} <span class="note">(${L.length})</span></h3>${d?`<p class="note">${esc(d)}</p>`:''}<div class="bgrid">${L.map(({n,c})=>`<div class="btile ${k}" role="button" tabindex="0" data-bopen="${esc(c?c.n:n)}">${c&&c.img?`<img data-img="${esc(c.img)}" alt="">`:`<div class="bph">${esc(n)}</div>`}<span class="bbadge">${k==='pro'?'PROHIBIDA':k==='l1'?'1 COPIA':k==='l2'?'2 COPIAS':'3 COPIAS'}</span><b>${esc(n)}</b><small>${esc(c?fam[c.e]||c.ty:'No está en la base')}</small>${bEdit?`<button class="brm" data-brm="${esc(n)}" aria-label="Quitar ${esc(n)}">×</button>`:''}</div>`).join('')}</div>`}).join('')||'<p class="empty">No hay cartas en esta lista.</p>';
+const bv=localStorage.getItem('myl-ban-vista')||'grid';$('blist').classList.toggle('blistm',bv==='list');document.querySelectorAll('[data-bview]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bview===bv));BCAT.forEach(([k])=>{const e=document.querySelector(`[data-bj=${k}] i`);if(e)e.textContent=(v[k]||[]).length?'('+(v[k]||[]).length+')':''});
+$('blist').innerHTML=BCAT.map(([k,t,d])=>{const L=(v[k]||[]).filter(n=>ts.every(x=>norm(n).includes(x))).map(n=>({n,c:banFind(n)})).sort((a,b)=>((a.c&&a.c.e)||'').localeCompare((b.c&&b.c.e)||'')||a.n.localeCompare(b.n));if(!L.length)return '';
+return `<h3 class="bh ${k}" id="bh-${k}">${esc(t)} <span class="note">(${L.length})</span></h3>${d?`<p class="note">${esc(d)}</p>`:''}<div class="bgrid">${L.map(({n,c})=>`<div class="btile ${k}" role="button" tabindex="0" data-bopen="${esc(c?c.n:n)}">${c&&c.img?`<img data-img="${esc(c.img)}" alt="">`:`<div class="bph">${esc(n)}</div>`}<span class="bbadge">${k==='pro'?'PROHIBIDA':k==='l1'?'1 COPIA':k==='l2'?'2 COPIAS':'3 COPIAS'}</span><b>${esc(n)}</b><small>${esc(c?fam[c.e]||c.ty:'No está en la base')}</small>${bEdit?`<button class="brm" data-brm="${esc(n)}" aria-label="Quitar ${esc(n)}">×</button>`:''}</div>`).join('')}</div>`}).join('')||'<p class="empty">No hay cartas en esta lista.</p>';
 hydrate($('blist'))}
-$('bfmt').addEventListener('change',renderBan);$('bq').addEventListener('input',renderBan);
+$('ptipo').innerHTML+=PROD_TIPOS.map(([k,t])=>`<option value="${k}">${esc(t)}</option>`).join('');
+let prodLoaded=false;async function prodOpen(){if(!prodLoaded&&!window.MYL_PRODUCTOS){prodLoaded=true;try{await loadScript('productos.js?v='+(window.APP_VER||Date.now()))}catch(x){}}renderProd()}
+document.querySelector('nav button[data-v=prod]').addEventListener('click',()=>setTimeout(prodOpen));
+$('pq').addEventListener('input',()=>renderProd());$('ptipo').addEventListener('change',()=>renderProd());
+document.querySelectorAll('[data-pmode]').forEach(b=>b.addEventListener('click',()=>{prodMode=b.dataset.pmode;renderProd()}));
+$('pupd').addEventListener('click',async()=>{$('pupd').disabled=true;try{const d=await prodFetch(t=>$('pst').textContent=t);try{localStorage.setItem(PRODK,JSON.stringify(d))}catch(x){}renderProd();$('pst').textContent+=' · actualizado ahora.'}catch(x){$('pst').textContent='No se pudo leer blog.myl.cl ('+x.message+'). Revisa la conexión.'}$('pupd').disabled=false});
+$('pjoupd').addEventListener('click',async()=>{$('pjoupd').disabled=true;$('pst').textContent='Leyendo blog.myl.cl…';try{const d=await joFetch();localStorage.setItem('myl-jo',JSON.stringify(d));renderProd()}catch(x){$('pst').textContent='No se pudo leer blog.myl.cl ('+x.message+').'}$('pjoupd').disabled=false});
+$('prodres').addEventListener('click',e=>{const t=e.target.closest('[data-bopen]');if(t){$('cq').value=t.dataset.bopen;show('cartas');renderCards();const d=document.querySelector('#clist details');if(d)d.open=true}});
+$('prodres').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('[data-bopen]'))e.target.click()});
+$('bfmt').addEventListener('change',renderBan);$('blegend').addEventListener('click',e=>{const j=e.target.closest('[data-bj]');if(j){const h=$('bh-'+j.dataset.bj);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});return}const w=e.target.closest('[data-bview]');if(w){localStorage.setItem('myl-ban-vista',w.dataset.bview);renderBan()}});$('bq').addEventListener('input',renderBan);
 document.querySelector('nav button[data-v=ban]').addEventListener('click',()=>setTimeout(renderBan));
 $('bedit').addEventListener('click',()=>{bEdit=!bEdit;$('bedit').setAttribute('aria-pressed',bEdit);$('badd').classList.toggle('hide',!bEdit);if(bEdit&&!$('bnames').options.length)$('bnames').innerHTML=C.map(c=>`<option value="${esc(c.n)}">`).join('');renderBan()});
 const banSave=(f,v)=>{v.src='manual';v.upd=new Date().toLocaleString('es');banSet(f,v);renderBan()};
@@ -698,7 +1070,7 @@ try{const v=await banFetch(slug);banSet(f,v);renderBan();$('bst').textContent+=`
 catch(x){$('bst').textContent=`No se pudo actualizar (${x instanceof TypeError?'sin conexión o el navegador bloqueó la consulta':x.message}). Puedes usar «Editar a mano».`}finally{$('bupd').disabled=false}});
 /* Imágenes */
 let IMX=null;const IMP={},IMU={};
-async function imgURL(f){if(window.MYL_IMG_DIR)return MYL_IMG_DIR+f;if(IMU[f])return IMU[f];
+async function imgURL(f){if(/^data:|\//.test(f))return f;if(window.MYL_IMG_DIR)return MYL_IMG_DIR+f;if(IMU[f])return IMU[f];
 IMX=IMX||fetch('img/idx.json').then(r=>r.json());const p=(await IMX)[f];if(p==null)return null;
 IMP[p]=IMP[p]||fetch('img/p'+p+'.json').then(r=>r.json());const b64=(await IMP[p])[f];if(!b64)return null;
 const bin=atob(b64),u8=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u8[i]=bin.charCodeAt(i);
@@ -708,7 +1080,7 @@ async function loadImg(im){try{const u=await imgURL(im.dataset.img);if(u){im.src
 function hydrate(root){(root||document).querySelectorAll('img[data-img]:not([src])').forEach(im=>{if(im.dataset.w)return;im.dataset.w=1;imgIO?imgIO.observe(im):loadImg(im)})}
 function ccard(c){const bn=banOf(c.n).concat(c.al?banOf(c.al):[]).filter((v,i,a)=>a.indexOf(v)===i);const extra=c.x?Object.entries(c.x).map(([k,v])=>`${esc(k)}: ${esc(v)}`).join(' · '):'';
 const info=[c.ed?'Edición: '+c.ed:'',c.cod?'Código: '+c.cod:'',c.ra?'Rareza: '+c.ra:'',c.il?'Ilustración: '+c.il:''].filter(Boolean);
-return `<details class="item citem${c.img?' hasimg':''}"><summary>${c.img?`<img class="cthumb" data-img="${esc(c.img)}" alt="" loading="lazy">`:''}<span class="t">${esc(c.n)}</span><span class="meta">${[c.ty,c.r,c.f,c.c!==''?'Coste '+c.c:'',c.fz!==''?'Fuerza '+c.fz:'',c.e].filter(Boolean).map(esc).join(' · ')}</span></summary><div class="body">${c.img?`<img class="cbig" data-img="${esc(c.img)}" alt="Carta ${esc(c.n)}" loading="lazy">`:''}<p>${esc(c.h||'Sin texto de habilidad en la base.')}</p>${c.ep?`<p class="epic">${esc(c.ep)}</p>`:''}${info.length?`<p class="note">${esc(info.join(' · '))}${c.al?` · Nombre en la biblioteca oficial: ${esc(c.al)}`:''}</p>`:''}${bn.length?`<p class="note"><b>Banlist:</b> ${esc(bn.join(' · '))}</p>`:''}${extra?`<p class="note">${extra}</p>`:''}${oraFor(c.n).map(o=>`<p class="ty">${esc(o.sec)}</p><p>${esc(o.b)}</p>`).join('')}${(()=>{const f=faqFor(c.n);return f.length?`<p class="ty">Resoluciones del FAQ (${f.length})</p>`+f.map(e=>`<div data-ref="${e.id}" class="item" style="padding:10px 14px;cursor:pointer;margin:6px 0"><span class="tag FAQ">${esc(SL(e))}</span>${esc(e.t)}</div>`).join(''):''})()}<p><button class="ghost" data-add="yo" data-c="${c.i}">A mi mesa</button> <button class="ghost" data-add="op" data-c="${c.i}">A la mesa del oponente</button></p></div></details>`}
+return `<details class="item citem${c.img?' hasimg':''}"><summary>${c.img?`<img class="cthumb" data-img="${esc(c.img)}" alt="" loading="lazy">`:''}<span class="t">${esc(c.n)}</span><span class="meta">${[c.ty,c.r,c.f,c.c!==''?'Coste '+c.c:'',c.fz!==''?'Fuerza '+c.fz:'',c.e].filter(Boolean).map(esc).join(' · ')}</span></summary><div class="body">${c.img?`<img class="cbig" data-img="${esc(c.img)}" alt="Carta ${esc(c.n)}" loading="lazy">`:''}<p>${esc(c.h||'Sin texto de habilidad en la base.')}</p>${c.ep?`<p class="epic">${esc(c.ep)}</p>`:''}${info.length?`<p class="note">${esc(info.join(' · '))}${c.al?` · Nombre en la biblioteca oficial: ${esc(c.al)}`:''}</p>`:''}${bn.length?`<p class="note"><b>Banlist:</b> ${esc(bn.join(' · '))}</p>`:''}${(()=>{const pp=typeof prodOf==='function'?prodOf(c.n):[];return pp.length?`<p class="note"><b>Destacada en:</b> ${esc(pp.slice(0,4).join(' · '))}</p>`:''})()}${extra?`<p class="note">${extra}</p>`:''}${(()=>{const f=fichaFor(c.n)||(c.al&&fichaFor(c.al))||autoFicha(c);return f?fichaHTML(f):''})()}${oraFor(c.n).map(o=>`<p class="ty">${esc(o.sec)}</p><p>${esc(o.b)}</p>`).join('')}${(()=>{const f=faqFor(c.n);return f.length?`<p class="ty">Resoluciones del FAQ (${f.length})</p>`+f.map(e=>`<div data-ref="${e.id}" class="item" style="padding:10px 14px;cursor:pointer;margin:6px 0"><span class="tag FAQ">${esc(SL(e))}</span>${esc(e.t)}</div>`).join(''):''})()}<p><button class="ghost" data-gedit="${c.i}">✎ Editar</button> <button class="ghost" data-gver="${esc(c.n)}">🎨 Versiones</button>${c._mod?' <span class="note">(modificada en este dispositivo)</span>':''} <button class="ghost" data-add="yo" data-c="${c.i}">A mi mesa</button> <button class="ghost" data-add="op" data-c="${c.i}">A la mesa del oponente</button></p></div></details>`}
 let cshown=[];
 function renderCards(){if(!C.length){$('ccount').textContent='Aún no hay base de cartas. Cárgala desde Excel más abajo.';$('clist').innerHTML='';cshown=[];return}
 const ts=toks($('cq').value),[t,r,f,e]=['ctipo','craza','cfac','ced'].map(i=>$(i).value);
@@ -1103,7 +1475,7 @@ return mainH+(q&&!mainH?'<h3>Respuesta</h3><p>No pude identificar qué carta se 
 /* Mesa */
 const M={yo:[],op:[],st:[]};try{Object.assign(M,JSON.parse(localStorage.getItem('myl-mesa')||'{}'))}catch(x){}
 const saveM=()=>{try{localStorage.setItem('myl-mesa',JSON.stringify(M))}catch(x){}};
-const findC=n=>{const k=norm(n);return C.find(c=>c._n===k)||C.find(c=>c.al&&norm(c.al)===k)};
+const findC=n=>{const k=norm(n);return C.find(c=>c._n===k)||C.find(c=>c.al&&norm(c.al)===k)||C.find(c=>c.alt&&c.alt.some(a=>norm(a)===k))};
 const pimg=n=>{const c=findC(n);return c&&c.img?`<img class="pthumb" data-img="${esc(c.img)}" alt="">`:''};
 const pill=(n,z,k)=>`<span class="pill${findC(n)?'':' nf'}" title="${findC(n)?'En la base':'No está en la base'}">${pimg(n)}${esc(n)}<button data-rm="${z}" data-k="${k}" aria-label="Quitar">×</button></span>`;
 function renderM(){$('zyo').innerHTML=M.yo.map((n,k)=>pill(n,'yo',k)).join('')||'<p class="note">Vacío</p>';$('zop').innerHTML=M.op.map((n,k)=>pill(n,'op',k)).join('')||'<p class="note">Vacío</p>';
@@ -1130,7 +1502,7 @@ if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceW
 async function appCheck(manual){const b=$('appupd');if(!/^https?:$/.test(location.protocol)){if(manual){b.textContent='Copia local: reemplaza la carpeta para actualizar';setTimeout(()=>b.textContent='⟳ Buscar actualización',5000)}return}
 if(manual)b.textContent='Buscando…';try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});const j=await r.json();
 if(j.v&&j.v!==window.APP_VER){b.textContent='⬇ Instalar actualización';b.title='Versión '+j.v+(j.nota?': '+j.nota:'');b.classList.add('new');b.onclick=appUpdate}
-else if(manual){b.textContent='✓ Tienes la última versión';setTimeout(()=>b.textContent='⟳ Buscar actualización',4000)}}catch(x){if(manual){b.textContent='Sin conexión';setTimeout(()=>b.textContent='⟳ Buscar actualización',4000)}}}
+else if(manual){b.textContent='✓ Última versión ('+window.APP_VER+', servidor '+(j.v||'?')+')';setTimeout(()=>b.textContent='⟳ Buscar actualización',7000)}}catch(x){if(manual){b.textContent='Sin conexión';setTimeout(()=>b.textContent='⟳ Buscar actualización',4000)}}}
 async function appUpdate(){const b=$('appupd');b.textContent='Actualizando…';b.disabled=true;try{if('serviceWorker' in navigator)for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();if(window.caches)for(const k of await caches.keys())await caches.delete(k)}catch(x){}location.replace(location.pathname+'?v='+Date.now())}
 $('appupd').onclick=()=>appCheck(true);setTimeout(()=>appCheck(false),2500);
 }
