@@ -215,6 +215,32 @@ nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px
 .prow #pblogctl select,.prow #pblogctl button{width:100%;min-width:0;font-size:13px;padding:8px 6px}
 #v-prod>p.note:first-of-type{font-size:13px}
 }
+.sug{max-height:min(60vh,420px)}
+.sugc{display:flex!important;gap:10px;align-items:flex-start}.sugc[aria-selected=true],.sugc:hover{background:var(--hl)!important}
+.sthumb{width:48px;flex:none;aspect-ratio:400/573;object-fit:cover;border-radius:4px;border:1px solid var(--frame);background:#3a2a18}
+.sph{display:flex;align-items:center;justify-content:center;color:#f3e8d2;font:700 18px Inter,sans-serif}
+.sx{display:flex;flex-direction:column;gap:2px;min-width:0}.sx .note{font-size:12.5px}.sh{font-size:12.5px;color:var(--mut);line-height:1.3}
+.mguide{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px;list-style:none;padding:0;margin:8px 0 12px;counter-reset:g}
+.mguide li{counter-increment:g;border:1px solid var(--frame);border-radius:10px;padding:8px 10px 8px 40px;position:relative;font-size:13.5px;background:var(--card)}
+.mguide li::before{content:counter(g);position:absolute;left:10px;top:8px;width:22px;height:22px;border-radius:50%;background:var(--acc);color:#fff;font:700 13px Inter,sans-serif;display:flex;align-items:center;justify-content:center}
+.mguide b{display:block}
+.mnum{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#fff;font:700 13px Inter,sans-serif;align-items:center;justify-content:center;margin-right:4px;vertical-align:2px}
+.mz.myo{border-left:5px solid #2e7d4f}.mz.mop{border-left:5px solid #b3261e}.mz.mst{border-left:5px solid #b8860b}.mz.mqq{border-left:5px solid #2f5d8a}
+.mzone{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.mtile{position:relative;width:88px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;text-align:center;line-height:1.2}
+.mimg{width:88px;aspect-ratio:400/573;object-fit:cover;border-radius:6px;border:1px solid var(--frame);box-shadow:0 2px 6px rgba(0,0,0,.35);background:#3a2a18}
+.mph{display:flex;align-items:center;justify-content:center;padding:6px;color:#f3e8d2;font-size:11px;border-style:dashed}
+.mtile button{position:absolute;top:-6px;right:-6px;width:28px;height:28px;border-radius:50%;border:1px solid var(--frame);background:var(--card);color:var(--ink);font-size:16px;cursor:pointer;line-height:1}
+.mempty{padding:10px;border:1px dashed var(--line);border-radius:10px;text-align:center}
+.stepl li.syo{border-left:4px solid #2e7d4f}.stepl li.sop{border-left:4px solid #b3261e}
+.stepl .pthumb{width:34px}
+.mact{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mact #mgo{font-size:16px;padding:12px 22px}
+@media (max-width:640px){.mtile,.mimg{width:72px}.mact #mgo{flex:1 1 100%}.mguide li{font-size:13px}}
+#gbib.bmodal{position:fixed;inset:4vh 4vw;z-index:60;overflow:auto;margin:0!important;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.bbx{position:fixed;top:calc(4vh + 8px);right:calc(4vw + 8px);z-index:61;width:44px;height:44px;border-radius:50%;border:2px solid var(--frame);background:var(--acc);color:#fff;font-size:20px;cursor:pointer}
+@media (max-width:640px){.bbx{top:8px;right:8px}}
+.bbd{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:59}body.bopen{overflow:hidden}
+@media (max-width:640px){#gbib.bmodal{inset:0;border-radius:0}}
 .iabar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--frame);border-radius:10px;padding:10px 14px;margin:0 0 16px}.iabar .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:#9a8a70}.iabar .dot.on{background:#2e7d4f;box-shadow:0 0 6px #2e7d4f}#v-juez textarea{min-height:150px}.box .k{font-weight:600;color:var(--acc)}#mans{white-space:normal}#mans h3{font:700 18px Cinzel,Georgia,serif;margin:14px 0 6px}#mans li{margin:8px 0}.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:2px 0 10px}.hrow .sub{margin:0}.appupd{background:rgba(255,255,255,.08);border:1px solid rgba(212,167,60,.6);color:#f1d48a;border-radius:999px;padding:6px 14px;min-height:36px;font:600 13px Inter,sans-serif;cursor:pointer}.appupd.new{background:#2e7d4f;border-color:#9be3b5;color:#fff;animation:pulse 1.6s infinite}@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(46,125,79,.25)}}</style>
 </head>
 <body>
@@ -319,7 +345,7 @@ nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px
 <div id="gform" class="box hide" style="margin-bottom:14px"></div>
 <div id="gbib" class="box hide" style="margin-bottom:14px"><h3 style="margin-top:0">Biblioteca myl.cl</h3><p class="note" id="gbst"></p>
 <div class="row"><input id="gbq" type="search" placeholder="Nombre o texto de la carta" aria-label="Buscar en la biblioteca"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="gbnew"> Solo las que no están en mi base</label></div>
-<div class="row"><label>Al elegir una versión usar: <select id="gbtxt"><option value="todo">su arte y su texto</option><option value="arte">solo su arte (mantener mi texto)</option></select></label><span class="note" id="gbst2"></span><button class="ghost" type="button" id="gbclose">Cerrar</button></div>
+<div class="row"><label>Al elegir una versión usar: <select id="gbtxt"><option value="todo">su arte y su texto</option><option value="arte">solo su arte (mantener mi texto)</option></select></label><span class="note" id="gbst2"></span><button class="ghost" type="button" id="gbclose">✕ Cerrar</button></div>
 <div id="gbres"></div></div>
 <div class="count" id="ccount">Sin base de cartas cargada.</div>
 <div id="clist"></div>
@@ -368,22 +394,23 @@ nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px
 <section id="v-mesa" class="hide">
 <h2>Mesa de jugada</h2>
 <p>Arma la situación: qué hay en juego en cada lado y qué se juega en orden. El resolvedor muestra el orden de resolución, clasifica cada habilidad y reúne las reglas y resoluciones oficiales que aplican. No reemplaza al juez del torneo.</p>
+<ol class="mguide"><li><b>En juego</b> Agrega las cartas que ya están en la mesa de cada jugador.</li><li><b>Jugadas</b> Agrega en orden lo que se juega o activa.</li><li><b>Pregunta</b> Escribe tu duda (opcional) y pulsa «Resolver jugada».</li></ol>
 <div class="grid2">
-<div class="box"><h3>Mis cartas en juego</h3><div id="zyo"></div><div class="row"><input type="text" id="iyo" placeholder="Agregar carta…" autocomplete="off" aria-label="Agregar carta a mi lado"></div><div class="sug hide" id="syo"></div></div>
-<div class="box"><h3>Cartas del oponente en juego</h3><div id="zop"></div><div class="row"><input type="text" id="iop" placeholder="Agregar carta…" autocomplete="off" aria-label="Agregar carta al oponente"></div><div class="sug hide" id="sop"></div></div>
+<div class="box mz myo"><h3><span class="mnum">1</span> Mis cartas en juego</h3><div id="zyo"></div><div class="row"><input type="text" id="iyo" placeholder="🔍 Buscar carta para agregar…" autocomplete="off" aria-label="Agregar carta a mi lado"></div><div class="sug hide" id="syo"></div></div>
+<div class="box mz mop"><h3><span class="mnum">1</span> Cartas del oponente en juego</h3><div id="zop"></div><div class="row"><input type="text" id="iop" placeholder="🔍 Buscar carta para agregar…" autocomplete="off" aria-label="Agregar carta al oponente"></div><div class="sug hide" id="sop"></div></div>
 </div>
-<div class="box" style="margin-top:12px"><h3>Secuencia de jugadas</h3>
+<div class="box mz mst" style="margin-top:12px"><h3><span class="mnum">2</span> Secuencia de jugadas</h3>
 <ol class="stepl" id="steps"></ol>
 <div class="row">
 <select id="swho" aria-label="Quién"><option>Yo</option><option>Oponente</option></select>
 <select id="sact" aria-label="Acción"><option>juega</option><option>activa la habilidad de</option><option>pone en juego</option><option>responde con</option><option>declara atacante a</option><option>bloquea con</option><option>destruye</option><option>destierra</option><option>anula con</option></select>
-<input type="text" id="ist" placeholder="Carta…" autocomplete="off" aria-label="Carta de la jugada">
+<input type="text" id="ist" placeholder="🔍 Carta que se juega…" autocomplete="off" aria-label="Carta de la jugada">
 </div><div class="sug hide" id="sst"></div>
-<p class="note">Escribe una carta y elígela de la lista (o pulsa Enter para usar el nombre tal cual).</p>
+<p class="note">Elige quién y qué acción, escribe la carta y tócala en la lista (o pulsa Enter para usar el nombre tal cual). En cada paso puedes indicar su objetivo.</p>
 </div>
-<div class="row" style="margin-top:12px"><select id="mfase" aria-label="Fase"><option value="">Fase: sin indicar</option><option>Fase de Agrupación</option><option>Fase de Vigilia</option><option>Declaración de Ataque</option><option>Declaración de Bloqueo</option><option>Guerra de Talismanes</option><option>Asignación de Daño</option><option>Fase Final</option></select><select id="mturno" aria-label="Turno"><option>Es mi turno</option><option>Es turno del oponente</option></select></div>
+<div class="box mz mqq" style="margin-top:12px"><h3><span class="mnum">3</span> Momento y pregunta</h3><div class="row"><select id="mfase" aria-label="Fase"><option value="">Fase: sin indicar</option><option>Fase de Agrupación</option><option>Fase de Vigilia</option><option>Declaración de Ataque</option><option>Declaración de Bloqueo</option><option>Guerra de Talismanes</option><option>Asignación de Daño</option><option>Fase Final</option></select><select id="mturno" aria-label="Turno"><option>Es mi turno</option><option>Es turno del oponente</option></select></div>
 <textarea id="mq" placeholder="Tip: escribe @ y parte del nombre para insertar una carta. Pregunta concreta (opcional): ¿Qué se resuelve primero? ¿Puede responder? ¿Cuánto daño hace?"></textarea>
-<p><button class="btn" id="mgo">Resolver jugada</button> <button class="ghost" id="mia">Preguntar al Juez IA</button> <button class="ghost" id="mclr">Limpiar mesa</button> <span class="note" id="mst"></span></p>
+<p class="mact"><button class="btn" id="mgo">⚖ Resolver jugada</button> <button class="ghost" id="mia">🤖 Preguntar al Juez IA</button> <button class="ghost" id="mclr">Limpiar mesa</button> <span class="note" id="mst"></span></p></div>
 <div id="mverd" class="ans hide" style="white-space:normal"></div>
 <div id="mans" class="ans hide"></div>
 <div id="mrefs"></div>
@@ -418,12 +445,12 @@ nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px
 
 
 </div></main>
-<script>window.APP_VER='2026.12.20-0358';window.MYL_IMG_DIR='img/'</script>
-<script src="data.js?v=2026.12.20-0358"></script>
-<script src="cartas.js?v=2026.12.20-0358"></script>
-<script src="aprendido.js?v=2026.12.20-0358"></script>
-<script src="cartas-mod.js?v=2026.12.20-0358"></script>
-<script src="productos.js?v=2026.12.20-0358"></script>
+<script>window.APP_VER='2026.12.20-0446';window.MYL_IMG_DIR='img/'</script>
+<script src="data.js?v=2026.12.20-0446"></script>
+<script src="cartas.js?v=2026.12.20-0446"></script>
+<script src="aprendido.js?v=2026.12.20-0446"></script>
+<script src="cartas-mod.js?v=2026.12.20-0446"></script>
+<script src="productos.js?v=2026.12.20-0446"></script>
 <script>
 {
 const S={DAR:'DAR Julio 2021',FAQ:'FAQ Abril 2024',ORA:'Oráculo',BAN:'Banlist'};const SL=e=>e.lab||S[e.src];
@@ -783,7 +810,10 @@ let BIB=null;
 async function bibLoad(){if(BIB)return BIB;if(!window.MYL_BIBLIO){try{await loadScript('biblioteca.js?v='+(window.APP_VER||Date.now()))}catch(x){}}
 if(!window.MYL_BIBLIO)return null;const g=new Map();for(const v of MYL_BIBLIO){const k=norm(v.n);if(!g.has(k))g.set(k,[]);g.get(k).push(v)}BIB=g;return g}
 const VDIR='vimg/';
-async function bibOpen(q){$('gbib').classList.remove('hide');if(q!=null)$('gbq').value=q;const g=await bibLoad();if(!g){$('gbres').innerHTML='<p class="note">La biblioteca de versiones viene en la versión para PC y teléfono (archivo biblioteca.js). Aquí puedes agregar o editar cartas a mano.</p>';return}
+function bibModal(on){const g=$('gbib');if(on&&g.parentNode!==document.body){const ph=document.createElement('span');ph.id='gbph';ph.hidden=true;g.parentNode.insertBefore(ph,g);document.body.appendChild(g)}else if(!on&&$('gbph')){$('gbph').replaceWith(g)}g.classList.toggle('bmodal',!!on);document.body.classList.toggle('bopen',!!on);let bd=$('gbbd');if(on&&!bd){bd=document.createElement('div');bd.id='gbbd';bd.className='bbd';bd.onclick=()=>bibClose();document.body.appendChild(bd)}if(bd)bd.classList.toggle('hide',!on);let bx=$('gbx');if(on&&!bx){bx=document.createElement('button');bx.id='gbx';bx.type='button';bx.className='bbx';bx.textContent='✕';bx.setAttribute('aria-label','Cerrar versiones');bx.onclick=()=>bibClose();document.body.appendChild(bx)}if(bx)bx.classList.toggle('hide',!on);if(on)g.scrollTop=0}
+function bibClose(){$('gbib').classList.add('hide');bibModal(false)}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('gbib')&&$('gbib').classList.contains('bmodal'))bibClose()});
+async function bibOpen(q,modal){$('gbib').classList.remove('hide');bibModal(modal);if(!modal)$('gbib').scrollIntoView({behavior:'smooth',block:'start'});if(q!=null)$('gbq').value=q;const g=await bibLoad();if(!g){$('gbres').innerHTML='<p class="note">La biblioteca de versiones viene en la versión para PC y teléfono (archivo biblioteca.js). Aquí puedes agregar o editar cartas a mano.</p>';return}
 $('gbst').textContent=`${MYL_BIBLIO.length} versiones de ${g.size} cartas · biblioteca del ${window.MYL_BIBLIO_FECHA||'—'}`;bibRender()}
 function bibRender(){if(!BIB)return;const ts=toks($('gbq').value),solo=$('gbnew').checked;let L=[...BIB.entries()];
 L=L.filter(([k,vs])=>(!ts.length||ts.every(w=>k.includes(w)||vs.some(v=>norm(v.h).includes(w))))&&(!solo||!findC(vs[0].n)));const qn=norm($('gbq').value).trim();if(qn){const sc=k=>k===qn?0:k.startsWith(qn)?1:ts.every(w=>k.includes(w))?2:3;L.sort((a,b)=>sc(a[0])-sc(b[0]))}
@@ -932,10 +962,10 @@ $('jgo').addEventListener('click',e=>{if(!e.isTrusted||Date.now()-(window.__atT|
 
 $('gexp').addEventListener('click',()=>{const m=modsLocal();const n=Object.keys(m.set||{}).length+(m.del||[]).length;if(!n){alertM('No tienes cambios propios que exportar.');return}const b=new Blob(['window.MYL_CARTAS_MOD='+JSON.stringify(m)+';'],{type:'text/javascript'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='cartas-mod.js';document.body.appendChild(a);a.click();a.remove();alertM(`Exportados ${n} cambios. Copia cartas-mod.js junto a index.html (y súbelo a GitHub) para tenerlos en todos tus dispositivos.`)});
 $('gimp').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{let t=await f.text();t=t.replace(/^\s*window\.MYL_CARTAS_MOD\s*=\s*/,'').replace(/;\s*$/,'');const j=JSON.parse(t);const m=modsLocal();m.set={...(m.set||{}),...(j.set||{})};m.del=[...new Set([...(m.del||[]),...(j.del||[])])];modsSave(m);gReload();alertM(`Importados ${Object.keys(j.set||{}).length} cartas editadas y ${(j.del||[]).length} quitadas.`)}catch(x){alertM('El archivo no es un cartas-mod válido.')}e.target.value=''});
-$('gadd').addEventListener('click',()=>gForm());$('gbopen').addEventListener('click',()=>bibOpen(''));$('gbclose').addEventListener('click',()=>$('gbib').classList.add('hide'));
+$('gadd').addEventListener('click',()=>gForm());$('gbopen').addEventListener('click',()=>bibOpen(''));$('gbclose').addEventListener('click',bibClose);
 $('gbq').addEventListener('input',()=>{clearTimeout(window.__gbt);window.__gbt=setTimeout(bibRender,200)});$('gbnew').addEventListener('change',bibRender);
 $('gbres').addEventListener('click',e=>{const b=e.target.closest('[data-bv]');if(b)bibUse(b.dataset.bv)});
-$('clist').addEventListener('click',e=>{const ed=e.target.closest('[data-gedit]');if(ed){gForm(C[+ed.dataset.gedit]);return}const gv=e.target.closest('[data-gver]');if(gv)bibOpen(gv.dataset.gver)});
+$('clist').addEventListener('click',e=>{const ed=e.target.closest('[data-gedit]');if(ed){gForm(C[+ed.dataset.gedit]);return}const gv=e.target.closest('[data-gver]');if(gv)bibOpen(gv.dataset.gver,true)});
 /* Consulta local */
 function lQuery(){const q=$('lq').value.trim();if(!q)return;const fin=fichasIn(q);const cs=cardsIn(q);for(const w of q.match(/[A-ZÁÉÍÓÚÑ][\wáéíóúñ'-]{2,}/g)||[]){const c=C.find(x=>x._n===norm(w));if(c&&!cs.includes(c)&&!['Oro','Aliado','Arma','Talisman','Talismán','Totem','Tótem'].includes(w))cs.push(c)}fin.forEach(f=>{const c=findC(f.n);if(c&&!cs.includes(c))cs.unshift(c)});const names=[...new Set([...fin.map(f=>f.n),...cs.map(c=>c.n),...namesInText(q)])];
 const autoQ=cs.filter(c=>!fichaFor(c.n)).slice(0,4).flatMap(c=>{const f=autoFicha(c);return f?f.qa.map(([qq,v,a,ids],j)=>({id:'au-'+bk(c.n)+j,q:qq,k:c.n,cards:[c.n],a:norm(a).startsWith(norm(v))?a.replace(/^(Sí|No)\b/,'**$1**'):`**${v}.** ${a}`,ids,src:'Ficha automática',d:'',v:'ok',guide:true,auto:true})):[]});
@@ -1527,14 +1557,21 @@ const M={yo:[],op:[],st:[]};try{Object.assign(M,JSON.parse(localStorage.getItem(
 const saveM=()=>{try{localStorage.setItem('myl-mesa',JSON.stringify(M))}catch(x){}};
 const findC=n=>{const k=norm(n);return C.find(c=>c._n===k)||C.find(c=>c.al&&norm(c.al)===k)||C.find(c=>c.alt&&c.alt.some(a=>norm(a)===k))};
 const pimg=n=>{const c=findC(n);return c&&c.img?`<img class="pthumb" data-img="${esc(c.img)}" alt="">`:''};
-const pill=(n,z,k)=>`<span class="pill${findC(n)?'':' nf'}" title="${findC(n)?'En la base':'No está en la base'}">${pimg(n)}${esc(n)}<button data-rm="${z}" data-k="${k}" aria-label="Quitar">×</button></span>`;
-function renderM(){$('zyo').innerHTML=M.yo.map((n,k)=>pill(n,'yo',k)).join('')||'<p class="note">Vacío</p>';$('zop').innerHTML=M.op.map((n,k)=>pill(n,'op',k)).join('')||'<p class="note">Vacío</p>';
-const allN=[...new Set([...M.yo,...M.op,...M.st.map(x=>x.n)])];$('steps').innerHTML=M.st.map((s,k)=>`<li><b>${esc(s.w)}</b> ${esc(s.a)} <span class="pill${findC(s.n)?'':' nf'}">${pimg(s.n)}${esc(s.n)}<button data-rm="st" data-k="${k}" aria-label="Quitar">×</button></span> <select data-obj="${k}" aria-label="Objetivo"><option value="">objetivo: automático</option>${allN.filter(n=>n!==s.n).map(n=>`<option${s.o===n?' selected':''} value="${esc(n)}">→ ${esc(n)}</option>`).join('')}</select></li>`).join('')||'<p class="note">Sin jugadas todavía.</p>';saveM();hydrate(document)}
+const pill=(n,z,k)=>{const c=findC(n);return `<span class="mtile${c?'':' nf'}" title="${c?esc(n):'No está en la base'}">${c&&c.img?`<img class="mimg" data-img="${esc(c.img)}" alt="">`:`<span class="mimg mph">${esc(n)}</span>`}<span class="mn">${esc(n)}</span><button data-rm="${z}" data-k="${k}" aria-label="Quitar ${esc(n)}">×</button></span>`};
+function renderM(){$('zyo').innerHTML=M.yo.length?`<div class="mzone">${M.yo.map((n,k)=>pill(n,'yo',k)).join('')}</div>`:'<p class="note mempty">Aún no hay cartas. Búscalas abajo.</p>';$('zop').innerHTML=M.op.length?`<div class="mzone">${M.op.map((n,k)=>pill(n,'op',k)).join('')}</div>`:'<p class="note mempty">Aún no hay cartas. Búscalas abajo.</p>';
+const allN=[...new Set([...M.yo,...M.op,...M.st.map(x=>x.n)])];$('steps').innerHTML=M.st.map((s,k)=>`<li class="${s.w==='Yo'?'syo':'sop'}"><b>${esc(s.w)}</b> ${esc(s.a)} <span class="pill${findC(s.n)?'':' nf'}">${pimg(s.n)}${esc(s.n)}<button data-rm="st" data-k="${k}" aria-label="Quitar">×</button></span> <select data-obj="${k}" aria-label="Objetivo"><option value="">objetivo: automático</option>${allN.filter(n=>n!==s.n).map(n=>`<option${s.o===n?' selected':''} value="${esc(n)}">→ ${esc(n)}</option>`).join('')}</select></li>`).join('')||'<p class="note">Sin jugadas todavía.</p>';saveM();hydrate(document)}
 function addTo(z,n){n=n.trim();if(!n)return;const c=findC(n);n=c?c.n:n;if(z==='st')M.st.push({w:$('swho').value,a:$('sact').value,n});else M[z].push(n);renderM()}
-function picker(inp,box,z){const i=$(inp),b=$(box);
-i.addEventListener('input',()=>{const ts=toks(i.value);if(!ts.length||!C.length){b.classList.add('hide');return}const r=C.filter(c=>ts.every(t=>c._n.includes(t))).slice(0,8);b.innerHTML=r.map(c=>`<button data-pick="${c.i}">${esc(c.n)} <span class="note">${esc([c.ty,c.r].filter(Boolean).join(' · '))}</span></button>`).join('');b.classList.toggle('hide',!r.length)});
-i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();addTo(z,i.value);i.value='';b.classList.add('hide')}});
-b.addEventListener('click',e=>{const p=e.target.closest('[data-pick]');if(!p)return;addTo(z,C[+p.dataset.pick].n);i.value='';b.classList.add('hide');i.focus()})}
+function sugHTML(c,k,sel){const m=[c.ty,c.r,c.c!==''&&c.c!=null?'Coste '+c.c:'',c.fz!==''&&c.fz!=null?'Fuerza '+c.fz:''].filter(Boolean).join(' · ');return `<button type="button" class="sugc" data-pick="${c.i}" aria-selected="${k===sel}">${c.img?`<img class="sthumb" data-img="${esc(c.img)}" alt="">`:`<span class="sthumb sph">${esc((c.ty||'?').slice(0,1))}</span>`}<span class="sx"><b>${esc(c.n)}</b><span class="note">${esc(m)}</span>${c.h?`<span class="sh">${esc(c.h.length>110?c.h.slice(0,107)+'…':c.h)}</span>`:''}</span></button>`}
+function sugFind(q,max){const ts=toks(q);if(!ts.length||!C.length)return[];const k=norm(q).trim();const r=C.filter(c=>ts.every(t=>c._n.includes(t)));
+const sc=c=>(c._n===k?0:c._n.startsWith(k)?1:c._n.split(' ').some(w=>w.startsWith(ts[0]))?2:3)*10+(c.img?0:1)+(c.src==='tienda'?2:0);return r.sort((x,y)=>sc(x)-sc(y)||x.n.localeCompare(y.n)).slice(0,max||8)}
+function picker(inp,box,z){const i=$(inp),b=$(box);let items=[],sel=0;
+const draw=()=>{b.innerHTML=items.map((c,k)=>sugHTML(c,k,sel)).join('');b.classList.toggle('hide',!items.length);hydrate(b);const x=b.querySelector('[aria-selected=true]');if(x)x.scrollIntoView({block:'nearest'})};
+i.addEventListener('input',()=>{items=sugFind(i.value,10);sel=0;draw()});
+i.addEventListener('keydown',e=>{if((e.key==='ArrowDown'||e.key==='ArrowUp')&&items.length){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:items.length-1))%items.length;draw();return}
+if(e.key==='Escape'){b.classList.add('hide');return}
+if(e.key==='Enter'){e.preventDefault();const usar=!b.classList.contains('hide')&&items[sel]?items[sel].n:i.value;addTo(z,usar);i.value='';items=[];b.classList.add('hide')}});
+b.addEventListener('pointerdown',e=>{if(e.target.closest('[data-pick]'))e.preventDefault()});
+b.addEventListener('click',e=>{const p=e.target.closest('[data-pick]');if(!p)return;addTo(z,C[+p.dataset.pick].n);i.value='';items=[];b.classList.add('hide');i.focus()})}
 picker('iyo','syo','yo');picker('iop','sop','op');picker('ist','sst','st');
 document.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){M[r.dataset.rm].splice(+r.dataset.k,1);renderM();return}
 const a=e.target.closest('[data-add]');if(a){M[a.dataset.add].push(C[+a.dataset.c].n);renderM();a.textContent='Agregada ✓'}});
