@@ -1,0 +1,17 @@
+name: Revisar archivos (conflictos sin resolver)
+on:
+  push: {}
+  workflow_dispatch: {}
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar marcas de conflicto de Git
+        run: |
+          if grep -rlE '^(<<<<<<< |=======$|>>>>>>> )' --include='*.html' --include='*.js' --include='*.json' --include='*.webmanifest' . ; then
+            echo "::error::Hay archivos con marcas de conflicto (<<<<<<< / >>>>>>>). Reemplázalos por los del zip y vuelve a subir."
+            exit 1
+          fi
+          python3 -c "import json;json.load(open('version.json'))" || { echo "::error::version.json no es JSON válido"; exit 1; }
+          echo "Sin conflictos."
