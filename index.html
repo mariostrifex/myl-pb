@@ -452,12 +452,12 @@ nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px
 
 
 </div></main>
-<script>window.APP_VER='2026.12.21-1853';window.MYL_IMG_DIR='img/'</script>
-<script src="data.js?v=2026.12.21-1853"></script>
-<script src="cartas.js?v=2026.12.21-1853"></script>
-<script src="aprendido.js?v=2026.12.21-1853"></script>
-<script src="cartas-mod.js?v=2026.12.21-1853"></script>
-<script src="productos.js?v=2026.12.21-1853"></script>
+<script>window.APP_VER='2026.12.21-1911';window.MYL_IMG_DIR='img/'</script>
+<script src="data.js?v=2026.12.21-1911"></script>
+<script src="cartas.js?v=2026.12.21-1911"></script>
+<script src="aprendido.js?v=2026.12.21-1911"></script>
+<script src="cartas-mod.js?v=2026.12.21-1911"></script>
+<script src="productos.js?v=2026.12.21-1911"></script>
 <script>
 {
 const S={DAR:'DAR Julio 2021',FAQ:'FAQ Abril 2024',ORA:'Oráculo',BAN:'Banlist'};const SL=e=>e.lab||S[e.src];
@@ -1140,11 +1140,6 @@ let prodLoaded=false;async function prodOpen(){if(!prodLoaded&&!window.MYL_PRODU
 document.querySelector('nav button[data-v=prod]').addEventListener('click',()=>setTimeout(prodOpen));
 $('pq').addEventListener('input',()=>renderProd());$('ptipo').addEventListener('change',()=>renderProd());
 document.querySelectorAll('[data-pmode]').forEach(b=>b.addEventListener('click',()=>{prodMode=b.dataset.pmode;renderProd()}));
-async function prodAuto(){const K='myl-productos-chk';const last=+(localStorage.getItem(K)||0);if(Date.now()-last<6*3600e3||!navigator.onLine||$('pupd').disabled)return;
-try{localStorage.setItem(K,String(Date.now()))}catch(x){}const before=new Set(prodData().posts.map(x=>x.slug));$('pupd').disabled=true;
-try{const d=await prodFetch(t=>$('pst').textContent='Buscando lanzamientos nuevos… '+t);const nuevos=d.posts.filter(x=>!before.has(x.slug));try{localStorage.setItem(PRODK,JSON.stringify(d))}catch(x){}renderProd();
-$('pst').textContent+=nuevos.length?` · Nuevo: ${nuevos.map(x=>x.t).join(', ')}`:' · al día.'}catch(x){renderProd()}$('pupd').disabled=false}
-document.addEventListener('click',e=>{if(e.target.closest('nav button[data-v=prod]'))setTimeout(prodAuto,400)});
 $('pupd').addEventListener('click',async()=>{$('pupd').disabled=true;try{const d=await prodFetch(t=>$('pst').textContent=t);try{localStorage.setItem(PRODK,JSON.stringify(d))}catch(x){}renderProd();$('pst').textContent+=' · actualizado ahora.'}catch(x){$('pst').textContent='No se pudo leer blog.myl.cl ('+x.message+'). Revisa la conexión.'}$('pupd').disabled=false});
 $('pjoupd').addEventListener('click',async()=>{$('pjoupd').disabled=true;$('pst').textContent='Leyendo blog.myl.cl…';try{const d=await joFetch();localStorage.setItem('myl-jo',JSON.stringify(d));renderProd()}catch(x){$('pst').textContent='No se pudo leer blog.myl.cl ('+x.message+').'}$('pjoupd').disabled=false});
 $('prodres').addEventListener('click',e=>{const t=e.target.closest('[data-bopen]');if(t){$('cq').value=t.dataset.bopen;show('cartas');renderCards();const d=document.querySelector('#clist details');if(d)d.open=true}});
