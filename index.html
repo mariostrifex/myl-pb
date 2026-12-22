@@ -251,6 +251,7 @@ nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px
 .errata{border:1px solid #b8860b;border-left:5px solid #b8860b;border-radius:10px;padding:8px 12px;margin:8px 0;background:rgba(184,134,11,.08)}.errata p{margin:4px 0}.errata .k{color:#8a5a00;font-weight:700}.errata s{opacity:.75}
 .erow{display:flex;gap:12px;align-items:flex-start;border-top:1px solid var(--line);padding:8px 0}.erow>div{flex:1;min-width:0}.eimg{width:64px;flex:none;aspect-ratio:400/573;object-fit:cover;border-radius:5px;border:1px solid var(--frame);margin-top:8px}
 .pcard .ptipo{color:var(--acc);font-weight:600}
+.bsub{margin:12px 0 6px;font-size:15px;color:var(--acc);border-bottom:1px dashed var(--line);padding-bottom:3px}
 .iabar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--frame);border-radius:10px;padding:10px 14px;margin:0 0 16px}.iabar .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:#9a8a70}.iabar .dot.on{background:#2e7d4f;box-shadow:0 0 6px #2e7d4f}#v-juez textarea{min-height:150px}.box .k{font-weight:600;color:var(--acc)}#mans{white-space:normal}#mans h3{font:700 18px Cinzel,Georgia,serif;margin:14px 0 6px}#mans li{margin:8px 0}.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:2px 0 10px}.hrow .sub{margin:0}.appupd{background:rgba(255,255,255,.08);border:1px solid rgba(212,167,60,.6);color:#f1d48a;border-radius:999px;padding:6px 14px;min-height:36px;font:600 13px Inter,sans-serif;cursor:pointer}.appupd.new{background:#2e7d4f;border-color:#9be3b5;color:#fff;animation:pulse 1.6s infinite}@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(46,125,79,.25)}}</style>
 </head>
 <body>
@@ -370,7 +371,7 @@ nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px
 
 <section id="v-ban" class="hide">
 <h2>Banlist</h2>
-<div class="row"><select id="bfmt" aria-label="Formato"></select><input id="bq" type="search" placeholder="Buscar en la banlist" aria-label="Buscar en la banlist"></div>
+<div class="row"><select id="bfmt" aria-label="Formato"></select><select id="bed" aria-label="Edición"><option value="">Todas las ediciones</option><option value="ESPADA">Espada Sagrada</option><option value="HELENICA">Helénica</option><option value="DANNA">Hijos de Daana</option><option value="RA">Dominios de Ra</option><option value="DRACULA">Drácula</option><option value="otra">Sin edición / otras</option></select><select id="bty" aria-label="Tipo"><option value="">Todos los tipos</option><option value="ALIADO">Aliados</option><option value="TALISMAN">Talismanes</option><option value="TOTEM">Tótems</option><option value="ARMA">Armas</option><option value="ORO">Oros</option></select><input id="bq" type="search" placeholder="Buscar en la banlist" aria-label="Buscar en la banlist"></div>
 <div class="row brow"><button class="btn" id="bupd" type="button">Actualizar desde blog.myl.cl</button><button class="ghost" id="bedit" type="button" aria-pressed="false">Editar a mano</button><button class="ghost" id="breset" type="button">Volver a la lista incluida</button></div>
 <p id="bst" class="note"></p>
 <div id="badd" class="box hide" style="margin-bottom:14px"><h3 style="margin-top:0">Agregar o mover una carta</h3>
@@ -456,12 +457,12 @@ nav button{font-size:11.5px!important;padding:9px 10px!important;min-height:40px
 
 
 </div></main>
-<script>window.APP_VER='2026.12.22-1442';window.MYL_IMG_DIR='img/'</script>
-<script src="data.js?v=2026.12.22-1442"></script>
-<script src="cartas.js?v=2026.12.22-1442"></script>
-<script src="aprendido.js?v=2026.12.22-1442"></script>
-<script src="cartas-mod.js?v=2026.12.22-1442"></script>
-<script src="productos.js?v=2026.12.22-1442"></script>
+<script>window.APP_VER='2026.12.22-1619';window.MYL_IMG_DIR='img/'</script>
+<script src="data.js?v=2026.12.22-1619"></script>
+<script src="cartas.js?v=2026.12.22-1619"></script>
+<script src="aprendido.js?v=2026.12.22-1619"></script>
+<script src="cartas-mod.js?v=2026.12.22-1619"></script>
+<script src="productos.js?v=2026.12.22-1619"></script>
 <script>
 {
 const S={DAR:'DAR Julio 2021',FAQ:'FAQ Abril 2024',ORA:'Oráculo',BAN:'Banlist'};const SL=e=>e.lab||S[e.src];
@@ -813,7 +814,7 @@ $('gform').innerHTML=`<h3 style="margin-top:0">${c.n?'Editar '+esc(c.n):'Agregar
 <p><button class="btn" id="gsave" type="button">Guardar carta</button> ${c.n?`<button class="ghost" id="gundo" type="button">Volver al original</button> <button class="ghost" id="gdel" type="button">Quitar de la base</button>`:''} <button class="ghost" id="gclose" type="button">Cerrar</button></p>`;
 $('gform').classList.remove('hide');$('gform').scrollIntoView({block:'start',behavior:'smooth'});let img=null;
 $('gimg').onchange=async e=>{const f=e.target.files[0];if(!f)return;const bm=await createImageBitmap(f);const cv=document.createElement('canvas');const sc=Math.min(1,240/bm.width);cv.width=Math.round(bm.width*sc);cv.height=Math.round(bm.height*sc);cv.getContext('2d').drawImage(bm,0,0,cv.width,cv.height);img=cv.toDataURL('image/webp',0.6);$('gimgst').textContent='Imagen lista ('+Math.round(img.length/1024)+' KB)'};
-$('gsave').onclick=()=>{const n=$('gn').value.trim();if(!n){$('gn').focus();return}const d={n,ty:$('gty').value,r:$('gr').value,e:$('ge').value,c:$('gc').value.trim(),fz:$('gfz').value.trim(),h:$('gh').value.trim(),f:c.f||''};if(img)d.img=img;cardMod(c.n||n,d);$('gform').classList.add('hide');alertM(`Guardada «${n}» en este dispositivo.`);$('cq').value=n;renderCards();const dd=document.querySelector('#clist details');if(dd)dd.open=true};
+$('gsave').onclick=()=>{const n=$('gn').value.trim();if(!n){$('gn').focus();return}const d={n,ty:$('gty').value,r:$('gr').value,e:$('ge').value,c:$('gc').value.trim(),fz:$('gfz').value.trim(),h:$('gh').value.trim(),f:c.f||''};if(img)d.img=img;cardMod(c.n||n,d);$('gform').classList.add('hide');alertM(`Guardada «${n}» en este dispositivo.`);openCardExact(n)};
 if($('gundo'))$('gundo').onclick=()=>{cardUnmod(c.n);$('gform').classList.add('hide');alertM('Se restauró la versión original.')};
 if($('gdel'))$('gdel').onclick=()=>{cardDel(c.n);$('gform').classList.add('hide');alertM(`«${c.n}» se quitó de la base (con «📚 Biblioteca» o «Volver al original» la recuperas).`)};
 $('gclose').onclick=()=>$('gform').classList.add('hide')}
@@ -1168,8 +1169,8 @@ const f=$('bfmt').value,v=banGet(f),ts=toks($('bq').value);
 $('bst').textContent=v.src==='incluida'?`Lista incluida en la app: ${v.upd}.`:v.src==='blog'?`Actualizada desde blog.myl.cl: ${v.upd}.`:`Editada a mano el ${v.upd}.`;
 const fam={ESPADA:'Espada Sagrada',HELENICA:'Helénica',DANNA:'Hijos de Daana',RA:'Dominios de Ra',DRACULA:'Drácula'};
 const bv=localStorage.getItem('myl-ban-vista')||'grid';$('blist').classList.toggle('blistm',bv==='list');document.querySelectorAll('[data-bview]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bview===bv));BCAT.forEach(([k])=>{const e=document.querySelector(`[data-bj=${k}] i`);if(e)e.textContent=(v[k]||[]).length?'('+(v[k]||[]).length+')':''});
-$('blist').innerHTML=BCAT.map(([k,t,d])=>{const L=(v[k]||[]).filter(n=>ts.every(x=>norm(n).includes(x))).map(n=>({n,c:banFind(n)})).sort((a,b)=>((a.c&&a.c.e)||'').localeCompare((b.c&&b.c.e)||'')||a.n.localeCompare(b.n));if(!L.length)return '';
-return `<h3 class="bh ${k}" id="bh-${k}">${esc(t)} <span class="note">(${L.length})</span></h3>${d?`<p class="note">${esc(d)}</p>`:''}<div class="bgrid">${L.map(({n,c})=>`<div class="btile ${k}" role="button" tabindex="0" data-bopen="${esc(c?c.n:n)}">${c&&c.img?`<img data-img="${esc(c.img)}" alt="">`:`<div class="bph">${esc(n)}</div>`}<span class="bbadge">${k==='pro'?'PROHIBIDA':k==='l1'?'1 COPIA':k==='l2'?'2 COPIAS':'3 COPIAS'}</span><b>${esc(n)}</b><small>${esc(c?fam[c.e]||c.ty:'No está en la base')}</small>${bEdit?`<button class="brm" data-brm="${esc(n)}" aria-label="Quitar ${esc(n)}">×</button>`:''}</div>`).join('')}</div>`}).join('')||'<p class="empty">No hay cartas en esta lista.</p>';
+$('blist').innerHTML=BCAT.map(([k,t,d])=>{const fe=$('bed').value,ft=$('bty').value;const L=(v[k]||[]).filter(n=>ts.every(x=>norm(n).includes(x))).map(n=>({n,c:banFind(n)})).filter(({c})=>(!fe||(fe==='otra'?!(c&&fam[c.e]):c&&c.e===fe))&&(!ft||(c&&c.ty===ft))).sort((a,b)=>((a.c&&a.c.e)||'').localeCompare((b.c&&b.c.e)||'')||a.n.localeCompare(b.n));if(!L.length)return '';
+return `<h3 class="bh ${k}" id="bh-${k}">${esc(t)} <span class="note">(${L.length})</span></h3>${d?`<p class="note">${esc(d)}</p>`:''}${(()=>{const G=[];for(const x of L){const g=x.c&&fam[x.c.e]||'Otras';let e=G.find(y=>y[0]===g);if(!e)G.push(e=[g,[]]);e[1].push(x)}return G.map(([g,LL])=>`${fe?'':`<h4 class="bsub">${esc(g)} <span class="note">(${LL.length})</span></h4>`}<div class="bgrid">${LL.map(({n,c})=>`<div class="btile ${k}" role="button" tabindex="0" data-bopen="${esc(c?c.n:n)}">${c&&c.img?`<img data-img="${esc(c.img)}" alt="">`:`<div class="bph">${esc(n)}</div>`}<span class="bbadge">${k==='pro'?'PROHIBIDA':k==='l1'?'1 COPIA':k==='l2'?'2 COPIAS':'3 COPIAS'}</span><b>${esc(n)}</b><small>${esc(c?fam[c.e]||c.ty:'No está en la base')}</small>${bEdit?`<button class="brm" data-brm="${esc(n)}" aria-label="Quitar ${esc(n)}">×</button>`:''}</div>`).join('')}</div>`).join('')})()}`}).join('')||'<p class="empty">No hay cartas en esta lista.</p>';
 hydrate($('blist'))}
 $('ptipo').innerHTML+=PROD_TIPOS.map(([k,t])=>`<option value="${k}">${esc(t)}</option>`).join('');
 let prodLoaded=false;async function prodOpen(){if(!prodLoaded&&!window.MYL_PRODUCTOS){prodLoaded=true;try{await loadScript('productos.js?v='+(window.APP_VER||Date.now()))}catch(x){}}renderProd()}
@@ -1178,15 +1179,16 @@ $('pq').addEventListener('input',()=>renderProd());$('ptipo').addEventListener('
 document.querySelectorAll('[data-pmode]').forEach(b=>b.addEventListener('click',()=>{prodMode=b.dataset.pmode;renderProd()}));
 $('pupd').addEventListener('click',async()=>{$('pupd').disabled=true;try{const d=await prodFetch(t=>$('pst').textContent=t);try{localStorage.setItem(PRODK,JSON.stringify(d))}catch(x){}renderProd();$('pst').textContent+=' · actualizado ahora.'}catch(x){$('pst').textContent='No se pudo leer blog.myl.cl ('+x.message+'). Revisa la conexión.'}$('pupd').disabled=false});
 $('pjoupd').addEventListener('click',async()=>{$('pjoupd').disabled=true;$('pst').textContent='Leyendo blog.myl.cl…';try{const d=await joFetch();localStorage.setItem('myl-jo',JSON.stringify(d));renderProd()}catch(x){$('pst').textContent='No se pudo leer blog.myl.cl ('+x.message+').'}$('pjoupd').disabled=false});
-$('prodres').addEventListener('click',e=>{const t=e.target.closest('[data-bopen]');if(t){$('cq').value=t.dataset.bopen;show('cartas');renderCards();const d=document.querySelector('#clist details');if(d)d.open=true}});
+function openCardExact(n){$('cq').value=n;show('cartas');renderCards();const L=[...document.querySelectorAll('#clist details.citem')];const d=L.find(x=>norm(x.querySelector('.t').textContent)===norm(n))||L[0];if(d){if(d!==L[0])d.parentNode.insertBefore(d,L[0]);d.open=true;hydrate(d)}}
+$('prodres').addEventListener('click',e=>{const t=e.target.closest('[data-bopen]');if(t)openCardExact(t.dataset.bopen)});
 $('prodres').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('[data-bopen]'))e.target.click()});
-$('bfmt').addEventListener('change',renderBan);$('blegend').addEventListener('click',e=>{const j=e.target.closest('[data-bj]');if(j){const h=$('bh-'+j.dataset.bj);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});return}const w=e.target.closest('[data-bview]');if(w){localStorage.setItem('myl-ban-vista',w.dataset.bview);renderBan()}});$('bq').addEventListener('input',renderBan);
+$('bfmt').addEventListener('change',renderBan);$('bed').addEventListener('change',renderBan);$('bty').addEventListener('change',renderBan);$('blegend').addEventListener('click',e=>{const j=e.target.closest('[data-bj]');if(j){const h=$('bh-'+j.dataset.bj);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});return}const w=e.target.closest('[data-bview]');if(w){localStorage.setItem('myl-ban-vista',w.dataset.bview);renderBan()}});$('bq').addEventListener('input',renderBan);
 document.querySelector('nav button[data-v=ban]').addEventListener('click',()=>setTimeout(renderBan));
 $('bedit').addEventListener('click',()=>{bEdit=!bEdit;$('bedit').setAttribute('aria-pressed',bEdit);$('badd').classList.toggle('hide',!bEdit);if(bEdit&&!$('bnames').options.length)$('bnames').innerHTML=C.map(c=>`<option value="${esc(c.n)}">`).join('');renderBan()});
 const banSave=(f,v)=>{v.src='manual';v.upd=new Date().toLocaleString('es');banSet(f,v);renderBan()};
 $('baddb').addEventListener('click',()=>{const n=$('bname').value.trim();if(!n)return;const f=$('bfmt').value,c=findC(n);banSave(f,banPut(banGet(f),c?c.n:n,$('bcat').value));$('bname').value=''});
 $('blist').addEventListener('click',e=>{const rm=e.target.closest('[data-brm]');if(rm){e.stopPropagation();const f=$('bfmt').value;banSave(f,banPut(banGet(f),rm.dataset.brm,'del'));return}
-const t=e.target.closest('[data-bopen]');if(t){$('cq').value=t.dataset.bopen;show('cartas');renderCards();const d=document.querySelector('#clist details');if(d)d.open=true}});
+const t=e.target.closest('[data-bopen]');if(t)openCardExact(t.dataset.bopen)});
 $('blist').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('[data-bopen]'))e.target.click()});
 $('breset').addEventListener('click',()=>{banSet($('bfmt').value,null);renderBan()});
 $('bupd').addEventListener('click',async()=>{const f=$('bfmt').value,slug=BFMT.find(x=>x[0]===f)[1];$('bst').textContent='Consultando blog.myl.cl…';$('bupd').disabled=true;
@@ -1209,7 +1211,7 @@ let cshown=[];
 function renderCards(){if(!C.length){$('ccount').textContent='Aún no hay base de cartas. Cárgala desde Excel más abajo.';$('clist').innerHTML='';cshown=[];return}
 const ts=toks($('cq').value),[t,r,f,e]=['ctipo','craza','cfac','ced'].map(i=>$(i).value);
 cshown=C.filter(c=>(!t||c.ty===t)&&(!r||c.r===r)&&(!f||c.f===f)&&(!e||c.e===e)&&ts.every(x=>c._a.includes(x)));
-if(ts.length)cshown.sort((a,b)=>(b._n.includes(ts[0])?1:0)-(a._n.includes(ts[0])?1:0));
+if(ts.length){const qn=norm($('cq').value).trim();const rk=c=>c._n===qn||(c.al&&norm(c.al)===qn)?3:(' '+c._n+' ').includes(' '+ts[0]+' ')?2:c._n.includes(ts[0])?1:0;cshown.sort((a,b)=>rk(b)-rk(a))}
 $('ccount').textContent=`${cshown.length} de ${C.length} cartas${cshown.length>60?' · mostrando 60':''}`;$('clist').innerHTML=cshown.slice(0,60).map(ccard).join('');hydrate($('clist'))}
 ['cq','ctipo','craza','cfac','ced'].forEach(i=>$(i).addEventListener('input',renderCards));
 function loadScript(u){return new Promise((ok,ko)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=ko;document.head.appendChild(s)})}
@@ -1508,6 +1510,137 @@ if(isAbil&&ef.fase){const needTu=/^tu/.test(ef.fase),ph=ef.fase.replace(/^(tu|la
 if(needTu&&!myTurn)issues.push(`<span class="note">Esta habilidad se activa en ${w==='Yo'?'tu':'su'} ${esc(ph)}. Si se activó en un turno anterior, su efecto sigue mientras dure.</span>`);
 else if(fase&&!fase.includes(ph.split(' ').slice(-1)[0]))issues.push(`Su habilidad solo se activa en ${esc(ph)} y la fase indicada es ${esc($('mfase').value)}.`)}
 return issues}
+/* Reacciones: redirección, prevención, cancelación (DAR 4.8, 4.9, 4.10) */
+const faqT=re=>D.find(e=>e.src==='FAQ'&&re.test(norm(e.t)));
+const PBR=['caballero','dragon','faerie','heroe','olimpico','titan','sombra','desafiante','defensor','faraon','eterno','sacerdote'];
+/* qué hace la carta que reacciona y a quién cubre */
+function reactOf(c){if(!c)return null;const h=norm(c.h||'');let kind=null;
+if(/redirig|dirigir esa/.test(h))kind='redir';else if(/\bpreven|\bprevenir/.test(h))kind='prev';else if(/cancela (una |la )?(habilidad|una habilidad)/.test(h)&&!/cancela (el|un) ataque/.test(h))kind='canc';
+if(!kind)return null;const r={kind,h};
+const seg=kind==='prev'?(h.match(/(preven\w*|prevenir) que ([^.]*)/)||h.match(/(si|en respuesta a que) ([^,.]*?)(fuera a ser|sea|es|salga)([^,.]*)[^.]*prevenirlo/)||[])[0]||h:kind==='redir'?(h.match(/(redirige|cuando|en respuesta)[^.]*/)||[])[0]||h:(h.match(/cancela[^.]*/)||[])[0]||h;
+r.seg=seg;
+r.self=/\b(este aliado|el portador|este totem|este oro|que sea destruido o desterrado y subirlo)\b/.test(seg)||new RegExp('\\b(si|que) '+norm(c.n).split(' ')[0]+' (fuera|sea|salga)').test(seg)||/prevenir que sea /.test(seg);
+r.other=/\botros? (de tus )?aliados?\b/.test(seg);
+r.who=/\b(tus|que controles|tuy[ao]s?)\b/.test(seg)?'own':/oponente/.test(seg)&&kind==='canc'?'opp':'any';
+r.type=/\bcartas?\b/.test(seg)?'carta':/\baliados?\b/.test(seg)?'aliado':/\btotems?\b/.test(seg)?'totem':/\boros?\b/.test(seg)?'oro':/\barmas?\b/.test(seg)?'arma':'carta';
+r.types=[...new Set((seg.match(/\b(aliado|totem|oro|arma|talisman)s?\b/g)||[]).map(x=>x.replace(/s$/,'')))];
+const rm=seg.match(/de raza (\w+)(?: o (\w+))?/);r.races=rm?[rm[1],rm[2]].filter(Boolean):[];
+const nm=!rm&&seg.match(/aliados? (\w+) (que|sea|fuera|salga)/);if(nm&&!/^(que|oponente|en|de)$/.test(nm[1])){if(PBR.includes(nm[1]))r.races=[nm[1]];else r.nameHas=nm[1]}
+r.noOro=/que no sea (un )?oro/.test(seg);
+r.vs=[];if(/salga del juego/.test(seg))r.vs.push('salir');if(/destruid/.test(seg))r.vs.push('destruir');if(/desterrad/.test(seg))r.vs.push('desterrar');if(/barajad|mazo castillo/.test(seg))r.vs.push('barajar');if(/afectad/.test(seg))r.vs.push('afectar');if(/salga del juego/.test(seg)&&!r.vs.includes('afectar'))r.vs.push('destruir','desterrar','barajar','mano');
+r.byAbil=/por (una )?habilidad(es)? oponente/.test(seg);r.combat=/dano de combate/.test(seg);
+r.toSelf=kind==='redir'&&/a este aliado|a zazamoukh|dirigir esa habilidad a/.test(h);
+if(kind==='canc'){r.cty=(seg.match(/habilidad (?:activada o disparada )?de (?:un|una) (aliado|arma|totem|carta)/)||[])[1]||'carta';r.cOpp=/oponente/.test(seg);r.cTot=/totem o arma/.test(seg)}
+r.after=(h.match(/\.\s*(luego,? [^.]*)/)||[])[1]||'';return r}
+/* ¿el efecto original es global/universal? */
+function isGlobal(c,ef){const h=norm(c&&c.h||'');return/y todas sus copias|todas sus copias en juego/.test(h)||(!ef.tgt&&(ef.universal||/\b(los|las) demas (aliados|cartas)|todos los (demas )?aliados|todas las cartas/.test(h)))}
+function verbsOf(ef){const v=[];if(ef.destruir)v.push('destruir');if(ef.desterrar)v.push('desterrar');if(ef.barajar)v.push('barajar');if(ef.mano)v.push('mano');return v}
+const VNN={destruir:'la destrucción',desterrar:'el destierro',barajar:'que sea barajada en el Mazo Castillo'},VP={destruir:'destruye',desterrar:'destierra',barajar:'baraja',mano:'devuelve a la Mano'};
+const VN={destruir:'destruido',desterrar:'desterrado',barajar:'barajado',mano:'devuelto a la Mano',salir:'sacado del juego',afectar:'afectado'};
+function scopeBad(R,T,tn,w,pn){const bad=[];const ts=sideOf(tn),tt=tyOf(T);
+if(R.self&&!R.other){if(tn!==pn&&!(tyOf(findC(pn))==='arma'))bad.push(`${esc(pn)} solo se protege a sí mismo${tyOf(findC(pn))==='arma'?' (o a su portador)':''}`);return bad}
+if(R.other&&tn===pn)bad.push(`${esc(pn)} protege a otra carta, no a sí mismo`);
+if(R.who==='own'&&ts&&ts!==w)bad.push(`${esc(tn)} no es tuya: ${esc(pn)} solo cubre cartas que controlas`);
+if(R.type!=='carta'&&tt&&!(R.types.length?R.types.includes(tt):R.type===tt))bad.push(`cubre solo ${R.types.length?R.types.map(x=>TYN[x]+'s').join(' o '):TYN[R.type]+'s'} y ${esc(tn)} es ${TYN[tt]||tt}`);
+if(R.races.length&&T&&!R.races.some(r=>norm(T.r||'').startsWith(r.slice(0,5))))bad.push(`cubre solo Aliados de raza ${R.races.map(esc).join(' o ')} y ${esc(tn)} es ${esc(T.r||'sin raza')}`);
+if(R.nameHas&&!norm(tn).includes(R.nameHas.slice(0,5)))bad.push(`cubre solo Aliados cuyo nombre incluye «${esc(R.nameHas)}» (como Patriarca con «Druida», Oráculo 471)`);
+if(R.noOro&&tt==='oro')bad.push('no cubre Oros');return bad}
+/* paso original al que se reacciona */
+function origStep(w,k){for(let j=k-1;j>=0;j--){const s=M.st[j];if(s.w!==w&&/juega|activa|responde|pone|destruye|destierra/.test(s.a))return j;if(s.w!==w&&/atacante|bloquea/.test(s.a))return -2}return -1}
+function reactCheck(w,action,P,pn,tn,k){const R=reactOf(P);if(!R)return null;
+if(R.kind==='prev'&&!/responde|juega|activa/.test(action))return null;
+const j=origStep(w,k);const ora=refBtn(oraOf(pn));
+const combat=j===-2||(j<0&&M.st.some(s=>/atacante/.test(s.a)));
+if(j<0&&!combat){if(R.kind==='canc'&&tn&&inPlay(otherSide(w)).includes(tn))return null;
+return `<p><b>${esc(w)} ${esc(action)} ${esc(pn)}</b></p>`+NO(`${esc(pn)} es una ${R.kind==='redir'?'redirección':R.kind==='prev'?'prevención':'cancelación'}: necesita un efecto oponente al que responder, y no hay ninguno antes en la secuencia. Agrega primero la jugada del oponente.`)+refBtn(darE(R.kind==='redir'?'4.9 ':R.kind==='prev'?'4.10 ':'4.8 '))+ora}
+const O=j>=0?M.st[j]:null;const Oc=O&&findC(O.n);const Oef=Oc?effOf(Oc):{};const Ow=O?O.w:otherSide(w);const Ot=O&&O.o;
+/* ---------- REDIRECCIÓN ---------- */
+if(R.kind==='redir'){const nt=R.toSelf?pn:(tn&&tn!==(O&&O.n)&&tn!==Ot?tn:'');
+const head=`<p><b>${esc(w)} ${esc(action)} ${esc(pn)}</b> para redirigir <b>${esc(O?O.n:'el combate')}</b>${Ot?` (objetivo original: <b>${esc(Ot)}</b>)`:''}${nt?` → nuevo objetivo: <b>${esc(nt)}</b>`:''}</p>`;
+const refs=refBtn(darE('4.9 '))+refBtn(faqT(/relampago arcano.*redireccion/))+ora;
+if(!O)return head+NO('La redirección cambia el objetivo de un efecto dirigido; el daño de combate no es un efecto que se pueda redirigir.')+refs;
+if(isGlobal(Oc,Oef))return head+NO(`${esc(O.n)} es un efecto global/universal (no elige objetivo), y por regla general los efectos globales no se pueden redirigir: ejemplos oficiales son Rayos, Eolo, Aplastar Fomor y Kenneth I (FAQ «Escudo de Atenea», «Aplastar Fomor con Relámpago Arcano»).`)+refBtn(faqT(/aplastar fomor con relampago/))+refBtn(faqT(/como se resuelve escudo de atenea/))+refs;
+if(Oef.jugador&&!Oef.tgt)return head+NO(`${esc(O.n)} afecta al jugador, no a una carta, así que no hay objetivo que redirigir (DAR 4.12.1).`)+refs;
+if(/no puede ser redirigid/.test(norm(Oc.h||'')))return head+NO(`${esc(O.n)} no puede ser redirigido.`)+refs;
+const prevR=M.st.slice(j+1,k).find(s=>{const c=findC(s.n);const r=reactOf(c);return r&&r.kind==='redir'});
+if(prevR)return head+NO(`Ese efecto ya fue redirigido con ${esc(prevR.n)}: solo se puede usar una habilidad de redirección por efecto (DAR 4.9).`)+refs;
+const bad=[];
+if(!Ot)bad.push(`indica en la secuencia a qué carta apuntaba ${esc(O.n)}`);
+else{const T0=findC(Ot);const s0=sideOf(Ot);
+if(R.who==='own'&&s0&&s0!==w)bad.push(`el efecto original debe afectar a una carta que controles, y ${esc(Ot)} no es tuya`);
+if(R.noOro&&tyOf(T0)==='oro')bad.push(`${esc(pn)} no redirige efectos que afectan a un Oro, y ${esc(Ot)} es Oro`);
+if(R.type==='aliado'&&T0&&tyOf(T0)!=='aliado')bad.push(`solo redirige efectos que afectan a uno de tus Aliados, y ${esc(Ot)} es ${TYN[tyOf(T0)]||tyOf(T0)}`)}
+if(/efecto oponente|habilidad oponente/.test(R.h)&&Ow===w)bad.push('el efecto original debe ser de tu oponente');
+if(bad.some(b=>!/^indica/.test(b)))return head+NO(`No se cumple lo que exige ${esc(pn)}: ${bad.filter(b=>!/^indica/.test(b)).join('; ')}.`)+refs;
+if(!nt)return head+`<div class="verdict"><b>Falta el nuevo objetivo.</b> ${bad.length?bad.join('; ')+'. ':''}La redirección es válida contra ${esc(O.n)} si eliges un nuevo objetivo que cumpla al 100 % el texto de ${esc(O.n)}: «${esc(Oc.h)}». Selecciónalo como objetivo de ${esc(pn)} en la secuencia.</div>`+refs;
+const NT=findC(nt);const bad2=[];
+if(nt===O.n)bad2.push(`${esc(O.n)} no puede hacerse objetivo a sí mismo con su propio efecto (autorreferencia, DAR 4.6.11; FAQ Relámpago Arcano ej. 4)`);
+if(Oef.tgt&&NT){const g=Oef.tgt,tt=tyOf(NT);const opp=sideOf(nt)&&sideOf(nt)!==Ow;
+if(g.type!=='carta'&&tt&&g.type!==tt)bad2.push(`${esc(O.n)} exige un ${TYN[g.type]} y ${esc(nt)} es ${TYN[tt]||tt}`);
+if(g.noOro&&tt==='oro')bad2.push(`${esc(O.n)} no puede afectar a un Oro`);if(g.noTy&&tt===g.noTy)bad2.push(`${esc(O.n)} no puede afectar a un ${TYN[tt]}`);
+if(g.opp==='opp'&&sideOf(nt)===Ow)bad2.push(`${esc(O.n)} exige una carta oponente de quien lo jugó, y ${esc(nt)} es de ${Ow==='Yo'?'tu':'su'} lado`);
+if(g.opp==='own'&&sideOf(nt)&&sideOf(nt)!==Ow)bad2.push(`${esc(O.n)} exige una carta de quien lo jugó`);
+if(g.fzMax||g.fzMin){const F=fuerza(nt);if(F&&g.fzMax&&F.f>g.fzMax)bad2.push(`${esc(O.n)} exige fuerza ${g.fzMax} o menos y ${esc(nt)} tiene ${F.f}`);if(F&&g.fzMin&&F.f<g.fzMin)bad2.push(`exige fuerza ${g.fzMin} o más y ${esc(nt)} tiene ${F.f}`)}
+if(g.cMax&&cosOf(NT)>g.cMax)bad2.push(`${esc(O.n)} exige coste ${g.cMax} o menos y ${esc(nt)} cuesta ${cosOf(NT)}`);
+if(g.race&&!norm(NT.r||'').startsWith(g.race.slice(0,5)))bad2.push(`${esc(O.n)} exige raza ${esc(g.race)}`);
+const hits=protHits(nt,Oc,Oef,srcKind(Oc,O.a),opp,k,$('mq').value);
+hits.forEach(({pr,pnm})=>bad2.push(`${esc(nt)} está protegido por ${esc(pnm)}: «${esc(pr.txt)}»`))}
+if(bad2.length)return head+NO(`${esc(nt)} no es un nuevo objetivo válido. La habilidad que manda es la de ${esc(O.n)} y el nuevo objetivo debe cumplirla al 100 % (DAR 4.9): ${bad2.join('; ')}.`)+refs;
+const cost=/bota tantas cartas como coste tenga el nuevo objetivo/.test(R.h)?` Luego tu oponente bota ${cosOf(NT)} carta${cosOf(NT)===1?'':'s'} (coste de ${esc(nt)}).`:'';
+return head+SI(`${esc(O.n)} pasa a afectar a ${esc(nt)}${Ot?` y ${esc(Ot)} no es afectado`:''}. El efecto sigue siendo de ${Ow==='Yo'?'ti':'tu oponente'} y se resuelve con el texto de ${esc(O.n)} (habilidad mandante).${cost}${Oef.tgt?'':` <span class="note">No pude leer el objetivo exacto de ${esc(O.n)}: confirma que ${esc(nt)} cumple «${esc(Oc.h)}».</span>`}`)+`<p class="note">Solo se permite una redirección por efecto, y tu oponente aún puede anular ${esc(pn)}${tyOf(P)==='talisman'?' mientras se juega':''}.</p>`+refs}
+/* ---------- PREVENCIÓN ---------- */
+if(R.kind==='prev'){const pt=(tn&&tn!==(O&&O.n))?tn:(Ot||'');const head=`<p><b>${esc(w)} ${esc(action)} ${esc(pn)}</b> para prevenir ${O?`el efecto de <b>${esc(O.n)}</b>`:'la destrucción por combate'}${pt?` sobre <b>${esc(pt)}</b>`:''}</p>`;
+const refs=refBtn(darE('4.10 '))+refBtn(faqT(/explicacion del concepto prevencion/))+ora;
+if(!pt)return head+`<div class="verdict"><b>Falta la carta a proteger.</b> Elige como objetivo de ${esc(pn)} la carta que quieres salvar.</div>`+refs;
+const PT=findC(pt);const sb=scopeBad(R,PT,pt,w,pn);if(sb.length)return head+NO(`${sb.join('; ')}.`)+refs;
+if(combat&&!O){if(R.byAbil)return head+NO(`${esc(pn)} solo previene efectos de una habilidad oponente; la destrucción por comparación de fuerza en combate no es una habilidad.`)+refs;
+if(R.vs.length&&!R.vs.some(v=>v==='destruir'||v==='salir'))return head+NO(`${esc(pn)} no previene la destrucción, que es lo que ocurre en combate.`)+refs;
+return head+SI(`Previene que ${esc(pt)} sea destruido por la comparación de fuerza: la prevención se puede usar después de comparar las fuerzas (FAQ «Explicación del concepto Prevención»).`)+refs}
+if(R.combat)return head+NO(`${esc(pn)} solo previene la destrucción por daño de combate, no el efecto de ${esc(O.n)}.`)+refs;
+if(/^(apophis|cleopatra vii)$/.test(norm(O.n))&&/juega|pone/.test(O.a))return head+NO(`La habilidad continua de ${esc(O.n)} no puede ser prevenida el turno en que entra en juego (FAQ Mayo 2026, «Interacción de habilidades de prevención»).`)+refBtn(faqT(/interaccion de habilidades de prevencion/))+refs;
+const glob=isGlobal(Oc,Oef);if(!glob&&Ot&&Ot!==pt&&!Oef.jugador)return head+NO(`${esc(O.n)} afecta a ${esc(Ot)}, no a ${esc(pt)}: no hay nada que prevenir sobre ${esc(pt)}.`)+refs;
+const ov=verbsOf(Oef);const all=R.vs.includes('afectar');
+if(!all&&R.vs.length&&ov.length&&!ov.some(v=>R.vs.includes(v)))return head+NO(`${esc(pn)} solo previene ${R.vs.filter(v=>VNN[v]).map(v=>VNN[v]).join(' o ')||'que salga del juego'}, y ${esc(O.n)} ${ov.map(v=>VP[v]).join(' y ')} a ${esc(pt)}.`)+refs;
+if(R.byAbil&&Ow===w)return head+NO(`${esc(pn)} solo previene efectos de habilidades oponentes.`)+refs;
+const dup=M.st.slice(j+1,k).find(s=>s.w===w&&s.n!==pn&&((s.o||Ot)===pt)&&(reactOf(findC(s.n))||{}).kind==='prev')||M.st.slice(j+1,k).find(s=>s.w===w&&s.n===pn&&(s.o||Ot)===pt);
+if(dup)return head+NO(`Ya usaste una prevención (${esc(dup.n)}) para ${esc(pt)} ante este mismo efecto. Solo se puede jugar una carta o habilidad de prevención por cada carta afectada, aunque la primera haya sido anulada (DAR 4.10, Ejemplo 47).`)+refs;
+const dep=(Oc&&norm(Oc.h).match(/\b(para|luego,?) [^.]*/)||[])[0];
+const multi=glob?` Como ${esc(O.n)} es universal, puedes prevenir otras cartas afectadas, pero solo una prevención por carta${/ptolomeo|hera|kamose/.test(norm(pn))?' (y Ptolomeo II, Hera y Kamose una vez cada uno)':''}.`:'';
+return head+SI(`${esc(pn)} previene que ${esc(pt)} sea ${all?'afectado':(ov.filter(v=>R.vs.includes(v)).map(v=>VN[v]).join(' o ')||'afectado')} por ${esc(O.n)}: el efecto no se cumple sobre ${esc(pt)}, que sigue en juego.${dep?` Lo que dependa de ese efecto («${esc(dep)}») tampoco ocurre para esa carta (DAR 4.10, Ejemplo 48).`:''}${multi} La prevención no es una habilidad «en respuesta», así que cartas como Micenas no la encarecen (FAQ).`)+(R.after?`<p class="note">Además: ${esc(R.after)}.</p>`:'')+refs}
+/* ---------- CANCELACIÓN ---------- */
+if(R.kind==='canc'){if(!O)return null;const head=`<p><b>${esc(w)} ${esc(action)} ${esc(pn)}</b> para cancelar <b>${esc(O.n)}</b></p>`;const refs=refBtn(darE('4.8 '))+ora;const ot=tyOf(Oc);
+if(tn&&tn!==O.n)return null;
+if(ot==='talisman'&&/juega|responde/.test(O.a)&&effOf(P).anular)return null;
+if(ot==='talisman'&&/juega|responde/.test(O.a))return head+NO(`${esc(O.n)} es un Talismán que se está jugando: los Talismanes no se cancelan, se anulan. La cancelación solo funciona sobre habilidades disparadas o activadas de cartas en juego (DAR 4.8 y 4.7).`)+refs+refBtn(darE('4.7 '));
+if(R.cTot&&!/totem|arma/.test(ot))return head+NO(`${esc(pn)} solo cancela habilidades de Tótems o Armas.`)+refs;
+if(R.cty!=='carta'&&ot&&R.cty!==ot)return head+NO(`${esc(pn)} solo cancela habilidades de ${TYN[R.cty]}s, y ${esc(O.n)} es ${TYN[ot]||ot}.`)+refs;
+if(R.noOro&&ot==='oro')return head+NO(`${esc(pn)} no cancela habilidades de Oros.`)+refs;
+if(/no puede ser cancelad/.test(norm(Oc.h||'')))return head+NO(`${esc(O.n)} no puede ser cancelado.`)+refs;
+const ph=protHits(O.n,P,effOf(P),srcKind(P,action),sideOf(O.n)!==w,k,$('mq').value);
+if(ph.length)return head+NO(`${esc(O.n)} no puede ser afectado por ${esc(pn)}: ${ph.map(({pr,pnm})=>`${esc(pnm)} «${esc(pr.txt)}»`).join('; ')}. Cancelar su habilidad lo afecta, así que la protección lo impide (DAR 4.5.4).`)+refs;
+const trig=/cuando|cada vez|si /.test(norm(Oc.h||''));
+if(/juega|pone/.test(O.a)&&!trig)return head+NO(`${esc(O.n)} no tiene una habilidad disparada al entrar en juego que cancelar. Para evitar que entre, hay que anularlo mientras se juega (DAR 4.7).`)+refs;
+return head+SI(`Cancela la habilidad de ${esc(O.n)}: ninguno de sus efectos se cumple y nada que dependa de ellos puede usarse (DAR 4.8). La carta sigue en juego; solo pierde ese uso de la habilidad.${/juega|pone/.test(O.a)?' Si es una habilidad «al entrar en juego», solo se cancela esa activación (DAR Ejemplo 42).':''}`)+refs}
+return null}
+/* Requisitos del texto que deben poder cumplirse (DAR 4.5.3, Ejemplo 34) */
+const isSearch=c=>{const h=norm(c&&c.h||'');return/busca\w* (un|una|hasta \d+|\d+)? ?[^.]{0,40} (en|de) tu (cementerio|mazo castillo|mazo)|(un|una) [^.]{0,30} de tu (cementerio|mano)/.test(h)&&!effOf(c).tgt};
+const unblockable=(n,k)=>protsOf(findC(n)).some(p=>p.kinds.some(x=>x.k==='bloqueo'&&!x.min&&!x.menor)&&(!p.act||activated(n,k,$('mq').value)));
+const cantBlock=c=>/no puede ser declarado bloqueador/.test(norm(c&&c.h||''))&&!/para que no pueda ser declarado bloqueador|elige[^.]*no pueda ser declarado bloqueador/.test(norm(c&&c.h||''));
+function reqCheck(w,action,P,pn,tn,k){const h=norm(P.h||'');const ex34=refBtn(D.find(e=>e.src==='DAR'&&/Ejemplo 34:/.test(e.b)));const ora=refBtn(oraOf(pn));
+const head=`<p><b>${esc(w)} ${esc(action)} ${esc(pn)}</b></p>`;
+if(/este aliado debe ser declarado bloqueador|debe ser declarado bloqueador este turno/.test(h)&&!/oponente deba/.test(h)){
+const atk=M.st.filter((s,j)=>j<k&&/atacante/.test(s.a)&&s.w!==w).map(s=>s.n);
+const q=$('mq').value;const qa=atk.length?atk:(/imbloqueable/.test(norm(q))?cardsIn(q,10).map(c=>c.n).filter(n=>n!==pn&&unblockable(n,k)):[]);
+if(qa.length&&qa.every(n=>unblockable(n,k)))return head+NO(`${esc(pn)} exige que el Aliado que juega «debe ser declarado bloqueador», y ${qa.length===1?esc(qa[0])+' es el único atacante y es Imbloqueable':'todos los atacantes ('+qa.map(esc).join(', ')+') son Imbloqueables'}. Como ese requisito no se puede cumplir, ${esc(pn)} no puede ser jugado (DAR Julio 2021, Ejemplo 34).`)+ex34+ora;
+const picked=cardsIn(q,10).map(c=>c.n).filter(n=>n!==pn&&!atk.includes(n)&&!sideOf(n)&&tyOf(findC(n))==='aliado');
+const bad=picked.filter(n=>cantBlock(findC(n)));
+if(bad.length)return head+NO(`${esc(bad[0])} no puede ser declarado bloqueador, así que no cumple el requisito de ${esc(pn)} («debe ser declarado bloqueador») y no puede ser el Aliado elegido (DAR Ejemplo 34).`)+ex34+ora;
+if(!atk.length&&!qa.length)return null;
+const some=atk.filter(n=>unblockable(n,k));
+return head+SI(`Hay al menos un atacante que puede ser bloqueado${some.length?` (${some.map(esc).join(', ')} es Imbloqueable, pero no todos lo son)`:''}, así que el Aliado que traes puede cumplir el requisito de ser declarado bloqueador. Debe bloquear a un atacante bloqueable (DAR Ejemplo 34).`)+ex34+ora}
+if(tyOf(P)==='arma'&&/juega|pone/.test(action)&&inPlay(w).length&&!inPlay(w).some(n=>tyOf(findC(n))==='aliado'||/se considera (un )?aliado/.test(norm(findC(n)?.h||''))))return head+NO(`${esc(pn)} necesita un Aliado que la porte, y ${w==='Yo'?'no tienes':'tu oponente no tiene'} Aliados en juego. Sin un portador válido, el Arma no puede ser jugada (DAR 4.2.2).`)+refBtn(darE('4.2.2'))+ora;
+if(!tn&&isSearch(P))return head+SI(`${esc(pn)} no elige un objetivo en juego: toma la carta desde ${/cementerio/.test(h)?'tu Cementerio':/mano/.test(h)&&!/mazo/.test(h)?'tu Mano':'tu Mazo Castillo'}, así que las protecciones de las cartas en juego no lo impiden. Comprueba que la carta buscada cumple lo que pide el texto: «${esc(P.h)}».`)+ora;
+return null}
 function checkPlay(w,action,pn,tn,why,k){if(k==null)k=M.st.findIndex(s=>s.n===pn);if(k<0)k=M.st.length;const q=$('mq').value;
 const P=findC(pn);const tSide=tn?(sideOf(tn)||otherSide(w)):otherSide(w);const opp=tSide!==w;
 const head=`<p><b>${esc(w)} ${esc(action)} ${esc(pn)}</b>${tn?` → ${why==='Aliado atacante'?'sobre':'objetivo:'} <b>${esc(tn)}</b>`:''}${why?` <span class="note">(${esc(why)})</span>`:''}</p>`;
@@ -1516,6 +1649,8 @@ const sk=srcKind(P,action),ef=effOf(P),oraE=oraOf(pn);
 const tim=checkTiming(w,action,P,k);const hard=tim.filter(x=>!/class="note"/.test(x)),soft=tim.filter(x=>/class="note"/.test(x));
 if(hard.length)return head+NO(hard.join(' '))+refBtn(darE('4.11 '))+refBtn(oraE);
 const softH=soft.length?'<p>'+soft.join(' ')+'</p>':'';
+const RX=reactCheck(w,action,P,pn,tn,k);if(RX)return RX+softH;
+{const RQ=reqCheck(w,action,P,pn,tn,k);if(RQ)return RQ+softH}
 if(ef.cancAtk){const atk=M.st.filter(s=>/atacante/.test(s.a)&&s.w!==w).map(s=>s.n);
 const prot=atk.filter(n=>protHits(n,P,{destruir:1,desterrar:1,barajar:1},sk,true,k,q).length);
 return `<p><b>${esc(w)} ${esc(action)} ${esc(pn)}</b>${atk.length?' contra el ataque de <b>'+atk.map(esc).join(', ')+'</b>':''}</p>`+SI(`${esc(pn)} no tiene objetivo ni afecta a los Aliados atacantes: cancela el ataque, que es una acción del jugador, así que el ataque nunca ocurre (Oráculo de ${esc(pn)}). Impedir o cancelar un ataque y obligar a botar cartas del Mazo Castillo afectan al jugador, no a sus cartas (DAR 4.12.1).${prot.length?' Por eso las protecciones de '+prot.map(esc).join(', ')+' no lo impiden.':''}${ef.jugador?' Luego tu oponente bota según la fuerza de su Aliado de mayor fuerza, contando las bonificaciones que tenga en ese momento.':''}`)+softH+refBtn(oraE)+refBtn(darE('4.12.1'))}
@@ -1577,15 +1712,24 @@ const known=[...new Set([...M.yo,...M.op,...M.st.map(s=>s.n),...cardsIn(q,20).ma
 const inQ=known.filter(n=>nq.includes(norm(n))||cardsIn(q,20).some(c=>c.n===n)).sort((a,b)=>qPos(a)-qPos(b));
 M.st.forEach((s,k)=>{let t=s.o,why='';
 if(/atacante|bloquea/.test(s.a))return;
-if(/activa/.test(s.a)&&!t){const P=findC(s.n);if(P){const tim=checkTiming(s.w,s.a,P,k);if(tim.length)parts.push(`<p><b>${esc(s.w)} ${esc(s.a)} ${esc(s.n)}</b></p>`+(tim.some(x=>!/class="note"/.test(x))?NO(tim.join(' ')):'<p>'+tim.join(' ')+'</p>'))}return}
+if(/activa/.test(s.a)&&!t&&!(k>0&&M.st[k-1].w!==s.w&&reactOf(findC(s.n)))){const P=findC(s.n);if(P){const tim=checkTiming(s.w,s.a,P,k);if(tim.length)parts.push(`<p><b>${esc(s.w)} ${esc(s.a)} ${esc(s.n)}</b></p>`+(tim.some(x=>!/class="note"/.test(x))?NO(tim.join(' ')):'<p>'+tim.join(' ')+'</p>'))}return}
 if(!t&&k>0&&/juega|responde/.test(s.a)&&/atacante/.test(M.st[k-1].a)&&M.st[k-1].w!==s.w){const P=findC(s.n);
 if(P&&effOf(P).cancAtk){parts.push(checkPlay(s.w,s.a,s.n,M.st[k-1].n,'',k));return}
 if(P&&/atacante/.test(norm(P.h||''))){const atk=[];for(let j=k-1;j>=0&&/atacante/.test(M.st[j].a);j--)if(M.st[j].w!==s.w)atk.unshift(M.st[j].n);
 atk.forEach(n=>parts.push(checkPlay(s.w,s.a,s.n,n,'Aliado atacante',k)));return}}
-if(!t&&/responde|anula|cancela/.test(s.a)&&k>0&&M.st[k-1].w!==s.w){t=M.st[k-1].n;why='respuesta a la jugada anterior'}
-if(!t&&inQ.includes(s.n)){const o=inQ.filter(n=>n!==s.n&&sideOf(n)!==s.w);if(o.length){t=o[0];why='según tu pregunta'}}
+if(!t&&(/responde|anula|cancela/.test(s.a)||reactOf(findC(s.n)))&&k>0&&M.st[k-1].w!==s.w&&!/atacante|bloquea/.test(M.st[k-1].a)){t=M.st[k-1].n;why='respuesta a la jugada anterior'}
+if(!t&&inQ.includes(s.n)&&!isSearch(findC(s.n))){const o=inQ.filter(n=>n!==s.n&&sideOf(n)!==s.w);if(o.length){t=o[0];why='según tu pregunta'}}
 if(!t){const P=findC(s.n);const g=P&&(/activa/.test(s.a)||/talisman|arma/.test(tyOf(P)))&&effOf(P).tgt;if(g){const side=g.opp==='own'?s.w:otherSide(s.w);const c=inPlay(side).filter(n=>g.type==='carta'||tyOf(findC(n))===g.type);if(c.length===1){t=c[0];why='única carta válida en juego'}}}
-if(/juega|responde|anula|activa|destruye|destierra|pone/.test(s.a)&&t!==s.n){const P=findC(s.n);const e=P&&effOf(P);if(t||(e&&(e.jugador||e.universal||e.resp)))parts.push(checkPlay(s.w,s.a,s.n,t||'',why,k))}});
+if(/juega|responde|anula|activa|destruye|destierra|pone/.test(s.a)&&t!==s.n){const P=findC(s.n);const e=P&&effOf(P);if(t||(e&&(e.jugador||e.universal||e.resp))||reactOf(P))parts.push(checkPlay(s.w,s.a,s.n,t||'',why,k))}});
+if(!parts.length&&inQ.length>=2&&/atac|ataque/.test(nq)){const Ln=inQ.find(n=>/debe ser declarado bloqueador/.test(norm(findC(n)?.h||'')));
+if(Ln){const lp=qPos(Ln);const atk=inQ.filter(n=>n!==Ln&&tyOf(findC(n))==='aliado'&&qPos(n)<lp);if(atk.length){const Aw=/\b(yo )?ataco\b|mi ataque|mis aliados/.test(nq)?'Yo':(sideOf(atk[0])||'Yo');const Lw=otherSide(Aw);
+const bak=M.st;M.st=[...atk.map(n=>({w:Aw,a:'declara atacante a',n,o:''})),{w:Lw,a:'responde con',n:Ln,o:''}];
+try{parts.push('<p class="note">Armé la jugada desde tu pregunta: '+esc(Aw)+' ataca con '+atk.map(esc).join(', ')+' y '+esc(Lw)+' responde con '+esc(Ln)+'. Para más precisión, arma la secuencia en el paso 3.</p>'+checkPlay(Lw,'responde con',Ln,'','según tu pregunta',M.st.length-1))}finally{M.st=bak}}}}
+if(!parts.length&&inQ.length>=2){const Rn=inQ.find(n=>reactOf(findC(n)));const On=Rn&&inQ.find(n=>n!==Rn&&findC(n)&&!reactOf(findC(n))&&/talisman|aliado|totem|arma/.test(tyOf(findC(n)))&&(effOf(findC(n)).tgt||isGlobal(findC(n),effOf(findC(n)))||/destru|destierr|baraj/.test(norm(findC(n).h||''))));
+if(Rn&&On){const rest=inQ.filter(n=>n!==Rn&&n!==On);const Rw=sideOf(Rn)||'Yo',Ow=otherSide(Rw);const Rk=reactOf(findC(Rn)).kind;
+const ot=rest.find(n=>sideOf(n)===Rw)||(M[Rw==='Yo'?'yo':'op'].find(n=>tyOf(findC(n))!=='oro'))||rest[0]||'';const nt=Rk==='redir'?(rest.find(n=>n!==ot)||''):Rk==='prev'?ot:On;
+const bak=M.st;M.st=[{w:Ow,a:'juega',n:On,o:isGlobal(findC(On),effOf(findC(On)))?'':ot},{w:Rw,a:'responde con',n:Rn,o:nt}];
+try{parts.push('<p class="note">Armé la jugada desde tu pregunta: '+esc(Ow)+' juega '+esc(On)+(M.st[0].o?' sobre '+esc(M.st[0].o):'')+' y '+esc(Rw)+' responde con '+esc(Rn)+(nt&&nt!==On?' ('+esc(nt)+')':'')+'. Para más precisión, arma la secuencia en el paso 3.</p>'+checkPlay(Rw,'responde con',Rn,nt,'según tu pregunta',1))}finally{M.st=bak}}}
 if(!parts.length&&inQ.length>=2){const P=inQ.find(n=>/talisman|arma/.test(norm(findC(n)?.ty||'')))||inQ[0];const T=inQ.find(n=>n!==P&&(!/talisman/.test(norm(findC(n)?.ty||''))));
 if(T)parts.push(checkPlay(sideOf(P)||(sideOf(T)==='Yo'?'Oponente':'Yo'),'juega',P,T,'según tu pregunta'))}
 const cb=combat();
