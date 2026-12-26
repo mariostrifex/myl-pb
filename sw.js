@@ -1,4 +1,4 @@
-const V='oraculo-pb-2026.12.22-0252';
+const V='oraculo-pb-2026.12.26-1338';
 const FILES=['./','./index.html','./data.js','./cartas.js','./xlsx.full.min.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./bg.jpg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'}))).then(()=>c.add('./aprendido.js').catch(()=>{}))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
